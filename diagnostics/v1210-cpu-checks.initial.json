@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-03",
+  "run": 165,
+  "failures": 0,
+  "errors": 1,
+  "skipped": 1,
+  "elapsed_seconds": 164.8,
+  "groups": {
+    "tests.test_v1210_model": 6,
+    "tests.test_v1210_pipeline": 5,
+    "tests.test_v1210_inference": 3,
+    "tests.test_architecture_catalog": 12,
+    "tests.test_v122_model": 7,
+    "tests.test_v122_pipeline": 7,
+    "tests.test_v137_model": 10,
+    "tests.test_v137_pipeline": 14,
+    "tests.test_v137_inference": 7,
+    "tests.test_v123_decode": 13,
+    "tests.test_v128_decode": 11,
+    "tests.test_fixed_threshold_training": 13,
+    "tests.test_threshold_evaluation": 7,
+    "tests.test_inference_overlap": 11,
+    "tests.test_quiet_normalization": 9,
+    "tests.test_quiet_inference": 4,
+    "tests.test_app_normalization": 5,
+    "tests.test_training_improvements": 18,
+    "tests.test_web": 3
+  }
+}

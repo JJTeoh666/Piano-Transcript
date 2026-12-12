@@ -1,0 +1,99 @@
+{
+  "date": "2026-10-27",
+  "model_version": "13.1",
+  "architecture": "onsets-dual-stft-triple-gru-sustain",
+  "checkpoint_format_version": 26,
+  "total_parameters": 19888998,
+  "fixed_threshold_trainable_parameters": 19888995,
+  "configuration": {
+    "feature_width": 512,
+    "hidden_size": 192,
+    "head_width": 256,
+    "gru_layers": 2,
+    "residual_blocks": 1,
+    "dropout": 0.2,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "sample_rate": 16000,
+    "hop_length": 320,
+    "four_second_frames": 201
+  },
+  "routing": {
+    "frame": [
+      "frame",
+      "velocity"
+    ],
+    "duration": [
+      "offset",
+      "pedal",
+      "pedal_onset",
+      "pedal_offset"
+    ],
+    "onset": [
+      "onset"
+    ],
+    "concatenation": "normalized own GRU output (384) followed by own raw residual CNN output (512)"
+  },
+  "training": {
+    "documented_fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "physical_batch": 6,
+    "accumulation_steps": 2,
+    "recognizer_lr": 0.0003,
+    "selection_metric": "avgf_loss",
+    "avgf_betas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lr_patience": 15,
+    "early_stopping": false
+  },
+  "verification": {
+    "cpu": {
+      "run": 320,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 115.349,
+      "new_version_checks": 34,
+      "older_shared_checks": 286,
+      "report": "diagnostics/v131-cpu-checks.json",
+      "command": "python -m diagnostics.run_v131_checks"
+    },
+    "gpu": {
+      "status": "passed",
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "physical_batch": 6,
+      "accumulation_steps": 2,
+      "samples": 12,
+      "optimizer_updates": 1,
+      "elapsed_seconds": 4.347,
+      "peak_allocated_mib": 482.3,
+      "peak_reserved_mib": 552,
+      "fixed_threshold_loss": 0,
+      "report": "diagnostics/v131-gpu-smoke.json",
+      "command": "python -m diagnostics.v131_gpu_smoke",
+      "limits": "Synthetic bounded update including gradient checks; PyTorch allocator measurements exclude CUDA/context and other-process memory. Not a full-epoch runtime."
+    },
+    "reviews": "Independent read-only reviews found no remaining production correctness issues.",
+    "documentation": {
+      "older_command_rows_preserved": 46,
+      "new_commands_parsed_without_execution": 4
+    },
+    "environment_note": "The first full CPU run hit two Windows sandbox temporary-file permission errors. The runner now creates temporary files under the workspace; all 320 checks passed on rerun. Initial results remain in diagnostics/v131-cpu-checks-initial.json."
+  },
+  "dataset_changed": false,
+  "long_training_launched": false,
+  "real_recording_threshold_tuning_launched": false,
+  "existing_user_checkpoints_modified": false,
+  "limits": [
+    "Recognition-quality comparison requires training.",
+    "The browser-only Site exporter retains its existing supported architectures."
+  ]
+}

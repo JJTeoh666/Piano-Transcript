@@ -60,6 +60,16 @@ class AdditionalTrainingDownloadTests(unittest.TestCase):
                 repeated = download_additional(root, gigabytes=0.00002, train_only=True)
                 self.assertEqual(repeated["downloaded_additional_bytes"], 0)
 
+                # Replaying a saved selection repairs just that selection.
+                selection = root / "first-plan.json"
+                import json
+                selection.write_text(json.dumps(plan), encoding="utf-8")
+                (root / "new.wav").write_bytes(b"x" * 1000)
+                replay = download_additional(root, selection_path=selection)
+                self.assertEqual(replay["downloaded_additional_bytes"], plan["planned_additional_bytes"])
+                self.assertEqual((root / "new.wav").read_bytes(), b"audio" * 200)
+                self.assertEqual((root / "held-test.midi").read_bytes(), b"keep test")
+
 
 if __name__ == "__main__":
     unittest.main()

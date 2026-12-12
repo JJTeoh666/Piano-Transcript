@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-03",
+  "scope": "Tidy architecture explorer signal-flow diagrams",
+  "url": "http://127.0.0.1:8767/models",
+  "changes": [
+    "Align related stages in vertical task lanes",
+    "Use rounded right-angle connectors routed around unrelated stage boxes",
+    "Place threshold controls beside the final decoder",
+    "Use task colors and highlight selected upstream/downstream paths",
+    "Keep shapes and parameter counts on separate lines"
+  ],
+  "preserved": ["Every inspector node", "Every parent connection", "Stage metadata and source references", "All seven output heads", "Layer details and JSON export"],
+  "automated_checks": {
+    "python_passed": 32,
+    "javascript_passed": 13,
+    "architecture_versions_checked": 16,
+    "routing_assertions": ["No overlapping cards", "No connector intersects an unrelated card", "All connectors orthogonal", "All coordinates inside diagram bounds", "Input graph metadata unchanged", "All original edges present", "Custom shape metadata preserved"],
+    "python_report": "diagnostics/architecture-dashboard-checks.json",
+    "commands": ["python -m diagnostics.run_architecture_dashboard_checks", "node --test tests/test_signal_flow_layout.mjs tests/test_benchmark_core.mjs tests/test_training_chart.mjs"],
+    "syntax_and_whitespace": "passed",
+    "environment_note": "Initial sandboxed temporary-checkpoint I/O was denied; the approved unsandboxed verification run passed."
+  },
+  "browser_checks": {
+    "v13_7": {"nodes": 30, "edges": 35, "output_heads": 7, "text_overflow": false, "keyboard_selection": "passed"},
+    "v12_5_fan_bypass": {"nodes": 30, "edges": 38, "skip_connection_present": true, "keyboard_selection": "passed"},
+    "viewport_width": 1280,
+    "page_horizontal_overflow": false,
+    "screenshot": "diagnostics/signal-flow-tidy-2026-11-03.jpg"
+  },
+  "training_or_model_changes": false,
+  "server_left_running": true
+}

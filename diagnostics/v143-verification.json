@@ -1,0 +1,49 @@
+{
+  "model_version": "14.3",
+  "client_date": "2026-11-29",
+  "architecture": "onsets-dual-logmel-narrow-orthogonal-coordinated-four-gru-sustain",
+  "checkpoint_format": 38,
+  "total_parameters": 26038262,
+  "trainable_parameters_fixed_thresholds": 26038259,
+  "input_cnn_dimensions": [
+    1024,
+    768,
+    512
+  ],
+  "orthogonal_policy": {
+    "policy": "normalized_offdiag_per_filter_v1",
+    "weight": 0.001,
+    "layers": "first_kernel3_per_task",
+    "updates": "once per optimizer update"
+  },
+  "regression_checks": {
+    "report": "diagnostics/v143-checks.json",
+    "tests": 278,
+    "passed": true
+  },
+  "additional_desktop_tests": {
+    "tests": 2,
+    "passed": true
+  },
+  "node_checks": {
+    "tests": 21,
+    "passed": true
+  },
+  "gpu": {
+    "client_date": "2026-11-29",
+    "status": "skipped_busy",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "total_memory_mib": 6141,
+    "observed_used_memory_mib": 3384,
+    "observed_utilization_percent": 87,
+    "reason": "Existing GPU workload was active; no GPU training or timing trial was started."
+  },
+  "ui_screenshots": [
+    "diagnostics/v143-architecture.jpg",
+    "diagnostics/v143-desktop.png"
+  ],
+  "readme_training_commands_parsed": 2,
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false
+}

@@ -1,0 +1,10 @@
+test_explicit_modes_override_only_fresh_default (tests.test_v1210_pipeline.V1210PipelineTest.test_explicit_modes_override_only_fresh_default) ... ok
+test_fresh_auto_default_dimensions_files_and_resume (tests.test_v1210_pipeline.V1210PipelineTest.test_fresh_auto_default_dimensions_files_and_resume) ... ok
+test_initialization_and_option_guards (tests.test_v1210_pipeline.V1210PipelineTest.test_initialization_and_option_guards) ... ok
+test_primary_note_best_logging_and_exact_lr_patience (tests.test_v1210_pipeline.V1210PipelineTest.test_primary_note_best_logging_and_exact_lr_patience) ... ok
+test_window_full_evaluation_and_calibrated_checkpoint (tests.test_v1210_pipeline.V1210PipelineTest.test_window_full_evaluation_and_calibrated_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 25.305s
+
+OK

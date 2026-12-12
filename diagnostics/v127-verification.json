@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-22",
+  "model_version": "12.7",
+  "architecture": "onsets-dual-stft-linear-heads-sustain",
+  "checkpoint_format": 22,
+  "trainable_parameters": 20058318,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "feature_width": 680,
+    "hidden_size_per_direction": 340,
+    "gru_layers": 2,
+    "pre_gru_residual_blocks": 1,
+    "right_residual_blocks": 1,
+    "event_input_width": 1360,
+    "event_width_formula": "2 * hidden_size + feature_width",
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "recommended_microbatch_size": 6,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 12,
+    "current_training_windows_per_epoch": 3040,
+    "current_microbatches_per_epoch": 507,
+    "current_optimizer_steps_per_epoch": 254,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false,
+    "absent_fan_fields": ["event_width", "event_fan_layers", "fan_window"]
+  },
+  "parameter_budget": {
+    "fft_linear_projections_and_acoustic_fusion": 4413880,
+    "left_and_right_residual_cnns": 11109840,
+    "bigru_and_normalization": 4171120,
+    "frame_velocity_linear_heads": 119856,
+    "event_linear_heads": 243619,
+    "learned_thresholds": 3
+  },
+  "routing": {
+    "spectral_frontends": "Independent per-frame full-spectrum Linear -> LayerNorm -> GELU -> dropout, without convolution or pooling",
+    "left": "Fused FFT features -> residual CNN -> two-layer BiGRU -> LayerNorm -> independent frame and velocity linear heads",
+    "right": "Fused FFT features -> independent residual CNN -> raw right-CNN output",
+    "events": "Direct concatenation of normalized GRU 680 and raw right-CNN 680 -> five independent linear heads reading 1360 features",
+    "event_fusion": "No additional projection, normalization or activation between the two branch outputs and event linear heads",
+    "absent_modules": ["event_fan", "event_skip", "frame_cnn", "onset_cnn", "offset_cnn", "pedal_cnn"]
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 154,
+    "skipped": 0,
+    "groups": {
+      "v127_model": {"passed": 9},
+      "v126_v125_model_regressions": {"passed": 18},
+      "v127_pipeline": {"passed": 11},
+      "v126_v125_pipeline_regressions": {"passed": 19},
+      "shared_targets_decoder_accumulation_losses_sustain_playback_app_overlap_comparison_and_readme": {"passed": 97}
+    },
+    "default_size_check": "CPU four-second forward/backward/AdamW confirmed exact parameter count, 201 aligned frames and finite nonzero gradients for every trainable parameter.",
+    "head_routing": "Frame and velocity linears read the identical normalized GRU tensor. Event linears read the exact concatenation of that tensor with the raw right-CNN output. FAN, former skip and output CNN modules and state parameters are absent.",
+    "branch_isolation": "Each output loss reaches only its own linear head and designated shared paths. Frame/velocity losses exclude right-path gradients. Unequal custom widths and state/config roundtrips passed.",
+    "integration": "Fresh auto defaults; format22 best/latest/history; compatible initialization and cross-version rejection; older-architecture resume; explicit FAN-option rejection on V12.7 fresh/resume and preserved older options; target policies; batch6/accumulation2 partial groups and restored counters; exact15-epoch LR timing; minimum F1-F5 AvgF; requested epoch completion; comparable losses; calibration/evaluation; sustain; all overlap methods; desktop discovery.",
+    "temporary_directory": "Shared tests used the writable workspace as tempfile.tempdir."
+  },
+  "documentation": {
+    "older_training_command_rows_preserved": 38,
+    "v127_training_command_rows_added": 2,
+    "older_commands_verified_exactly_unchanged": true
+  },
+  "legacy_parameter_counts": {"12.6": 20057206, "12.5": 20243718},
+  "independent_review": "No actionable model or integration defects found; earlier constructors remain unchanged.",
+  "execution_device": "cpu",
+  "gpu_memory_or_runtime_measured": false,
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false
+}

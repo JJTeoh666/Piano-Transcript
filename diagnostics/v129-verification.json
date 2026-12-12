@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-25",
+  "model_version": "12.9",
+  "architecture": "onsets-long-stft-linear-heads-sustain",
+  "checkpoint_format": 24,
+  "trainable_parameters": 18896878,
+  "configuration": {
+    "sample_rate": 16000,
+    "long_fft": 8192,
+    "hop_length": 320,
+    "prediction_interval_ms": 20,
+    "feature_width": 680,
+    "hidden_size_per_direction": 340,
+    "gru_layers": 2,
+    "residual_blocks_per_path": 1,
+    "event_input_width": 1360,
+    "dropout": 0.2,
+    "default_release_frames": 3,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "physical_batch": 6,
+    "accumulation_steps": 2,
+    "effective_batch": 12,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "parameter_budget": {
+    "long_fft_linear_encoder": 2788000,
+    "single_input_shared_projection": 464440,
+    "left_and_right_residual_cnns": 11109840,
+    "bigru_and_normalization": 4171120,
+    "frame_velocity_linear_heads": 119856,
+    "event_linear_heads": 243619,
+    "learned_thresholds": 3
+  },
+  "removed_from_v127": {
+    "short_fft": 2048,
+    "short_encoder_parameters": 699040,
+    "shared_projection_input_reduction_parameters": 462400,
+    "total_parameters_removed": 1161440
+  },
+  "routing": {
+    "input": "Long STFT8192 -> Linear4097 to680 -> LayerNorm/GELU/dropout -> shared Linear680 to680 -> LayerNorm/GELU/dropout",
+    "left": "Shared features -> left residual CNN -> two-layer BiGRU -> LayerNorm -> frame/velocity linears",
+    "events": "Concatenate normalized GRU680 + raw right residual CNN680 -> onset/offset/three pedal linears",
+    "absent_modules": [
+      "short_stft",
+      "short_encoder",
+      "event_fan",
+      "event_skip",
+      "frame_cnn",
+      "onset_cnn",
+      "offset_cnn",
+      "pedal_cnn"
+    ]
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "passed": 225,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 78.981,
+    "groups": {
+      "v129_model": 9,
+      "v129_training_pipeline": 12,
+      "v129_inference_evaluation": 6,
+      "v128_v127_v126_v125_and_shared_regressions": 198
+    },
+    "default_size_check": "Four-second default-size CPU forward/backward/AdamW:201 aligned frames, exact count, finite nonzero gradients for every parameter.",
+    "coverage": [
+      "long FFT only/no short modules or checkpoint tensors",
+      "normalized GRU/direct head routing and independent gradients",
+      "short and odd input alignment, amplitude scaling and fixed512ms FFT context",
+      "fixed20ms grid and timing metadata guards",
+      "older model grid isolation",
+      "sustain targets and all pedal heads",
+      "checkpoint roundtrips, compatible initialization and older resumes",
+      "cross-version initialization and unsupported FFT/FAN options rejected",
+      "batch6 accumulation2 partial groups and resume",
+      "minimum F1-F5 AvgF, exact15-epoch LR reductions, loss reporting and requested epoch completion",
+      "all overlap methods, cancellation, endpoint removal, partial sections and decode-once behavior",
+      "window/full-recording evaluation, 50FPS targets and calibrated checkpoints",
+      "desktop discovery and existing playback"
+    ],
+    "readme_commands_parse": true,
+    "temporary_directory": "Writable workspace"
+  },
+  "documentation": {
+    "older_training_command_rows_preserved": 42,
+    "v129_training_command_rows_added": 2,
+    "older_commands_exactly_unchanged": true,
+    "start_epochs": 100,
+    "resume_additional_epochs": 50
+  },
+  "dataset_counts": {
+    "train": 95,
+    "validation": 16,
+    "test": 4
+  },
+  "dataset_changed": false,
+  "existing_checkpoints_modified": false,
+  "independent_review": "No actionable issues found in model, training, timing, sustain, initialization, metadata or legacy handling.",
+  "execution_device": "cpu",
+  "gpu_memory_or_runtime_measured": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false
+}

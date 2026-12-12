@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-06",
+  "python_checks": 42,
+  "website_checks": 18,
+  "passed": true,
+  "visible_reports": [
+    "all-models",
+    "smoke-2026-10-31"
+  ],
+  "completed_models": 17,
+  "browser_checks": [
+    "canonical report selected",
+    "seven independent sort buttons",
+    "best/worst reversal",
+    "lower-is-better timing sort",
+    "sort persistence after reload",
+    "single-model command targets all-models"
+  ],
+  "benchmarks_rerun": false,
+  "server_url": "http://127.0.0.1:8765/training#benchmarks",
+  "screenshot": "diagnostics/benchmark-sort-controls-2026-11-06.png"
+}

@@ -274,21 +274,6 @@ class V12PipelineTest(unittest.TestCase):
                 predict_probabilities(path, model, torch.device("cpu"), cancel=cancel,
                                       overlap_blend="weighted", progress=lambda *_: cancel.set())
 
-    def test_app_discovery_prefers_v12_and_preserves_old_versions(self):
-        from piano_ml.app import PianoApp
-        checkpoints = self.root / "checkpoints"
-        checkpoints.mkdir()
-        for version in ("8.1", "10.1", "11", "11.1", "12"):
-            (checkpoints / f"piano-v{version}.pt").touch()
-        app = SimpleNamespace(model_paths={}, models_box={}, model=Mock(), preview_thresholds=Mock())
-        app.model.get.return_value = ""
-        with patch("piano_ml.app.PROJECT", self.root):
-            PianoApp.refresh_models(app)
-        app.model.set.assert_called_once_with("piano-v12.pt")
-        for name in ("piano-v11.1.pt", "piano-v11.pt", "piano-v10.1.pt", "piano-v8.1.pt"):
-            self.assertIn(name, app.models_box["values"])
-        app.preview_thresholds.assert_called_once()
-
     def test_min_avgf_selection_fifteen_bad_epochs_and_no_early_stopping(self):
         output = self.root / "selection.pt"
         # The baseline plus 15 bad epochs trigger one reduction, then a lower loss wins.

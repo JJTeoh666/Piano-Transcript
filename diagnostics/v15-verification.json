@@ -1,0 +1,74 @@
+{
+  "client_date": "2026-12-01",
+  "model_version": "15",
+  "architecture": "onsets-dual-logfreq-2d-cnn-coordinated-four-gru-sustain",
+  "checkpoint_format": 42,
+  "parameters": {
+    "total": 13957238,
+    "trainable_frozen_thresholds": 13957235,
+    "delta_vs_v144": -16802688,
+    "four_2d_cnn_stacks": 1037440,
+    "four_projections_with_layernorm": 3151872,
+    "four_bigrus_and_layernorms": 7594496,
+    "four_output_cnns": 1551744,
+    "seven_acoustic_heads": 102595,
+    "offset_and_frame_corrections": 519088,
+    "thresholds": 3
+  },
+  "python_regression": {
+    "report": "diagnostics/v15-checks.json",
+    "modules": 54,
+    "tests": 412,
+    "passed": true,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "node_dashboard_tests": {
+    "tests": 21,
+    "passed": 21,
+    "failed": 0
+  },
+  "layout_verification": {
+    "v15_default": {
+      "nodes": 64,
+      "edges": 80,
+      "width": 1732.5,
+      "height": 6104
+    },
+    "v15_custom": {
+      "nodes": 64,
+      "edges": 80,
+      "width": 1732.5,
+      "height": 6104
+    }
+  },
+  "ui_verification": {
+    "viewer_screenshot": "diagnostics/v15-signal-flow.png",
+    "desktop_preview": "diagnostics/v15-desktop.jpg"
+  },
+  "gpu_preflight": {
+    "report": "diagnostics/v15-gpu-smoke.json",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "total_memory_mib": 6141,
+    "status": "passed",
+    "baseline_4s_selected": {
+      "physical_batch_size": 2,
+      "accumulation_steps": 8,
+      "precision": "bf16",
+      "peak_allocated_mib": 4333.8,
+      "peak_reserved_mib": 4524.0,
+      "step_seconds": [
+        21.425,
+        21.291
+      ]
+    },
+    "experimental_8s_status": "cuda_oom"
+  },
+  "archive": {
+    "path": "C:\\jj\\AI\\piano-code-v15.tar",
+    "size_bytes": 1955840,
+    "entries": 102,
+    "sha256": "a37e617657d7bbf04c37f0212f9bc8bbe41e2f18156b5e13b3030259998ebbda"
+  }
+}

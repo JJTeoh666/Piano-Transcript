@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md) · [V10 training commands](../README.md#training-commands) · [V9 commands](../README.md#training-commands) · [V8.1 commands](../README.md#training-commands)
 
-V10 is `onsets-cqt-harmonic-recurrent`, with **3,035,788 trainable parameters** at the default dimensions. Fresh auto training now selects V12.1; use the explicit architecture flag to start V10. Its model version is `10` and checkpoint format version is `11`. Resume restores the checkpoint's architecture; the explicit V9 and V8.1 training commands remain available and their structures are unchanged.
+V10 is `onsets-cqt-harmonic-recurrent`, with **3,035,788 trainable parameters** at the default dimensions. Fresh auto training now selects V12.2; use the explicit architecture flag to start V10. Its model version is `10` and checkpoint format version is `11`. Resume restores the checkpoint's architecture; the explicit V9 and V8.1 training commands remain available and their structures are unchanged.
 
 ## Structure
 

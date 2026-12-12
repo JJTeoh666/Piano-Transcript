@@ -1,0 +1,32 @@
+{
+  "model_version": "14.2",
+  "total_parameters": 30759926,
+  "frozen_threshold_trainable_parameters": 30759923,
+  "python_checks": 268,
+  "python_checks_passed": true,
+  "node_checks": 21,
+  "node_checks_passed": true,
+  "gpu": {
+    "batch_size": 12,
+    "accumulation_steps": 1,
+    "optimizer_updates": 2,
+    "elapsed_seconds": 3.477,
+    "peak_allocated_mib": 1145.8,
+    "peak_reserved_mib": 1282.0
+  },
+  "actual_v14_warm_start_seven_outputs_exact": true,
+  "graph": {
+    "nodes": 3433,
+    "links": 10936,
+    "broken_endpoints": 0
+  },
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false,
+  "reports": [
+    "diagnostics/v142-checks.json",
+    "diagnostics/v142-gpu-smoke.json",
+    "diagnostics/v142-warmstart-real-audio.json",
+    "graphify-out/last_update.json"
+  ]
+}

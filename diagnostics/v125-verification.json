@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-20",
+  "model_version": "12.5",
+  "architecture": "onsets-dual-stft-linear-pregru-residual-fan-sustain",
+  "checkpoint_format": 20,
+  "trainable_parameters": 20243718,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "feature_width": 608,
+    "hidden_size_per_direction": 304,
+    "gru_layers": 2,
+    "pre_gru_residual_blocks": 1,
+    "right_residual_blocks": 1,
+    "event_width": 304,
+    "event_fan_layers": 2,
+    "event_input_width": 912,
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "recommended_microbatch_size": 3,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 6,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "parameter_budget": {
+    "fft_linear_projections_and_acoustic_fusion": 3858976,
+    "left_pre_gru_residual": 4441440,
+    "right_residual": 4441440,
+    "bigru_and_normalization": 3335488,
+    "frame_cnn_and_frame_velocity_heads": 1218000,
+    "fan_and_normalization": 210672,
+    "fan_skip_projection": 185136,
+    "three_event_cnns": 2497968,
+    "event_linear_heads": 54595,
+    "learned_thresholds": 3
+  },
+  "routing": {
+    "spectral_frontends": "Independent per-frame full-spectrum Linear -> LayerNorm -> GELU -> dropout, without convolution or pooling",
+    "left": "Fused FFT features -> residual CNN -> two-layer BiGRU -> LayerNorm -> plain CNN -> frame and velocity heads",
+    "right": "Fused FFT features -> independent residual CNN R -> FAN stack(R) + Linear608to304(R)",
+    "skip_placement": "Biased projection of raw right-CNN output, added after final FAN normalization/dropout with no extra activation or normalization",
+    "events": "Concatenate normalized GRU 608 and residual-FAN 304 -> three independent CNNs 912 to 304 -> onset, offset and three pedal heads"
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 147,
+    "optional_cuda_unittest_skipped": 2,
+    "groups": {
+      "v125_model": {"passed": 9},
+      "v124_v123_model_regressions": {"passed": 14, "skipped": 2},
+      "v125_pipeline": {"passed": 9},
+      "v124_v123_pipeline_regressions": {"passed": 18},
+      "shared_targets_decoder_accumulation_losses_sustain_playback_app_overlap_comparison_and_readme": {"passed": 97}
+    },
+    "default_size_check": "CPU four-second forward/backward/AdamW confirmed 201 frames, exact parameter count and finite nonzero gradients for every trainable parameter.",
+    "branch_isolation": "FAN and skip receive the identical raw right-CNN tensor. Each route works with the other contribution disabled. Event gradients reach both routes and only their designated event CNN; frame/velocity gradients exclude both event routes.",
+    "integration": "Fresh automatic defaults, checkpoint roundtrips/resume, compatible initialization, earlier-architecture rejection/resume, target policies, AvgF minimum selection, exact LR timing, requested epoch completion, comparable losses, accumulation, calibration/evaluation, desktop discovery, sustain and all three overlap methods passed.",
+    "environment_note": "Two shared comparison checks initially failed because the sandbox's default temporary directory was inaccessible. All six comparison tests passed when rerun with tempfile.tempdir set to the writable workspace; no product-code change was required."
+  },
+  "documentation": {
+    "older_training_command_rows_preserved": 34,
+    "v125_training_command_rows_added": 2,
+    "older_commands_verified_exactly_unchanged": true
+  },
+  "independent_routing_review": "No actionable model or integration issues found.",
+  "gpu_memory_or_runtime_measured": false,
+  "execution_device": "cpu",
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false
+}

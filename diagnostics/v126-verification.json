@@ -1,0 +1,107 @@
+{
+  "date": "2026-10-21",
+  "model_version": "12.6",
+  "architecture": "onsets-dual-stft-linear-heads-fan-sustain",
+  "checkpoint_format": 21,
+  "trainable_parameters": 20057206,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "feature_width": 672,
+    "hidden_size_per_direction": 336,
+    "gru_layers": 2,
+    "pre_gru_residual_blocks": 1,
+    "right_residual_blocks": 1,
+    "event_width": 336,
+    "event_fan_layers": 2,
+    "event_input_width": 1008,
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "recommended_microbatch_size": 6,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 12,
+    "current_training_windows_per_epoch": 3040,
+    "current_microbatches_per_epoch": 507,
+    "current_optimizer_steps_per_epoch": 254,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "parameter_budget": {
+    "fft_linear_projections_and_acoustic_fusion": 4351200,
+    "left_and_right_residual_cnns": 10850112,
+    "bigru_and_normalization": 4073664,
+    "frame_velocity_linear_heads": 118448,
+    "fan_and_normalization": 257040,
+    "fan_skip_projection": 226128,
+    "event_linear_heads": 180611,
+    "learned_thresholds": 3
+  },
+  "routing": {
+    "spectral_frontends": "Independent per-frame full-spectrum Linear -> LayerNorm -> GELU -> dropout, without convolution or pooling",
+    "left": "Fused FFT features -> residual CNN -> two-layer BiGRU -> LayerNorm -> independent frame and velocity linear heads",
+    "right": "Fused FFT features -> independent residual CNN R -> FAN stack(R) + biased Linear672to336(R)",
+    "skip_placement": "Raw right-CNN output is projected and added after final FAN normalization/dropout, without extra activation or normalization",
+    "events": "Concatenate normalized GRU 672 and residual-FAN 336 -> five independent linear heads reading 1008 features",
+    "removed_modules": [
+      "frame_cnn",
+      "onset_cnn",
+      "offset_cnn",
+      "pedal_cnn"
+    ]
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 150,
+    "optional_cuda_unittest_skipped": 1,
+    "groups": {
+      "v126_model": {
+        "passed": 9
+      },
+      "v125_v124_model_regressions": {
+        "passed": 16,
+        "skipped": 1
+      },
+      "v126_pipeline": {
+        "passed": 10
+      },
+      "v125_v124_pipeline_regressions": {
+        "passed": 18
+      },
+      "shared_targets_decoder_accumulation_losses_sustain_playback_app_overlap_comparison_and_readme": {
+        "passed": 97
+      }
+    },
+    "default_size_check": "CPU four-second forward/backward/AdamW confirmed exact parameter count, 201 aligned frames and finite nonzero gradients for every trainable parameter.",
+    "head_routing": "Frame and velocity linears receive the identical normalized GRU tensor. Event linears receive the identical exact concatenation of normalized GRU and FAN-plus-skip features. All four removed CNN modules and their checkpoint parameters are absent.",
+    "branch_isolation": "FAN and skip receive identical raw right-CNN features; either contribution works independently. Each output loss reaches only its own linear head and designated shared paths. Frame/velocity exclude right CNN, FAN and skip gradients.",
+    "integration": "Fresh auto defaults; format21 best/latest/history; compatible initialization and cross-version rejection; older-architecture resume; policies; batch6/accumulation2 partial groups and restored counters; exact15-epoch LR timing; minimum F1-F5 AvgF; requested epoch completion; comparable loss reporting; calibration/evaluation; sustain; all overlap methods; desktop discovery.",
+    "temporary_directory": "Shared tests used the writable workspace as tempfile.tempdir."
+  },
+  "documentation": {
+    "older_training_command_rows_preserved": 36,
+    "v126_training_command_rows_added": 2,
+    "older_commands_verified_exactly_unchanged": true
+  },
+  "legacy_parameter_counts": {
+    "12.5": 20243718,
+    "12.4": 19909894
+  },
+  "independent_review": "No actionable graph, checkpoint, configuration or integration defects found; older module construction order remains unchanged.",
+  "execution_device": "cpu",
+  "gpu_memory_or_runtime_measured": false,
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false
+}

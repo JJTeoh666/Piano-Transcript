@@ -95,6 +95,19 @@ class InferenceOverlapTest(unittest.TestCase):
                 np.testing.assert_allclose(output["frame"][:, 0], self.expected, rtol=0, atol=1e-7)
                 self.assertEqual(legacy.inputs[1].shape[1], 6 * SAMPLE_RATE)
 
+    def test_six_second_default_and_four_second_override_preserve_frames(self):
+        for override, chunk_seconds, chunk_count in ((None, 6, 2), (4, 4, 3)):
+            for blend in ("crop", "weighted", "equal"):
+                with self.subTest(override=override, blend=blend):
+                    model = AudioMarkerModel()
+                    model.model_version = "15.3"
+                    _, output = predict_probabilities(self.audio, model, torch.device("cpu"),
+                                                      chunk_seconds=override, context_seconds=1, overlap_blend=blend)
+                    self.assertEqual(len(model.inputs), chunk_count)
+                    self.assertEqual(model.inputs[0].shape[1], (chunk_seconds + 1) * SAMPLE_RATE)
+                    self.assertEqual(model.inputs[1].shape[1], (chunk_seconds + 2) * SAMPLE_RATE)
+                    np.testing.assert_allclose(output["frame"][:, 0], self.expected, rtol=0, atol=1e-7)
+
     def test_invalid_context_and_cancellation(self):
         model = AudioMarkerModel()
         for context in (-1, 2.1, float("nan"), float("inf")):
@@ -125,7 +138,10 @@ class InferenceOverlapTest(unittest.TestCase):
                         patch("piano_ml.inference.decode_outputs", return_value={"notes": [], "chords": [], "pedals": []}) as decoder:
                     result = transcribe_audio(self.audio, "fake.pt", device="cpu", context_seconds=1,
                                               overlap_blend=blend)
-                self.assertEqual(result["inference_config"],
+                config = dict(result["inference_config"])
+                normalization = config.pop("quiet_normalization")
+                self.assertFalse(normalization["enabled"])
+                self.assertEqual(config,
                                  {"chunk_seconds": 4, "context_seconds": 1, "overlap_seconds": 2,
                                   "overlap_blend": blend})
                 decoder.assert_called_once()

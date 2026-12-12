@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-18",
+  "model_version": "12.3",
+  "architecture": "onsets-dual-stft-separate-fan-sustain-large",
+  "checkpoint_format": 18,
+  "trainable_parameters": 19907878,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "feature_width": 576,
+    "hidden_size_per_direction": 336,
+    "gru_layers": 2,
+    "residual_blocks": 1,
+    "event_width": 288,
+    "event_fan_layers": 2,
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "recommended_microbatch_size": 3,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 6,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 127,
+    "optional_cuda_unittest_skipped": 2,
+    "groups": {
+      "v123_model": {"passed": 7, "skipped": 1},
+      "v122_model_regression": {"passed": 6, "skipped": 1},
+      "v123_pipeline": {"passed": 9},
+      "v122_pipeline_regression": {"passed": 7},
+      "continuous_targets": {"passed": 8},
+      "triangular_decoder": {"passed": 13},
+      "gradient_accumulation_and_soft_bce": {"passed": 6},
+      "v123_comparison": {"passed": 5},
+      "shared_older_pipeline_avgf_sustain_playback_loss_overlap_checkpoint_calibration_comparison_readme": {"passed": 66}
+    },
+    "routing": "Finite nonzero gradients for every default-size parameter; independent event CNNs; frame/velocity exclude parallel CNN and event paths; matching-width V12.2/V12.3 graphs are identical.",
+    "timing": "49 onset/offset phase combinations generated with the real triangular target helper decode within 0.5 ms of original events; cached and uncached paths match. Shallow duplicates consolidate; deep-valley 40 ms repetitions survive; long candidate lists use bounded neighbor lookups.",
+    "accumulation": "Unequal batch and incomplete-group gradients match a manually weighted reference; clipping/zeroing/updates occur once per group; logs retain unscaled losses; resume restores settings and counters.",
+    "compatibility": "Legacy targets and decoding remain default without saved event metadata. V12.3 metadata routes through training, validation, calibration, app inference and the comparison tool. AvgF selection and exact 15-epoch LR timing remain intact."
+  },
+  "separate_gpu_accumulation_check": {
+    "report": "diagnostics/v123-gpu-smoke.json",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "precision": "float32",
+    "microbatches": 4,
+    "samples": 12,
+    "optimizer_updates": 2,
+    "peak_allocated_mib": 3510,
+    "peak_reserved_mib": 3904,
+    "all_parameters_and_gradients_finite": true,
+    "limitation": "Short synthetic check only; does not establish full-epoch runtime or recognition quality."
+  },
+  "comparison": {
+    "tool": "diagnostics/compare_v122_v123.py",
+    "ready": true,
+    "trained_quality_comparison_run": false,
+    "reason": "No trained V12.3 checkpoint exists yet.",
+    "metrics": ["onset F1", "onset-plus-offset note F1", "duration errors", "onset/offset timing MAE", "duplicate candidate pairs", "repeated-note recall", "pedal metrics", "runtime"],
+    "limitation": "Close same-pitch predicted pairs can be genuine repetitions. Routing widths, targets, event loss and decoding differ, so a comparison cannot isolate the effect of one change."
+  },
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "recognition_improvement_claimed": false
+}

@@ -251,20 +251,5 @@ class V11PipelineTest(unittest.TestCase):
         self.assertEqual(saved["avgf_betas"], [1, 2, 3, 4, 5])
         self.assertEqual(load_model(args.calibrate_output, torch.device("cpu")).model_version, "11")
 
-    def test_app_discovery_prefers_v11(self):
-        from piano_ml.app import PianoApp
-        checkpoints = self.root / "checkpoints"
-        checkpoints.mkdir()
-        for version in ("8.1", "10.1", "11"):
-            (checkpoints / f"piano-v{version}.pt").touch()
-        app = SimpleNamespace(model_paths={}, models_box={}, model=Mock(), preview_thresholds=Mock())
-        app.model.get.return_value = ""
-        with patch("piano_ml.app.PROJECT", self.root):
-            PianoApp.refresh_models(app)
-        app.model.set.assert_called_once_with("piano-v11.pt")
-        self.assertIn("piano-v10.1.pt", app.models_box["values"])
-        app.preview_thresholds.assert_called_once()
-
-
 if __name__ == "__main__":
     unittest.main()

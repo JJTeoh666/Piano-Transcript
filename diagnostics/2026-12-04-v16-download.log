@@ -1,0 +1,357 @@
+Reading sizes from the official audio and MIDI archive indexes…
+Plan: 118 recordings {'train': 118, 'validation': 0, 'test': 0}; 6.997 GB additional files, approximately 5.975 GB transfer
+[1/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.wav (22.7 MB)
+[1/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.midi (0.0 MB)
+Completed 22.7/6996.8 MB
+[2/118] train 2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.wav (34.5 MB)
+[2/118] train 2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.midi (0.0 MB)
+Completed 57.2/6996.8 MB
+[3/118] train 2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.wav (38.2 MB)
+[3/118] train 2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.midi (0.0 MB)
+Completed 95.4/6996.8 MB
+[4/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.wav (48.7 MB)
+[4/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.midi (0.0 MB)
+Completed 144.1/6996.8 MB
+[5/118] train 2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.wav (23.8 MB)
+[5/118] train 2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.midi (0.0 MB)
+Completed 168.0/6996.8 MB
+[6/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.wav (99.8 MB)
+[6/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.midi (0.1 MB)
+Completed 267.9/6996.8 MB
+[7/118] train 2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.wav (64.1 MB)
+[7/118] train 2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.midi (0.0 MB)
+Completed 332.0/6996.8 MB
+[8/118] train 2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.wav (92.2 MB)
+[8/118] train 2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.midi (0.1 MB)
+Completed 424.2/6996.8 MB
+[9/118] train 2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.wav (77.0 MB)
+[9/118] train 2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.midi (0.1 MB)
+Completed 501.3/6996.8 MB
+[10/118] train 2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.wav (97.5 MB)
+[10/118] train 2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.midi (0.1 MB)
+Completed 598.9/6996.8 MB
+[11/118] train 2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.wav (78.8 MB)
+[11/118] train 2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.midi (0.0 MB)
+Completed 677.8/6996.8 MB
+[12/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.wav (40.9 MB)
+[12/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.midi (0.0 MB)
+Completed 718.6/6996.8 MB
+[13/118] train 2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.wav (82.6 MB)
+[13/118] train 2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.midi (0.1 MB)
+Completed 801.3/6996.8 MB
+[14/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.wav (55.2 MB)
+[14/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.midi (0.0 MB)
+Completed 856.5/6996.8 MB
+[15/118] train 2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.wav (86.1 MB)
+[15/118] train 2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.midi (0.1 MB)
+Completed 942.6/6996.8 MB
+[16/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.wav (28.4 MB)
+[16/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.midi (0.0 MB)
+Completed 971.0/6996.8 MB
+[17/118] train 2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.wav (92.5 MB)
+[17/118] train 2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.midi (0.1 MB)
+Completed 1063.6/6996.8 MB
+[18/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.wav (58.2 MB)
+[18/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.midi (0.0 MB)
+Completed 1121.8/6996.8 MB
+[19/118] train 2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.wav (97.6 MB)
+[19/118] train 2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.midi (0.0 MB)
+Completed 1219.5/6996.8 MB
+[20/118] train 2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.wav (84.2 MB)
+[20/118] train 2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.midi (0.1 MB)
+Completed 1303.7/6996.8 MB
+[21/118] train 2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.wav (93.0 MB)
+[21/118] train 2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.midi (0.1 MB)
+Completed 1396.8/6996.8 MB
+[22/118] train 2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.wav (41.8 MB)
+[22/118] train 2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.midi (0.0 MB)
+Completed 1438.7/6996.8 MB
+[23/118] train 2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.wav (93.9 MB)
+[23/118] train 2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.midi (0.1 MB)
+Completed 1532.6/6996.8 MB
+[24/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.wav (85.7 MB)
+[24/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.midi (0.1 MB)
+Completed 1618.4/6996.8 MB
+[25/118] train 2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.wav (16.2 MB)
+[25/118] train 2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.midi (0.0 MB)
+Completed 1634.6/6996.8 MB
+[26/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.wav (51.6 MB)
+[26/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.midi (0.0 MB)
+Completed 1686.3/6996.8 MB
+[27/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.wav (46.7 MB)
+[27/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.midi (0.0 MB)
+Completed 1733.0/6996.8 MB
+[28/118] train 2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.wav (87.9 MB)
+[28/118] train 2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.midi (0.1 MB)
+Completed 1820.9/6996.8 MB
+[29/118] train 2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.wav (71.3 MB)
+[29/118] train 2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.midi (0.0 MB)
+Completed 1892.2/6996.8 MB
+[30/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.wav (37.6 MB)
+[30/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.midi (0.0 MB)
+Completed 1929.9/6996.8 MB
+[31/118] train 2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.wav (70.4 MB)
+[31/118] train 2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.midi (0.1 MB)
+Completed 2000.3/6996.8 MB
+[32/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.wav (57.2 MB)
+[32/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.midi (0.0 MB)
+Completed 2057.5/6996.8 MB
+[33/118] train 2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.wav (52.3 MB)
+[33/118] train 2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.midi (0.0 MB)
+Completed 2109.8/6996.8 MB
+[34/118] train 2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.wav (44.5 MB)
+[34/118] train 2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.midi (0.0 MB)
+Completed 2154.3/6996.8 MB
+[35/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.wav (91.4 MB)
+[35/118] train 2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.midi (0.1 MB)
+Completed 2245.7/6996.8 MB
+[36/118] train 2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.wav (78.3 MB)
+[36/118] train 2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.midi (0.0 MB)
+Completed 2324.1/6996.8 MB
+[37/118] train 2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.wav (49.8 MB)
+[37/118] train 2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.midi (0.0 MB)
+Completed 2373.9/6996.8 MB
+[38/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.wav (58.4 MB)
+[38/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.midi (0.0 MB)
+Completed 2432.4/6996.8 MB
+[39/118] train 2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.wav (25.5 MB)
+[39/118] train 2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.midi (0.0 MB)
+Completed 2457.9/6996.8 MB
+[40/118] train 2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.wav (38.8 MB)
+[40/118] train 2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.midi (0.0 MB)
+Completed 2496.7/6996.8 MB
+[41/118] train 2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.wav (20.5 MB)
+[41/118] train 2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.midi (0.0 MB)
+Completed 2517.2/6996.8 MB
+[42/118] train 2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.wav (42.3 MB)
+[42/118] train 2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.midi (0.0 MB)
+Completed 2559.5/6996.8 MB
+[43/118] train 2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.wav (32.5 MB)
+[43/118] train 2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.midi (0.0 MB)
+Completed 2592.1/6996.8 MB
+[44/118] train 2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.wav (39.7 MB)
+[44/118] train 2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.midi (0.0 MB)
+Completed 2631.8/6996.8 MB
+[45/118] train 2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.wav (60.6 MB)
+[45/118] train 2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.midi (0.0 MB)
+Completed 2692.4/6996.8 MB
+[46/118] train 2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.wav (46.3 MB)
+[46/118] train 2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.midi (0.1 MB)
+Completed 2738.9/6996.8 MB
+[47/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.wav (63.3 MB)
+[47/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.midi (0.0 MB)
+Completed 2802.2/6996.8 MB
+[48/118] train 2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.wav (59.8 MB)
+[48/118] train 2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.midi (0.0 MB)
+Completed 2862.0/6996.8 MB
+[49/118] train 2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.wav (48.3 MB)
+[49/118] train 2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.midi (0.0 MB)
+Completed 2910.3/6996.8 MB
+[50/118] train 2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.wav (74.0 MB)
+[50/118] train 2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.midi (0.0 MB)
+Completed 2984.4/6996.8 MB
+[51/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.wav (31.9 MB)
+[51/118] train 2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.midi (0.0 MB)
+Completed 3016.3/6996.8 MB
+[52/118] train 2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.wav (88.3 MB)
+[52/118] train 2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.midi (0.1 MB)
+Completed 3104.7/6996.8 MB
+[53/118] train 2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.wav (37.6 MB)
+[53/118] train 2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.midi (0.0 MB)
+Completed 3142.4/6996.8 MB
+[54/118] train 2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.wav (83.8 MB)
+[54/118] train 2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.midi (0.1 MB)
+Completed 3226.3/6996.8 MB
+[55/118] train 2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.wav (38.1 MB)
+[55/118] train 2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.midi (0.0 MB)
+Completed 3264.4/6996.8 MB
+[56/118] train 2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.wav (63.7 MB)
+[56/118] train 2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.midi (0.0 MB)
+Completed 3328.1/6996.8 MB
+[57/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.wav (30.2 MB)
+[57/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.midi (0.0 MB)
+Completed 3358.3/6996.8 MB
+[58/118] train 2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.wav (88.9 MB)
+[58/118] train 2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.midi (0.1 MB)
+Completed 3447.3/6996.8 MB
+[59/118] train 2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.wav (32.4 MB)
+[59/118] train 2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.midi (0.0 MB)
+Completed 3479.7/6996.8 MB
+[60/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.wav (78.5 MB)
+[60/118] train 2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.midi (0.0 MB)
+Completed 3558.2/6996.8 MB
+[61/118] train 2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.wav (91.3 MB)
+[61/118] train 2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.midi (0.1 MB)
+Completed 3649.6/6996.8 MB
+[62/118] train 2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.wav (54.8 MB)
+[62/118] train 2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.midi (0.0 MB)
+Completed 3704.4/6996.8 MB
+[63/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.wav (28.9 MB)
+[63/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.midi (0.0 MB)
+Completed 3733.4/6996.8 MB
+[64/118] train 2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.wav (82.1 MB)
+[64/118] train 2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.midi (0.0 MB)
+Completed 3815.5/6996.8 MB
+[65/118] train 2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.wav (70.5 MB)
+[65/118] train 2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.midi (0.0 MB)
+Completed 3886.0/6996.8 MB
+[66/118] train 2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.wav (81.8 MB)
+[66/118] train 2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.midi (0.0 MB)
+Completed 3967.9/6996.8 MB
+[67/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.wav (67.1 MB)
+[67/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.midi (0.0 MB)
+Completed 4035.0/6996.8 MB
+[68/118] train 2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.wav (36.5 MB)
+[68/118] train 2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.midi (0.0 MB)
+Completed 4071.6/6996.8 MB
+[69/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.wav (39.4 MB)
+[69/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.midi (0.0 MB)
+Completed 4111.0/6996.8 MB
+[70/118] train 2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.wav (31.8 MB)
+[70/118] train 2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.midi (0.0 MB)
+Completed 4142.8/6996.8 MB
+[71/118] train 2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.wav (93.2 MB)
+[71/118] train 2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.midi (0.1 MB)
+Completed 4236.0/6996.8 MB
+[72/118] train 2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.wav (29.2 MB)
+[72/118] train 2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.midi (0.0 MB)
+Completed 4265.2/6996.8 MB
+[73/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.wav (37.5 MB)
+[73/118] train 2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.midi (0.0 MB)
+Completed 4302.8/6996.8 MB
+[74/118] train 2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.wav (95.0 MB)
+[74/118] train 2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.midi (0.1 MB)
+Completed 4397.8/6996.8 MB
+[75/118] train 2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.wav (72.7 MB)
+[75/118] train 2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.midi (0.0 MB)
+Completed 4470.6/6996.8 MB
+[76/118] train 2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.wav (79.9 MB)
+[76/118] train 2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.midi (0.1 MB)
+Completed 4550.6/6996.8 MB
+[77/118] train 2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.wav (41.7 MB)
+[77/118] train 2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.midi (0.0 MB)
+Completed 4592.2/6996.8 MB
+[78/118] train 2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.wav (37.2 MB)
+[78/118] train 2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.midi (0.0 MB)
+Completed 4629.4/6996.8 MB
+[79/118] train 2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.wav (58.7 MB)
+[79/118] train 2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.midi (0.0 MB)
+Completed 4688.2/6996.8 MB
+[80/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.wav (74.2 MB)
+[80/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.midi (0.0 MB)
+Completed 4762.4/6996.8 MB
+[81/118] train 2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.wav (53.7 MB)
+[81/118] train 2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.midi (0.0 MB)
+Completed 4816.2/6996.8 MB
+[82/118] train 2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.wav (47.0 MB)
+[82/118] train 2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.midi (0.0 MB)
+Completed 4863.3/6996.8 MB
+[83/118] train 2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.wav (46.5 MB)
+[83/118] train 2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.midi (0.0 MB)
+Completed 4909.8/6996.8 MB
+[84/118] train 2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.wav (58.0 MB)
+[84/118] train 2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.midi (0.0 MB)
+Completed 4967.8/6996.8 MB
+[85/118] train 2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.wav (70.2 MB)
+[85/118] train 2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.midi (0.0 MB)
+Completed 5038.0/6996.8 MB
+[86/118] train 2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.wav (23.3 MB)
+[86/118] train 2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.midi (0.0 MB)
+Completed 5061.3/6996.8 MB
+[87/118] train 2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.wav (59.6 MB)
+[87/118] train 2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.midi (0.0 MB)
+Completed 5120.9/6996.8 MB
+[88/118] train 2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.wav (40.1 MB)
+[88/118] train 2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.midi (0.0 MB)
+Completed 5161.0/6996.8 MB
+[89/118] train 2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.wav (96.1 MB)
+[89/118] train 2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.midi (0.1 MB)
+Completed 5257.2/6996.8 MB
+[90/118] train 2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.wav (53.7 MB)
+[90/118] train 2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.midi (0.0 MB)
+Completed 5310.9/6996.8 MB
+[91/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.wav (79.9 MB)
+[91/118] train 2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.midi (0.1 MB)
+Completed 5390.9/6996.8 MB
+[92/118] train 2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.wav (81.4 MB)
+[92/118] train 2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.midi (0.1 MB)
+Completed 5472.3/6996.8 MB
+[93/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.wav (41.9 MB)
+[93/118] train 2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.midi (0.0 MB)
+Completed 5514.2/6996.8 MB
+[94/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.wav (89.7 MB)
+[94/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.midi (0.1 MB)
+Completed 5603.9/6996.8 MB
+[95/118] train 2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.wav (28.1 MB)
+[95/118] train 2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.midi (0.0 MB)
+Completed 5632.0/6996.8 MB
+[96/118] train 2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.wav (28.9 MB)
+[96/118] train 2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.midi (0.0 MB)
+Completed 5660.9/6996.8 MB
+[97/118] train 2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.wav (96.8 MB)
+[97/118] train 2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.midi (0.1 MB)
+Completed 5757.8/6996.8 MB
+[98/118] train 2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.wav (93.2 MB)
+[98/118] train 2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.midi (0.1 MB)
+Completed 5851.1/6996.8 MB
+[99/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.wav (60.2 MB)
+[99/118] train 2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.midi (0.0 MB)
+Completed 5911.4/6996.8 MB
+[100/118] train 2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.wav (69.3 MB)
+[100/118] train 2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.midi (0.0 MB)
+Completed 5980.8/6996.8 MB
+[101/118] train 2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.wav (80.0 MB)
+[101/118] train 2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.midi (0.1 MB)
+Completed 6060.8/6996.8 MB
+[102/118] train 2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.wav (62.5 MB)
+[102/118] train 2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.midi (0.0 MB)
+Completed 6123.4/6996.8 MB
+[103/118] train 2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.wav (36.6 MB)
+[103/118] train 2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.midi (0.0 MB)
+Completed 6160.0/6996.8 MB
+[104/118] train 2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.wav (59.2 MB)
+[104/118] train 2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.midi (0.0 MB)
+Completed 6219.2/6996.8 MB
+[105/118] train 2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.wav (81.0 MB)
+[105/118] train 2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.midi (0.1 MB)
+Completed 6300.3/6996.8 MB
+[106/118] train 2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.wav (22.4 MB)
+[106/118] train 2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.midi (0.0 MB)
+Completed 6322.7/6996.8 MB
+[107/118] train 2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.wav (92.7 MB)
+[107/118] train 2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.midi (0.1 MB)
+Completed 6415.5/6996.8 MB
+[108/118] train 2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.wav (86.1 MB)
+[108/118] train 2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.midi (0.1 MB)
+Completed 6501.7/6996.8 MB
+[109/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.wav (49.1 MB)
+[109/118] train 2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.midi (0.0 MB)
+Completed 6550.8/6996.8 MB
+[110/118] train 2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.wav (37.9 MB)
+[110/118] train 2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.midi (0.0 MB)
+Completed 6588.8/6996.8 MB
+[111/118] train 2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.wav (80.2 MB)
+[111/118] train 2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.midi (0.1 MB)
+Completed 6669.0/6996.8 MB
+[112/118] train 2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.wav (21.9 MB)
+[112/118] train 2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.midi (0.0 MB)
+Completed 6691.0/6996.8 MB
+[113/118] train 2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.wav (59.8 MB)
+[113/118] train 2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.midi (0.0 MB)
+Completed 6750.8/6996.8 MB
+[114/118] train 2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.wav (44.9 MB)
+[114/118] train 2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.midi (0.0 MB)
+Completed 6795.8/6996.8 MB
+[115/118] train 2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.wav (21.6 MB)
+[115/118] train 2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.midi (0.0 MB)
+Completed 6817.4/6996.8 MB
+[116/118] train 2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.wav (87.5 MB)
+[116/118] train 2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.midi (0.1 MB)
+Completed 6904.9/6996.8 MB
+[117/118] train 2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.wav (27.2 MB)
+[117/118] train 2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.midi (0.0 MB)
+Completed 6932.2/6996.8 MB
+[118/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.wav (64.6 MB)
+[118/118] train 2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.midi (0.0 MB)
+Completed 6996.8/6996.8 MB
+Ready: verified 6.997 GB in 118 paired recordings in C:\jj\AI\data\maestro

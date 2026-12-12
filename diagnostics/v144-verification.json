@@ -1,0 +1,118 @@
+{
+  "model_version": "14.4",
+  "total_parameters": 30759926,
+  "trainable_with_fixed_thresholds": 30759923,
+  "cnn_hidden_width": 1024,
+  "orthogonal_weight": 0.003,
+  "documented_batch_size": 16,
+  "documented_accumulation_steps": 1,
+  "python_tests": 296,
+  "python_passed": true,
+  "javascript_tests": 21,
+  "javascript_passed": true,
+  "gpu_check": {
+    "schema": "v144_gpu_smoke_v1",
+    "model_version": "14.4",
+    "client_date": "2026-11-29",
+    "created_at": "2026-11-29T14:57:30.430886+00:00",
+    "run": true,
+    "status": "passed",
+    "effective_batch_size": 16,
+    "seconds_per_window": 4,
+    "frames": 201,
+    "dtype": "float32",
+    "fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "synthetic_inputs": true,
+    "long_training_started": false,
+    "full_benchmark_started": false,
+    "dataset_changed": false,
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "utilization_before_percent": 0,
+    "memory_used_before_mib": 743,
+    "total_memory_mib": 6141,
+    "trials": [
+      {
+        "batch_size": 16,
+        "accumulation_steps": 1,
+        "effective_batch_size": 16,
+        "optimizer_updates": 2,
+        "total_parameters": 30759926,
+        "trainable_parameters": 30759923,
+        "uses_cudnn_gru": false,
+        "correction_uses_cudnn_gru": false,
+        "status": "passed",
+        "updates": [
+          {
+            "optimizer_step": 1,
+            "metrics": {
+              "total_loss": 3.136376520153135,
+              "frame_bce": 0.7107723355293274,
+              "loss_components": {
+                "frame": 0.7246549725532532,
+                "onset": 0.7462738156318665,
+                "offset": 0.6954571604728699,
+                "release": 0.45592474937438965,
+                "velocity": 0.006481815129518509,
+                "pedal": 0.5065862536430359,
+                "threshold": 0.0,
+                "orthogonal": 0.000997682511806488
+              },
+              "orthogonal_loss": 0.33256083726882935,
+              "supervised_loss": 3.1353788376413285,
+              "microbatches": 1,
+              "samples": 16,
+              "optimizer_steps": 1
+            },
+            "threshold_loss": 0.0
+          },
+          {
+            "optimizer_step": 2,
+            "metrics": {
+              "total_loss": 2.551539494539611,
+              "frame_bce": 0.6409255862236023,
+              "loss_components": {
+                "frame": 0.6424923539161682,
+                "onset": 0.601893424987793,
+                "offset": 0.5597714781761169,
+                "release": 0.416488915681839,
+                "velocity": 0.0012567380908876657,
+                "pedal": 0.3286372721195221,
+                "threshold": 0.0,
+                "orthogonal": 0.0009992857575416565
+              },
+              "orthogonal_loss": 0.3330952525138855,
+              "supervised_loss": 2.550540208782069,
+              "microbatches": 1,
+              "samples": 16,
+              "optimizer_steps": 1
+            },
+            "threshold_loss": 0.0
+          }
+        ],
+        "all_gradients_finite": true,
+        "all_trainable_gradients_nonzero_after_second_update": true,
+        "thresholds_unchanged": true,
+        "elapsed_seconds": 5.017,
+        "peak_allocated_mib": 1402.0,
+        "peak_reserved_mib": 1490.0
+      }
+    ],
+    "selected_batch_size": 16,
+    "selected_accumulation_steps": 1
+  },
+  "graph_source_hashes_verified": true,
+  "graph_nodes": 3541,
+  "graph_edges": 11241,
+  "screenshots": [
+    "diagnostics/v144-architecture.png",
+    "diagnostics/v144-cnn-paths.png",
+    "diagnostics/v144-desktop.png"
+  ],
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false
+}

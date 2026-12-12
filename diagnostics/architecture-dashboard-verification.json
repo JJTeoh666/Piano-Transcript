@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-03",
+  "scope": "Local benchmark graphs, recognition summary score, and architecture explorer",
+  "urls": {
+    "benchmarks": "http://127.0.0.1:8767/training#benchmarks",
+    "architectures": "http://127.0.0.1:8767/models"
+  },
+  "existing_completed_full_results": 15,
+  "architecture_versions": 16,
+  "checks": {
+    "python_passed": 31,
+    "javascript_passed": 9,
+    "failed": 0,
+    "diff_whitespace": "passed",
+    "python_report": "diagnostics/architecture-dashboard-checks.json"
+  },
+  "parameter_counts": {
+    "12.2": 9988582, "12.3": 19907878, "12.4": 19909894,
+    "12.5": 20243718, "12.6": 20057206, "12.7": 20058318,
+    "12.8": 20058318, "12.9": 18896878, "13": 19958182,
+    "13.1": 19888998, "13.2": 18051942, "13.3": 19952582,
+    "13.4": 19955270, "13.5": 20014150, "13.6": 20014150,
+    "13.7": 23164486
+  },
+  "inspection": {
+    "device": "CPU only",
+    "workers": 1,
+    "timeout_seconds": 90,
+    "cache_entries": 64,
+    "all_versions_counts_shapes_routing": "passed",
+    "v12_8_frames": 401,
+    "other_versions_frames": 201,
+    "shared_middle_v13_5_plain_v13_6_independent_v13_7": "passed",
+    "source_and_checkpoint_replacement_cache_invalidation": "passed",
+    "dashboard_poll_without_model_or_checkpoint_work": "passed",
+    "unknown_identifiers_and_origin_guards": "passed"
+  },
+  "score": {
+    "policy": "duration_quality_v1",
+    "weights": {"held_out_note_f1": 0.45, "held_out_onset_f1": 0.15, "offset_quality": 0.30, "held_out_pedal_f1": 0.10},
+    "offset_quality": "1 / (1 + offset_mae_ms / 50)",
+    "missing_components": "Not recorded; weights are not redistributed",
+    "top_existing_result": "piano-v12.2",
+    "top_existing_score": 57.35695755449076,
+    "benchmark_backend_ranking": "unchanged"
+  },
+  "browser_checks": {
+    "seven_charts_and_fifteen_rows": "passed",
+    "two_model_filter_and_reload_persistence": "passed; scores unchanged",
+    "json_download": "passed; two selected rows and exact score contributions",
+    "csv_download": "passed; fifteen visible rows and all metric/contribution columns",
+    "png_download": "passed; PNG signature and nonempty image",
+    "frozen_snapshot_row_navigation": "passed; V13.7 frozen configuration and recorded trainable count",
+    "frozen_fold_and_overlap_settings": "passed",
+    "v12_8_without_training_log": "passed; 10 ms and 401 frames",
+    "keyboard_stage_selection": "passed; Enter selects pedal residual stage",
+    "layer_search_expand_collapse": "passed",
+    "desktop_layout": "checked at 1280 px",
+    "narrow_layout": "checked at actual 552 px; no horizontal page overflow",
+    "viewport_override_limit": "The IAB ignored the requested 390 px override; 390 px is not claimed as tested"
+  },
+  "screenshots": [
+    "diagnostics/benchmark-dashboard-2026-11-03.jpg",
+    "diagnostics/benchmark-score-graph-2026-11-03.jpg",
+    "diagnostics/benchmark-dashboard-full-2026-11-03.jpg",
+    "diagnostics/model-architecture-2026-11-03.jpg",
+    "diagnostics/model-routing-2026-11-03.jpg"
+  ],
+  "benchmark_runs_launched": 0,
+  "training_runs_launched": 0,
+  "dataset_changes": false,
+  "site_publication": false,
+  "server_left_running": true
+}

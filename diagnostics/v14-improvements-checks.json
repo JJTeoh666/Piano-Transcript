@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-11",
+  "modules": [
+    "tests.test_release_hysteresis",
+    "tests.test_release_integration",
+    "tests.test_window_sampling",
+    "tests.test_sampling_experiments",
+    "tests.test_duration_study",
+    "tests.test_v141_model",
+    "tests.test_v141_pipeline",
+    "tests.test_v141_inference",
+    "tests.test_v141_app",
+    "tests.test_v14_model",
+    "tests.test_v14_pipeline",
+    "tests.test_v14_inference",
+    "tests.test_v14_app",
+    "tests.test_v1381",
+    "tests.test_v137_model",
+    "tests.test_v137_pipeline",
+    "tests.test_gradient_accumulation",
+    "tests.test_fixed_threshold_training",
+    "tests.test_threshold_evaluation",
+    "tests.test_loss_reporting",
+    "tests.test_incremental_comparison",
+    "tests.test_training_improvements",
+    "tests.test_architecture_catalog",
+    "tests.test_inference_overlap",
+    "tests.test_quiet_inference",
+    "tests.test_app_normalization",
+    "tests.test_v123_targets",
+    "tests.test_v123_decode",
+    "tests.test_v11_sustain",
+    "tests.test_v11_playback",
+    "tests.test_web"
+  ],
+  "tests": 252,
+  "passed": true,
+  "elapsed_seconds": 92.656,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false,
+  "gpu_check": {
+    "schema": "v14_sampling_preflight_v1",
+    "model_version": "14",
+    "created_at": "2026-11-11T03:16:27.019123+00:00",
+    "run": true,
+    "status": "passed",
+    "effective_batch_size": 12,
+    "seconds_per_window": 4,
+    "frames": 201,
+    "dtype": "float32",
+    "fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "synthetic_inputs": true,
+    "long_training_started": false,
+    "dataset_changed": false,
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "utilization_before_percent": 0,
+    "memory_used_before_mib": 344,
+    "total_memory_mib": 6141,
+    "trials": [
+      {
+        "batch_size": 12,
+        "accumulation_steps": 1,
+        "effective_batch_size": 12,
+        "total_parameters": 30240838,
+        "trainable_parameters": 30240835,
+        "uses_cudnn_gru": false,
+        "status": "passed",
+        "metrics": {
+          "total_loss": 3.1454200744628906,
+          "frame_bce": 0.7115343809127808,
+          "loss_components": {
+            "frame": 0.7253533601760864,
+            "onset": 0.74626624584198,
+            "offset": 0.6947484612464905,
+            "release": 0.4655434787273407,
+            "velocity": 0.007502725347876549,
+            "pedal": 0.5060057640075684,
+            "threshold": 0.0
+          },
+          "microbatches": 1,
+          "samples": 12,
+          "optimizer_steps": 1
+        },
+        "elapsed_seconds": 2.582,
+        "peak_allocated_mib": 850.7,
+        "peak_reserved_mib": 1012.0
+      }
+    ],
+    "selected_batch_size": 12,
+    "selected_accumulation_steps": 1,
+    "selected_pair": {
+      "batch_size": 12,
+      "accumulation_steps": 1
+    }
+  },
+  "website_checks": {
+    "passed": true,
+    "tests": 18
+  },
+  "cached_smoke": {
+    "report": "diagnostics/comparisons/v14-duration-smoke/study.json",
+    "recordings": 2,
+    "seconds_per_recording": 8,
+    "model_forward_passes": 0,
+    "identical_primary_best_note_recognizer": true,
+    "baseline_note_f1": 0.8615384615384616,
+    "candidate_note_f1": 0.8615384615384616,
+    "quality_improvement_demonstrated": false
+  },
+  "prepared_experiments": {
+    "commands": "checkpoints/v14-sampling/commands.ps1.txt",
+    "runs": 2,
+    "epochs_per_run": 100,
+    "commands_parsed_without_training": true,
+    "dataset_manifest_sha256": "ed7227612110ec25b0b2fbe6520a7fd18e505b0159fbe2d44b9413965e294633",
+    "historical_benchmark_unchanged": true
+  },
+  "graphify": {
+    "updated_at": "2026-11-11T03:25:21.510102+00:00",
+    "nodes": 3235,
+    "edges": 10464,
+    "coverage": {
+      "C:\\jj\\AI\\README.md": 1868
+    }
+  }
+}

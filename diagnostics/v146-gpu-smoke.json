@@ -1,0 +1,26 @@
+{
+  "schema": "v146_gpu_smoke_v1",
+  "model_version": "14.6",
+  "client_date": "2026-12-01",
+  "created_at": "2026-12-01T08:15:49.052466+00:00",
+  "run": false,
+  "status": "skipped",
+  "effective_batch_size": 16,
+  "seconds_per_window": 4,
+  "frames": 201,
+  "dtype": "float32",
+  "fixed_thresholds": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "synthetic_inputs": true,
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "utilization_before_percent": 30,
+  "memory_used_before_mib": 2181,
+  "total_memory_mib": 6141,
+  "reason": "GPU was active; no optimizer trial was launched."
+}

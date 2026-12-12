@@ -1,0 +1,2938 @@
+{
+ "date": "2026-12-06",
+ "command": "python -m benchmarks.sheet_analysis",
+ "synthetic_set": "84 generated pieces (benchmarks/sheet_analysis/synth.py) with known beats/meter/downbeat/key: 2/4, 3/4, 4/4, 6/8, 12/8; Alberti, 16th/triplet arpeggios, waltz, chorale, melody; 0-12% tempo drift + phrase-end ritardando; 5-25 ms jitter. The previous analyzer always assumed 4/4.",
+ "synthetic_metrics": "tempo: quarter BPM within 6%; tempo_oct: within 6% allowing x2/x3/x1.5 levels; beatf1: beat F-measure +-70 ms; down: downbeat F > 0.5 (+-100 ms); meter: exact (2/4~4/4, 6/8~12/8); meter_family: duple vs triple bars",
+ "synthetic": {
+  "before": {
+   "tempo": 0.345,
+   "tempo_oct": 0.667,
+   "beatf1": 0.475,
+   "down": 0.167,
+   "meter": 0.429,
+   "meter_family": 0.714,
+   "key": 1.0
+  },
+  "after": {
+   "tempo": 0.619,
+   "tempo_oct": 0.94,
+   "beatf1": 0.868,
+   "down": 0.917,
+   "meter": 0.69,
+   "meter_family": 0.94,
+   "key": 1.0
+  }
+ },
+ "maestro_keys": {
+  "n": 323,
+  "before": 0.774,
+  "after": 0.867,
+  "after_held_out_half": 0.863,
+  "note": "key named in the MAESTRO title; multi-movement works and Picardy endings make some labels ambiguous. Weights were chosen on the even-indexed half."
+ },
+ "maestro_grid_and_notation": {
+  "n": 90,
+  "grid_error_median_before": 0.0425,
+  "grid_error_median_after": 0.0233,
+  "notation": {
+   "old_analyzer_constant_tempo": {
+    "events_per_note": 0.972,
+    "rests_per_note": 0.16,
+    "ties_per_note": 0.102,
+    "residual_ms": 33.173
+   },
+   "new_constant_tempo": {
+    "events_per_note": 0.962,
+    "rests_per_note": 0.171,
+    "ties_per_note": 0.097,
+    "residual_ms": 32.358
+   },
+   "new_follow_tracked_beats": {
+    "events_per_note": 0.884,
+    "rests_per_note": 0.133,
+    "ties_per_note": 0.042,
+    "residual_ms": 16.51
+   }
+  }
+ },
+ "seconds": 94.9,
+ "synthetic_rows": [
+  [
+   "alberti",
+   [
+    2,
+    4
+   ],
+   58.0,
+   115.4,
+   [
+    4,
+    4
+   ],
+   0.64,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   146.8,
+   146.3,
+   [
+    3,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "alberti",
+   [
+    4,
+    4
+   ],
+   63.9,
+   127.7,
+   [
+    4,
+    4
+   ],
+   0.65,
+   true
+  ],
+  [
+   "compound_arp",
+   [
+    6,
+    8
+   ],
+   70.3,
+   139.5,
+   [
+    3,
+    4
+   ],
+   0.49,
+   true
+  ],
+  [
+   "compound_arp",
+   [
+    12,
+    8
+   ],
+   124.6,
+   125.0,
+   [
+    12,
+    8
+   ],
+   0.98,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   136.4,
+   136.4,
+   [
+    3,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "alberti",
+   [
+    4,
+    4
+   ],
+   108.4,
+   107.1,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    2,
+    4
+   ],
+   93.6,
+   115.4,
+   [
+    4,
+    4
+   ],
+   0.43,
+   false
+  ],
+  [
+   "arpeggio16",
+   [
+    3,
+    4
+   ],
+   156.9,
+   117.6,
+   [
+    4,
+    4
+   ],
+   0.31,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    4,
+    4
+   ],
+   94.7,
+   191.5,
+   [
+    12,
+    8
+   ],
+   0.28,
+   false
+  ],
+  [
+   "chorale",
+   [
+    6,
+    8
+   ],
+   102.2,
+   68.2,
+   [
+    4,
+    4
+   ],
+   0.9,
+   true
+  ],
+  [
+   "melody",
+   [
+    12,
+    8
+   ],
+   100.2,
+   100.0,
+   [
+    6,
+    8
+   ],
+   0.99,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    3,
+    4
+   ],
+   126.7,
+   127.7,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    4,
+    4
+   ],
+   129.3,
+   127.7,
+   [
+    4,
+    4
+   ],
+   0.86,
+   true
+  ],
+  [
+   "triplets",
+   [
+    2,
+    4
+   ],
+   128.4,
+   195.7,
+   [
+    12,
+    8
+   ],
+   0.93,
+   true
+  ],
+  [
+   "triplets",
+   [
+    3,
+    4
+   ],
+   109.5,
+   163.6,
+   [
+    9,
+    8
+   ],
+   0.94,
+   true
+  ],
+  [
+   "triplets",
+   [
+    4,
+    4
+   ],
+   106.7,
+   160.7,
+   [
+    12,
+    8
+   ],
+   0.98,
+   true
+  ],
+  [
+   "chorale",
+   [
+    6,
+    8
+   ],
+   144.8,
+   96.8,
+   [
+    4,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "compound_arp",
+   [
+    12,
+    8
+   ],
+   99.5,
+   98.9,
+   [
+    6,
+    8
+   ],
+   0.97,
+   true
+  ],
+  [
+   "triplets",
+   [
+    3,
+    4
+   ],
+   138.2,
+   139.5,
+   [
+    3,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "triplets",
+   [
+    4,
+    4
+   ],
+   139.6,
+   139.5,
+   [
+    4,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "waltz",
+   [
+    2,
+    4
+   ],
+   127.7,
+   130.4,
+   [
+    3,
+    4
+   ],
+   0.96,
+   false
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   56.6,
+   56.6,
+   [
+    3,
+    4
+   ],
+   0.99,
+   true
+  ],
+  [
+   "waltz",
+   [
+    4,
+    4
+   ],
+   56.3,
+   56.1,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "chorale",
+   [
+    6,
+    8
+   ],
+   75.5,
+   50.4,
+   [
+    4,
+    4
+   ],
+   0.93,
+   true
+  ],
+  [
+   "melody",
+   [
+    12,
+    8
+   ],
+   143.7,
+   142.9,
+   [
+    12,
+    8
+   ],
+   0.96,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   125.3,
+   125.0,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "waltz",
+   [
+    4,
+    4
+   ],
+   131.9,
+   130.4,
+   [
+    4,
+    4
+   ],
+   0.98,
+   true
+  ],
+  [
+   "chorale",
+   [
+    2,
+    4
+   ],
+   68.6,
+   68.2,
+   [
+    4,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "chorale",
+   [
+    3,
+    4
+   ],
+   92.7,
+   92.3,
+   [
+    3,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "chorale",
+   [
+    4,
+    4
+   ],
+   120.5,
+   121.2,
+   [
+    4,
+    4
+   ],
+   0.98,
+   true
+  ],
+  [
+   "chorale",
+   [
+    6,
+    8
+   ],
+   68.7,
+   90.9,
+   [
+    2,
+    4
+   ],
+   0.66,
+   true
+  ],
+  [
+   "chorale",
+   [
+    12,
+    8
+   ],
+   72.4,
+   96.8,
+   [
+    2,
+    4
+   ],
+   0.66,
+   false
+  ],
+  [
+   "chorale",
+   [
+    3,
+    4
+   ],
+   124.1,
+   122.4,
+   [
+    3,
+    4
+   ],
+   0.93,
+   true
+  ],
+  [
+   "chorale",
+   [
+    4,
+    4
+   ],
+   118.8,
+   120.0,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "melody",
+   [
+    2,
+    4
+   ],
+   136.7,
+   133.3,
+   [
+    2,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "melody",
+   [
+    3,
+    4
+   ],
+   163.2,
+   162.2,
+   [
+    3,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "melody",
+   [
+    4,
+    4
+   ],
+   65.0,
+   130.4,
+   [
+    4,
+    4
+   ],
+   0.66,
+   true
+  ],
+  [
+   "melody",
+   [
+    6,
+    8
+   ],
+   98.2,
+   97.8,
+   [
+    6,
+    8
+   ],
+   0.99,
+   true
+  ],
+  [
+   "melody",
+   [
+    12,
+    8
+   ],
+   93.7,
+   93.7,
+   [
+    12,
+    8
+   ],
+   0.72,
+   true
+  ],
+  [
+   "melody",
+   [
+    3,
+    4
+   ],
+   149.3,
+   150.0,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "melody",
+   [
+    4,
+    4
+   ],
+   79.4,
+   78.9,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "mixed",
+   [
+    2,
+    4
+   ],
+   57.3,
+   113.2,
+   [
+    4,
+    4
+   ],
+   0.65,
+   true
+  ],
+  [
+   "mixed",
+   [
+    3,
+    4
+   ],
+   130.4,
+   130.4,
+   [
+    3,
+    4
+   ],
+   0.94,
+   true
+  ],
+  [
+   "mixed",
+   [
+    4,
+    4
+   ],
+   113.4,
+   115.4,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "mixed",
+   [
+    6,
+    8
+   ],
+   102.2,
+   69.0,
+   [
+    4,
+    4
+   ],
+   0.91,
+   true
+  ],
+  [
+   "mixed",
+   [
+    12,
+    8
+   ],
+   62.5,
+   83.3,
+   [
+    4,
+    4
+   ],
+   0.62,
+   true
+  ],
+  [
+   "mixed",
+   [
+    3,
+    4
+   ],
+   101.1,
+   101.7,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "mixed",
+   [
+    4,
+    4
+   ],
+   69.0,
+   136.4,
+   [
+    4,
+    4
+   ],
+   0.64,
+   true
+  ],
+  [
+   "alberti",
+   [
+    2,
+    4
+   ],
+   99.1,
+   98.4,
+   [
+    4,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   94.4,
+   93.7,
+   [
+    3,
+    4
+   ],
+   0.94,
+   true
+  ],
+  [
+   "alberti",
+   [
+    4,
+    4
+   ],
+   114.6,
+   115.4,
+   [
+    4,
+    4
+   ],
+   0.99,
+   true
+  ],
+  [
+   "melody",
+   [
+    6,
+    8
+   ],
+   105.9,
+   105.9,
+   [
+    12,
+    8
+   ],
+   0.94,
+   true
+  ],
+  [
+   "chorale",
+   [
+    12,
+    8
+   ],
+   104.3,
+   69.8,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   115.0,
+   115.4,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "alberti",
+   [
+    4,
+    4
+   ],
+   70.6,
+   142.9,
+   [
+    4,
+    4
+   ],
+   0.66,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    2,
+    4
+   ],
+   104.3,
+   107.1,
+   [
+    4,
+    4
+   ],
+   0.88,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    3,
+    4
+   ],
+   118.0,
+   122.4,
+   [
+    3,
+    4
+   ],
+   0.75,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    4,
+    4
+   ],
+   77.5,
+   155.2,
+   [
+    12,
+    8
+   ],
+   0.29,
+   false
+  ],
+  [
+   "compound_arp",
+   [
+    6,
+    8
+   ],
+   144.4,
+   138.5,
+   [
+    12,
+    8
+   ],
+   0.86,
+   true
+  ],
+  [
+   "melody",
+   [
+    12,
+    8
+   ],
+   73.5,
+   146.3,
+   [
+    3,
+    4
+   ],
+   0.49,
+   false
+  ],
+  [
+   "arpeggio16",
+   [
+    3,
+    4
+   ],
+   114.8,
+   115.4,
+   [
+    3,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "arpeggio16",
+   [
+    4,
+    4
+   ],
+   61.8,
+   122.4,
+   [
+    4,
+    4
+   ],
+   0.65,
+   true
+  ],
+  [
+   "triplets",
+   [
+    2,
+    4
+   ],
+   84.8,
+   129.5,
+   [
+    6,
+    8
+   ],
+   0.91,
+   true
+  ],
+  [
+   "triplets",
+   [
+    3,
+    4
+   ],
+   121.3,
+   120.0,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "triplets",
+   [
+    4,
+    4
+   ],
+   86.0,
+   127.7,
+   [
+    6,
+    8
+   ],
+   0.84,
+   true
+  ],
+  [
+   "compound_arp",
+   [
+    6,
+    8
+   ],
+   141.2,
+   93.7,
+   [
+    4,
+    4
+   ],
+   0.94,
+   true
+  ],
+  [
+   "compound_arp",
+   [
+    12,
+    8
+   ],
+   144.0,
+   96.8,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "triplets",
+   [
+    3,
+    4
+   ],
+   157.8,
+   157.9,
+   [
+    3,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "triplets",
+   [
+    4,
+    4
+   ],
+   65.1,
+   97.6,
+   [
+    6,
+    8
+   ],
+   0.92,
+   true
+  ],
+  [
+   "waltz",
+   [
+    2,
+    4
+   ],
+   130.0,
+   130.4,
+   [
+    3,
+    4
+   ],
+   0.91,
+   false
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   119.6,
+   117.6,
+   [
+    3,
+    4
+   ],
+   0.94,
+   true
+  ],
+  [
+   "waltz",
+   [
+    4,
+    4
+   ],
+   134.3,
+   136.4,
+   [
+    4,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "melody",
+   [
+    6,
+    8
+   ],
+   101.3,
+   101.7,
+   [
+    6,
+    8
+   ],
+   0.92,
+   true
+  ],
+  [
+   "chorale",
+   [
+    12,
+    8
+   ],
+   88.2,
+   58.8,
+   [
+    4,
+    4
+   ],
+   0.98,
+   true
+  ],
+  [
+   "waltz",
+   [
+    3,
+    4
+   ],
+   100.8,
+   98.4,
+   [
+    3,
+    4
+   ],
+   0.91,
+   true
+  ],
+  [
+   "waltz",
+   [
+    4,
+    4
+   ],
+   159.3,
+   157.9,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "chorale",
+   [
+    2,
+    4
+   ],
+   75.3,
+   75.9,
+   [
+    4,
+    4
+   ],
+   0.93,
+   true
+  ],
+  [
+   "chorale",
+   [
+    3,
+    4
+   ],
+   87.0,
+   87.0,
+   [
+    3,
+    4
+   ],
+   0.98,
+   true
+  ],
+  [
+   "chorale",
+   [
+    4,
+    4
+   ],
+   92.8,
+   92.3,
+   [
+    4,
+    4
+   ],
+   0.96,
+   true
+  ],
+  [
+   "chorale",
+   [
+    6,
+    8
+   ],
+   106.6,
+   70.6,
+   [
+    4,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "chorale",
+   [
+    12,
+    8
+   ],
+   89.5,
+   60.0,
+   [
+    4,
+    4
+   ],
+   0.97,
+   true
+  ],
+  [
+   "chorale",
+   [
+    3,
+    4
+   ],
+   159.0,
+   157.9,
+   [
+    3,
+    4
+   ],
+   0.95,
+   true
+  ],
+  [
+   "chorale",
+   [
+    4,
+    4
+   ],
+   64.7,
+   64.5,
+   [
+    4,
+    4
+   ],
+   0.98,
+   true
+  ]
+ ],
+ "key_rows": [
+  [
+   "Etude in D-flat Major, Op. 8 No. 10",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Fantasy Op. 28 in B Minor",
+   false,
+   "B major"
+  ],
+  [
+   "Fantasy in B Minor, Op. 28",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata No. 10 in B Minor",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in B Minor, K. 197",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in B Minor, K. 27",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in B Minor, K. 87",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in B Minor, L. 33",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in C Major, K. 179",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, K. 513",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Minor, K. 84",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in D Major, K. 119",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K. 145",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K. 430",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Minor, K. 141",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata in D Minor, K. 141",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata in G Major, K. 146",
+   true,
+   "G major"
+  ],
+  [
+   "Sonata in G Major, K. 455",
+   true,
+   "G major"
+  ],
+  [
+   "Lyric Piece in A Minor, “Waltz,” Op. 12 No. 2",
+   true,
+   "A minor"
+  ],
+  [
+   "Lyric Piece in E Minor, “Valse-Impromptu,” Op. 47 No.1",
+   true,
+   "E minor"
+  ],
+  [
+   "Lyric Piece in E Minor, “Waltz,” Op. 38 No. 7",
+   true,
+   "E minor"
+  ],
+  [
+   "Rondo Capriccioso in E Minor, Op. 14",
+   true,
+   "E minor"
+  ],
+  [
+   "Concert Etude No. 3 in D-flat Major, \"Un Sospiro\", S. 144/3",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Concert Etude No. 3 in D-flat Major, \"Un Sospiro\", S. 144/3",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Hungarian Rhapsody No. 10 in E-flat Major, S. 244/10",
+   false,
+   "E major"
+  ],
+  [
+   "Polonaise in E Major",
+   true,
+   "E major"
+  ],
+  [
+   "Tarantella, Venezia e Napoli in G Minor, S.159",
+   true,
+   "G minor"
+  ],
+  [
+   "Impromptu Op. 142 No. 1, in F Minor, D935",
+   true,
+   "F minor"
+  ],
+  [
+   "Impromptu Op. 142 No. 3 in B-flat Major",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 142 No. 3 in B-flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 142 No. 3 in B-flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 142 No. 3, in B-Flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 142 No. 3, in B-Flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 142 No. 3, in B-Flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 1 in C Minor",
+   true,
+   "C minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 1 in C Minor",
+   true,
+   "C minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 2 E-flat Major",
+   false,
+   "D♯ minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 2 in E-flat Major",
+   false,
+   "D♯ minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 2 in E-flat Major",
+   false,
+   "D♯ minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 2 in E-flat Major, D899",
+   false,
+   "D♯ minor"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major, D. 899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major, D. 899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3 in G-flat Major, D899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3, in G-flat Major, D899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90 No. 3, in G-flat Major, D899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op. 90, No. 3, in G-flat Major, D899",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Impromptu Op.142 No.3, in B-Flat Major, D935",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in A Minor, D. 845",
+   true,
+   "A minor"
+  ],
+  [
+   "Sonata in A Minor, D. 846",
+   false,
+   "C major"
+  ],
+  [
+   "Sonata in A Minor, D. 847",
+   true,
+   "A minor"
+  ],
+  [
+   "Sonata in A Minor, D. 848",
+   true,
+   "A minor"
+  ],
+  [
+   "Sonata in B-flat Major D. 962",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major D. 963",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, D. 962",
+   false,
+   "B♭ minor"
+  ],
+  [
+   "Sonata in B-flat Major, D. 963",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, D960",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, D960",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, D960",
+   false,
+   "B♭ minor"
+  ],
+  [
+   "Sonata in B-flat Major, D960",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in C Minor, D. 958",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D. 958",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D. 960",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D. 960",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D. 961",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D. 961",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   false,
+   "A♭ major"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   false,
+   "A♭ major"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   false,
+   "A♭ major"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, D958",
+   false,
+   "F minor"
+  ],
+  [
+   "Sonata in D Major, D850",
+   false,
+   "D minor"
+  ],
+  [
+   "Sonata in D Major, D850",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, D850",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in G Major, D 894",
+   false,
+   "D major"
+  ],
+  [
+   "Sonata in G Major, D 894",
+   false,
+   "B minor"
+  ],
+  [
+   "Sonata in G Major, D 894",
+   true,
+   "G major"
+  ],
+  [
+   "Sonata in G Major, D. 895",
+   false,
+   "D major"
+  ],
+  [
+   "Sonata in G Major, D. 895",
+   false,
+   "D major"
+  ],
+  [
+   "Sonata in G Major, D. 896",
+   false,
+   "B minor"
+  ],
+  [
+   "Sonata in G Major, D. 897",
+   true,
+   "G major"
+  ],
+  [
+   "Sonata in G Major, D894",
+   false,
+   "D major"
+  ],
+  [
+   "Moment Musical Op. 94 No. 3 in F-sharp Minor",
+   true,
+   "F♯ minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 1 in G Minor, Op. 23",
+   true,
+   "G minor"
+  ],
+  [
+   "Ballade No. 2 in F Major, Op. 38",
+   false,
+   "A minor"
+  ],
+  [
+   "Ballade No. 2 in F Major, Op. 38",
+   false,
+   "A minor"
+  ],
+  [
+   "Ballade No. 3 in A-flat Major, Op. 47",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Ballade No. 3 in A-flat Major, Op. 47",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Barcarolle in F-sharp Major, Op. 60",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Etude Op. 10 No. 1 in C Major",
+   true,
+   "C major"
+  ],
+  [
+   "Etude Op. 10 No. 1 in C Major",
+   true,
+   "C major"
+  ],
+  [
+   "Etude Op. 10 No. 1 in C Major",
+   true,
+   "C major"
+  ],
+  [
+   "Etude Op. 10 No. 10 in A-flat Major",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Etude Op. 10 No. 2 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-Sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-Sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 4 in C-sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Etude Op. 10 No. 5 in G-flat Major",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Etude Op. 10 No. 8 in F Major",
+   true,
+   "F major"
+  ],
+  [
+   "Etude Op. 10 No. 8 in F Major",
+   true,
+   "F major"
+  ],
+  [
+   "Etude Op. 10 No. 8 in F Major",
+   true,
+   "F major"
+  ],
+  [
+   "Etude Op. 25 No. 1 in A-flat Major",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Etude Op. 25 No. 1 in A-flat Major",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Etude Op. 25 No. 10 in B Minor",
+   true,
+   "B minor"
+  ],
+  [
+   "Etude Op. 25 No. 10 in B Minor",
+   false,
+   "F♯ minor"
+  ],
+  [
+   "Etude Op. 25 No. 10 in B Minor",
+   true,
+   "B minor"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   false,
+   "C major"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 25 No. 11 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude Op. 25 No. 12 in C Minor",
+   true,
+   "C minor"
+  ],
+  [
+   "Etude Op. 25 No. 5 in E Minor",
+   false,
+   "E major"
+  ],
+  [
+   "Etude Op. 25 No. 6 in G-sharp Minor",
+   true,
+   "G♯ minor"
+  ],
+  [
+   "Etude Op. 25 No. 6 in G-sharp Minor",
+   true,
+   "G♯ minor"
+  ],
+  [
+   "Etude in A Minor, Op. 25, No. 11",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude in F Major, Op. 10, No. 8",
+   true,
+   "F major"
+  ],
+  [
+   "Mazurka Op. 50 No. 3 in C-sharp Minor",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Mazurka in C-sharp Minor, Op. 50 No. 3",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Nocturne in C-Sharp Minor, Op. Posth.",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Scherzo No. 2 in B-flat Minor, Op. 31",
+   false,
+   "D♭ major"
+  ],
+  [
+   "Scherzo No. 2 in B-flat Minor, Op. 31",
+   false,
+   "D♭ major"
+  ],
+  [
+   "Scherzo No. 2 in B-flat Minor, Op. 31",
+   false,
+   "D♭ major"
+  ],
+  [
+   "Scherzo No. 3 in C-sharp Minor, Op. 39",
+   true,
+   "C♯ minor"
+  ],
+  [
+   "Sonata No. 3 in B Minor, Op. 58",
+   false,
+   "B major"
+  ],
+  [
+   "Sonata No. 3 in B Minor, Op. 58",
+   false,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 3 in B Minor, Op. 58, 1st mov.",
+   false,
+   "B major"
+  ],
+  [
+   "Sonata No. 3 in B Minor, Op. 58, I. Allegro maestoso",
+   false,
+   "B major"
+  ],
+  [
+   "Chaconne in G Major, HWV 435",
+   true,
+   "G major"
+  ],
+  [
+   "Suite No. 2 in F Major, HWV 427 (Complete)",
+   true,
+   "F major"
+  ],
+  [
+   "Suite in C Major, Z. 666 (Complete)",
+   true,
+   "C major"
+  ],
+  [
+   "Chaconne in F Minor",
+   true,
+   "F minor"
+  ],
+  [
+   "Duet in E Minor, BWV 802",
+   true,
+   "E minor"
+  ],
+  [
+   "English Suite No. 2  in A Minor, BWV 807, I. Prelude",
+   true,
+   "A minor"
+  ],
+  [
+   "English Suite no. 3 in G Minor, Prelude",
+   true,
+   "G minor"
+  ],
+  [
+   "French Suite No. 5 in G Major",
+   true,
+   "G major"
+  ],
+  [
+   "Partita No. 2 in C Minor, I. Sinfonia",
+   true,
+   "C minor"
+  ],
+  [
+   "Prelude & Fugue in B flat minor, Book I, BWV 867",
+   true,
+   "B♭ minor"
+  ],
+  [
+   "Prelude & Fugue in G Minor, WTK II",
+   true,
+   "G minor"
+  ],
+  [
+   "Prelude and Fugue in A Major, WTC I, BWV 864",
+   true,
+   "A major"
+  ],
+  [
+   "Prelude and Fugue in A Major, WTC II, BWV 888",
+   true,
+   "A major"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC I, BWV 865",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC I, BWV 865",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC I, BWV 865",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II,  BWV 889",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II, BWV 847",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II, BWV 889",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II, BWV 889",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II, BWV 889",
+   false,
+   "A major"
+  ],
+  [
+   "Prelude and Fugue in A Minor, WTC II, BWV 889",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude and Fugue in B Major, WTC II, BWV 892",
+   true,
+   "B major"
+  ],
+  [
+   "Prelude and Fugue in B Major, WTC II, BWV 892",
+   true,
+   "B major"
+  ],
+  [
+   "Prelude and Fugue in B Minor, WTC II",
+   true,
+   "B minor"
+  ],
+  [
+   "Prelude and Fugue in B Minor, WTC II",
+   true,
+   "B minor"
+  ],
+  [
+   "Prelude and Fugue in B Minor, WTC II, BWV 893",
+   true,
+   "B minor"
+  ],
+  [
+   "Prelude and Fugue in B-flat Minor, WTC I, BWV 867",
+   true,
+   "B♭ minor"
+  ],
+  [
+   "Prelude and Fugue in B-flat Minor, WTC I, BWV 867",
+   true,
+   "B♭ minor"
+  ],
+  [
+   "Prelude and Fugue in B-flat Minor, WTC I, BWV 867",
+   true,
+   "B♭ minor"
+  ],
+  [
+   "Prelude and Fugue in C Major, WTC  II, BWV 870",
+   true,
+   "C major"
+  ],
+  [
+   "Prelude and Fugue in C Major, WTC II, BWV 846",
+   true,
+   "C major"
+  ],
+  [
+   "Prelude and Fugue in C Major, WTC II, BWV 870",
+   true,
+   "C major"
+  ],
+  [
+   "Prelude and Fugue in C Minor, WTC II, BWV 871",
+   true,
+   "C minor"
+  ],
+  [
+   "Prelude and Fugue in C-Sharp Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-Sharp Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, WTC I",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, WTC I",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in C-sharp Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in D Major, Book II",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude and Fugue in D Major, WTC II, BWV 874",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude and Fugue in D Major, WTC II, BWV 874",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude and Fugue in D Major, WTC II, BWV 874",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude and Fugue in D Major, WTC II, BWV 874",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude and Fugue in D Minor, Book II",
+   true,
+   "D minor"
+  ],
+  [
+   "Prelude and Fugue in D Minor, WTC I, BWV 851",
+   true,
+   "D minor"
+  ],
+  [
+   "Prelude and Fugue in D Minor, WTC II, BWV 875",
+   true,
+   "D minor"
+  ],
+  [
+   "Prelude and Fugue in D-flat Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in D-flat Major, WTC I, BWV 848",
+   true,
+   "D♭ major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E Major, WTC I, BWV 854  ",
+   true,
+   "E major"
+  ],
+  [
+   "Prelude and Fugue in E-flat Major, WTC I",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Prelude and Fugue in E-flat Major, WTC II, BWV 876",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Prelude and Fugue in E-flat Major, WTC II, BWV 876",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Prelude and Fugue in E-flat Minor, WTC I, BWV 853",
+   true,
+   "D♯ minor"
+  ],
+  [
+   "Prelude and Fugue in E-flat Minor, WTC I, BWV 853",
+   true,
+   "D♯ minor"
+  ],
+  [
+   "Prelude and Fugue in E-flat Minor, WTC I, BWV 853",
+   true,
+   "D♯ minor"
+  ],
+  [
+   "Prelude and Fugue in F Major, WTC I, BWV 856",
+   true,
+   "F major"
+  ],
+  [
+   "Prelude and Fugue in F Major, WTC II",
+   true,
+   "F major"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I, BWV 857",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I, BWV 857",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I, BWV 857",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I, BWV 857",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in F Minor, WTC I, BWV 857",
+   true,
+   "F minor"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I, BWV 860",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC I, BWV 860",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Major, WTC II, BWV 884",
+   true,
+   "G major"
+  ],
+  [
+   "Prelude and Fugue in G Minor, WTC II,  BWV 885",
+   true,
+   "G minor"
+  ],
+  [
+   "Prelude and Fugue in G Minor, WTC II, BWV 885",
+   true,
+   "G minor"
+  ],
+  [
+   "Prelude and Fugue in G Minor, WTC II, BWV 885",
+   true,
+   "G minor"
+  ],
+  [
+   "Prelude and Fugue in G-sharp Minor, WTC II, BWV 887",
+   true,
+   "G♯ minor"
+  ],
+  [
+   "Prelude from English Suite No. 3 in G Major",
+   false,
+   "G minor"
+  ],
+  [
+   "Prelude from English Suite No. 6 in D Minor, BWV 811",
+   true,
+   "D minor"
+  ],
+  [
+   "Prelude from the English Suite No. 1 in A Major, BWV 806",
+   false,
+   "A minor"
+  ],
+  [
+   "Prelude from the English Suite No. 2 in A Minor, BWV 807",
+   true,
+   "A minor"
+  ],
+  [
+   "Prelude from the English Suite No. 6 in D Minor, BWV 811",
+   true,
+   "D minor"
+  ],
+  [
+   "Toccata from Partita No. 6 in E Minor, Missing Opening!!!!",
+   false,
+   "E major"
+  ],
+  [
+   "Toccata in E Minor, BWV 914",
+   true,
+   "E minor"
+  ],
+  [
+   "Toccata in E Minor, BWV 914",
+   true,
+   "E minor"
+  ],
+  [
+   "Prelude and Fugue in A Minor, S.462/1",
+   false,
+   "A major"
+  ],
+  [
+   "Prelude and Fugue in A Minor, S.462/1",
+   true,
+   "A minor"
+  ],
+  [
+   "Intermezzo Op. 118 No. 6 in E-flat Minor",
+   true,
+   "D♯ minor"
+  ],
+  [
+   "Rhapsody Op. 79 No. 1 in B minor",
+   true,
+   "B minor"
+  ],
+  [
+   "Sonata in A-Flat Major, Hob. XVI:46, I. Allegro moderato",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Sonata in A-flat Major, Hob. XVI: 46, I. Allegro moderato",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Sonata in A-flat Major, No. 31 Hob. XVI:46, 1st mov.",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, Hob.XVI:41",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI: 50, I. Allegro",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI: 50, I. Allegro",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI:50",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI:50",
+   false,
+   "F major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI:50",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI:50, 1st mov.",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Major, Hob. XVI:50, First Movement",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in E Major, Hob. XVI:31, First Movement",
+   true,
+   "E major"
+  ],
+  [
+   "Sonata in E-flat Major, Hob. XVI: 52, I. Allegro",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in E-flat Major, Hob. XVI:52, 1st mov.",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in E-flat Major, Hob. XVI:52, First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in E-flat Major, Hob. XVI:52, First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in E-flat Major, Hob. XVI:52, First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in E-flat major, Hob. XVI:52, I. Allegro",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata in in F Major, Hob. XVI: 23, I. Allegro moderato",
+   true,
+   "F major"
+  ],
+  [
+   "Sonata No. 17 in D Minor, Op. 31 No. 2, 1st Movement",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17 in D Minor, Op. 31 No. 2, First Movement",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17 in D Minor, Op. 31 No. 2, First Movement",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17 in D minor, Op. 31 No. 2, 1st mov.",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+   true,
+   "D minor"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, \"Waldstein\", First Movement",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, \"Waldstein\", First Movement",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, \"Waldstein\", First Movement",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, 1st mov.",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, First Movement",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, I. Allegro con brio",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C Major, Op. 53, I. Allegro con brio",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C major, Op. 53, 1st mov.",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 21 in C major, Op. 53, “Waldstein,” I. Allegro con brio",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata No. 23 in F Minor, Op. 57, First Movement",
+   true,
+   "F minor"
+  ],
+  [
+   "Sonata No. 23, Op. 57 in F Minor, \"Appassionata\", I. Allegro assai",
+   true,
+   "F minor"
+  ],
+  [
+   "Sonata No. 24 in F-sharp Major, Op. 78, First Movement",
+   true,
+   "F♯ major"
+  ],
+  [
+   "Sonata No. 26 in E-Flat Major, Op. 81a, \"Les Adiex\", First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 26 in E-Flat Major, Op. 81a, \"Les Adiex\", First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 27 in E Minor, Op. 90, First Movement",
+   true,
+   "E minor"
+  ],
+  [
+   "Sonata No. 31 in A-flat Major, Op. 110, First movement",
+   true,
+   "A♭ major"
+  ],
+  [
+   "Sonata No. 4 in E-flat Major, Op. 7, 1st mov.",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 4 in E-flat Major, Op. 7, 1st mov.",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 4 in E-flat Major, Op. 7, First Movement",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 4 in E-flat Major, Op. 7, I. Allegro molto e con brio",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 4 in E-flat Major, Op. 7, I. Allegro molto e con brio",
+   true,
+   "E♭ major"
+  ],
+  [
+   "Sonata No. 7 in D Major, Op. 10 No. 3, 1st mov.",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata No. 7 in D Major, Op. 10 No. 3, First Movement",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata No. 7, Op. 10 No. 3 in D Major, I. Presto",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata Op. 54 in F Major",
+   true,
+   "F major"
+  ],
+  [
+   "Sonata in D minor, Op. 31, No. 2",
+   true,
+   "D minor"
+  ],
+  [
+   "Thirty-Two Variations in C Minor, WoO 80",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata Op. 25 No. 5 in F-sharp Minor, First Movement",
+   true,
+   "F♯ minor"
+  ],
+  [
+   "Sonata in F-sharp minor, op. 25 no. 5, 1st mov.",
+   true,
+   "F♯ minor"
+  ],
+  [
+   "Etude No. 6 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Fairy Tale in D Minor, Op. 54",
+   true,
+   "D minor"
+  ],
+  [
+   "Etude Tableaux Op. 39 No. 6 in A Minor",
+   true,
+   "A minor"
+  ],
+  [
+   "Etude-Tableaux, Opus 33 No. 3 in C Minor",
+   false,
+   "C major"
+  ],
+  [
+   "Moment Musicaux Op. 16 No. 4 in E Minor",
+   true,
+   "E minor"
+  ],
+  [
+   "Moment Musicaux, Op. 16 No. 3 in B Minor",
+   true,
+   "B minor"
+  ],
+  [
+   "Moment Musicaux, Op. 16 No. 4 in E Minor",
+   true,
+   "E minor"
+  ],
+  [
+   "Prelude Op. 23 No. 4 in D Major",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude in D Major, Op. 23, No. 4",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude in D Major, Op. 23, No. 4",
+   true,
+   "D major"
+  ],
+  [
+   "Prelude in G-Sharp Minor,Op. 32 No. 12",
+   true,
+   "G♯ minor"
+  ],
+  [
+   "Sonata No. 2 in B-Flat Minor Op. 36 (1913)",
+   false,
+   "E minor"
+  ],
+  [
+   "Sonata No. 2 in B-Flat Minor Op. 36 (1913)",
+   false,
+   "E major"
+  ],
+  [
+   "Sonata No. 2 in B-Flat Minor Op. 36 (1913)",
+   false,
+   "B♭ major"
+  ],
+  [
+   "Sonata K. 457 in C minor, I. Allegro molto",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in B-flat Major, K. 281, First Movement",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in B-flat Major, K. 570, 1st mov.",
+   true,
+   "B♭ major"
+  ],
+  [
+   "Sonata in C Major, K 330, I. Allegro moderato",
+   true,
+   "C major"
+  ],
+  [
+   "Sonata in C Minor K457, First Movement",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in C Minor, K. 457, 1st mov.",
+   true,
+   "C minor"
+  ],
+  [
+   "Sonata in D Major, K 284, First Movement",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K 576, First Movement",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K. 284, First Movement",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K. 576, I - Allegro",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in D Major, K. 576, II - Adagio",
+   false,
+   "A major"
+  ],
+  [
+   "Sonata in D-Major, K. 311, First Movement",
+   true,
+   "D major"
+  ],
+  [
+   "Sonata in F Major, K280",
+   true,
+   "F major"
+  ]
+ ]
+}

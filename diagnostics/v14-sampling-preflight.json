@@ -1,0 +1,59 @@
+{
+  "schema": "v14_sampling_preflight_v1",
+  "model_version": "14",
+  "created_at": "2026-11-11T03:16:27.019123+00:00",
+  "run": true,
+  "status": "passed",
+  "effective_batch_size": 12,
+  "seconds_per_window": 4,
+  "frames": 201,
+  "dtype": "float32",
+  "fixed_thresholds": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "synthetic_inputs": true,
+  "long_training_started": false,
+  "dataset_changed": false,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "utilization_before_percent": 0,
+  "memory_used_before_mib": 344,
+  "total_memory_mib": 6141,
+  "trials": [
+    {
+      "batch_size": 12,
+      "accumulation_steps": 1,
+      "effective_batch_size": 12,
+      "total_parameters": 30240838,
+      "trainable_parameters": 30240835,
+      "uses_cudnn_gru": false,
+      "status": "passed",
+      "metrics": {
+        "total_loss": 3.1454200744628906,
+        "frame_bce": 0.7115343809127808,
+        "loss_components": {
+          "frame": 0.7253533601760864,
+          "onset": 0.74626624584198,
+          "offset": 0.6947484612464905,
+          "release": 0.4655434787273407,
+          "velocity": 0.007502725347876549,
+          "pedal": 0.5060057640075684,
+          "threshold": 0.0
+        },
+        "microbatches": 1,
+        "samples": 12,
+        "optimizer_steps": 1
+      },
+      "elapsed_seconds": 2.582,
+      "peak_allocated_mib": 850.7,
+      "peak_reserved_mib": 1012.0
+    }
+  ],
+  "selected_batch_size": 12,
+  "selected_accumulation_steps": 1,
+  "selected_pair": {
+    "batch_size": 12,
+    "accumulation_steps": 1
+  }
+}

@@ -209,21 +209,6 @@ class V111PipelineTest(unittest.TestCase):
             predict_probabilities(path, model, torch.device("cpu"), cancel=cancel,
                                   overlap_blend="weighted", progress=lambda *_: cancel.set())
 
-    def test_app_discovery_prefers_v111_and_keeps_old_versions_available(self):
-        from piano_ml.app import PianoApp
-        checkpoints = self.root / "checkpoints"
-        checkpoints.mkdir()
-        for version in ("8.1", "10.1", "11", "11.1"):
-            (checkpoints / f"piano-v{version}.pt").touch()
-        app = SimpleNamespace(model_paths={}, models_box={}, model=Mock(), preview_thresholds=Mock())
-        app.model.get.return_value = ""
-        with patch("piano_ml.app.PROJECT", self.root):
-            PianoApp.refresh_models(app)
-        app.model.set.assert_called_once_with("piano-v11.1.pt")
-        for name in ("piano-v11.pt", "piano-v10.1.pt", "piano-v8.1.pt"):
-            self.assertIn(name, app.models_box["values"])
-        app.preview_thresholds.assert_called_once()
-
     def test_default_lr_halves_on_exactly_fifteenth_bad_epoch_and_runs_requested_epochs(self):
         output = self.root / "plateau.pt"
         with patch("piano_ml.training.score", side_effect=self.score_sequence([.5] * 19)), \

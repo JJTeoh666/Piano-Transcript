@@ -1,0 +1,9 @@
+{
+  "client_date": "2026-11-29",
+  "status": "skipped_busy",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "total_memory_mib": 6141,
+  "observed_used_memory_mib": 3384,
+  "observed_utilization_percent": 87,
+  "reason": "Existing GPU workload was active; no GPU training or timing trial was started."
+}

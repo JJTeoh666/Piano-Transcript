@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-28",
+  "model_version": "13.2",
+  "architecture": "onsets-single-stft-triple-gru-sustain",
+  "checkpoint_format_version": 27,
+  "total_parameters": 18051942,
+  "fixed_threshold_trainable_parameters": 18051939,
+  "configuration": {
+    "fft_size": 4096,
+    "feature_width": 512,
+    "hidden_size": 192,
+    "head_width": 256,
+    "gru_layers": 2,
+    "residual_blocks": 1,
+    "dropout": 0.2,
+    "sample_rate": 16000,
+    "hop_length": 320,
+    "four_second_frames": 201,
+    "fft_context_seconds": 0.256,
+    "spectral_bins": 2049
+  },
+  "parameter_budget": {
+    "encoder": 1050624,
+    "shared_projection": 263680,
+    "three_residual_paths": 9451008,
+    "three_grus_and_norms": 4439808,
+    "four_output_cnns": 2755584,
+    "seven_linear_heads": 91235,
+    "thresholds": 3
+  },
+  "routing": {
+    "frame": [
+      "frame",
+      "velocity"
+    ],
+    "duration": [
+      "offset",
+      "pedal",
+      "pedal_onset",
+      "pedal_offset"
+    ],
+    "onset": [
+      "onset"
+    ],
+    "concatenation": "Normalized own GRU output (384) followed by own raw residual CNN output (512)."
+  },
+  "training": {
+    "documented_fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "physical_batch": 6,
+    "accumulation_steps": 2,
+    "recognizer_lr": 0.0003,
+    "selection_metric": "avgf_loss",
+    "avgf_betas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lr_patience": 15,
+    "early_stopping": false
+  },
+  "verification": {
+    "cpu": {
+      "run": 357,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 180.551,
+      "new_version_checks": 37,
+      "older_shared_checks": 320,
+      "report": "diagnostics/v132-cpu-checks.json",
+      "command": "python -m diagnostics.run_v132_checks"
+    },
+    "gpu": {
+      "run": false,
+      "reason": "GPU was active; bounded check was not launched.",
+      "utilization_before_percent": 27,
+      "memory_used_before_mib": 1665,
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "report": "diagnostics/v132-gpu-smoke.json",
+      "command": "python -m diagnostics.v132_gpu_smoke",
+      "memory_runtime_measurements_available": false
+    },
+    "reviews": "Two independent read-only reviews found no remaining correctness issues.",
+    "documentation": {
+      "older_version_command_rows_preserved": 48,
+      "all_preexisting_command_table_rows_preserved": 86,
+      "new_commands_parsed_without_execution": 4,
+      "local_links_checked": true
+    }
+  },
+  "dataset_changed": false,
+  "long_training_launched": false,
+  "real_recording_threshold_tuning_launched": false,
+  "existing_user_checkpoints_modified": false,
+  "limits": [
+    "Full training and recognition-quality comparison remain separate.",
+    "No GPU memory/runtime measurement was collected because the GPU was active.",
+    "The browser-only Site exporter retains its existing supported architectures."
+  ]
+}

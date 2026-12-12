@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-29",
+  "device": "cpu",
+  "checkpoint": "checkpoints\\piano-v13.3.pt",
+  "source": "data\\maestro\\2004\\MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+  "clip_start_seconds": 20,
+  "clip_duration_seconds": 8,
+  "input_amplitude_scale_for_this_copy": 0.25,
+  "overlap_seconds": 2,
+  "overlap_blend": "weighted",
+  "thresholds": {
+    "frame": 0.5,
+    "onset": 0.5,
+    "offset": 0.5
+  },
+  "original_clip_rms_dbfs": -32.27631378173828,
+  "correction_preserves_detections_and_timings": true,
+  "notes_with_corrected_velocity": 33,
+  "results": {
+    "original": {
+      "analysis_seconds_excluding_checkpoint_load": 0.33,
+      "notes": 31,
+      "pedals": 5,
+      "velocity_min_max": [
+        43,
+        83
+      ],
+      "quiet_normalization": {
+        "enabled": false,
+        "algorithm": "quiet_gain_v1",
+        "compensate_velocity": true,
+        "sample_rate": 16000,
+        "control_hop_samples": 160,
+        "rms_window_seconds": 0.5,
+        "gain_smoothing_seconds": 0.25,
+        "target_rms_dbfs": -24.0,
+        "max_gain_db": 12.0,
+        "noise_floor_dbfs": -60.0,
+        "noise_full_dbfs": -50.0,
+        "peak_ceiling": 0.98,
+        "min_applied_gain": 1.0,
+        "max_applied_gain": 1.0,
+        "boosted_control_fraction": 0.0
+      }
+    },
+    "normalized_raw_velocity": {
+      "analysis_seconds_excluding_checkpoint_load": 0.311,
+      "notes": 33,
+      "pedals": 5,
+      "velocity_min_max": [
+        43,
+        92
+      ],
+      "quiet_normalization": {
+        "enabled": true,
+        "algorithm": "quiet_gain_v1",
+        "compensate_velocity": false,
+        "sample_rate": 16000,
+        "control_hop_samples": 160,
+        "rms_window_seconds": 0.5,
+        "gain_smoothing_seconds": 0.25,
+        "target_rms_dbfs": -24.0,
+        "max_gain_db": 12.0,
+        "noise_floor_dbfs": -60.0,
+        "noise_full_dbfs": -50.0,
+        "peak_ceiling": 0.98,
+        "min_applied_gain": 1.293047547340393,
+        "max_applied_gain": 3.981071710586548,
+        "boosted_control_fraction": 1.0
+      }
+    },
+    "normalized_corrected_velocity": {
+      "analysis_seconds_excluding_checkpoint_load": 0.307,
+      "notes": 33,
+      "pedals": 5,
+      "velocity_min_max": [
+        18,
+        59
+      ],
+      "quiet_normalization": {
+        "enabled": true,
+        "algorithm": "quiet_gain_v1",
+        "compensate_velocity": true,
+        "sample_rate": 16000,
+        "control_hop_samples": 160,
+        "rms_window_seconds": 0.5,
+        "gain_smoothing_seconds": 0.25,
+        "target_rms_dbfs": -24.0,
+        "max_gain_db": 12.0,
+        "noise_floor_dbfs": -60.0,
+        "noise_full_dbfs": -50.0,
+        "peak_ceiling": 0.98,
+        "min_applied_gain": 1.293047547340393,
+        "max_applied_gain": 3.981071710586548,
+        "boosted_control_fraction": 1.0
+      }
+    }
+  },
+  "limit": "Smoke test only; no reference-MIDI accuracy comparison or GPU benchmark."
+}

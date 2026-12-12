@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-17",
+  "model_version": "12.2",
+  "architecture": "onsets-dual-stft-separate-fan-sustain",
+  "checkpoint_format": 17,
+  "trainable_parameters": 9988582,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "four_second_frames": 201,
+    "feature_width": 384,
+    "hidden_size_per_direction": 224,
+    "gru_layers": 2,
+    "parallel_residual_blocks": 1,
+    "frame_residual_blocks": 1,
+    "event_width": 192,
+    "event_fan_layers": 2,
+    "independent_event_cnns": 3,
+    "note_duration": "sustain_extended",
+    "avgf_betas": [1, 2, 3, 4, 5],
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "routing": {
+    "frame_velocity": "normalized BiGRU output -> frame residual CNN -> independent linear heads",
+    "event_input": "concatenate normalized BiGRU and parallel residual-CNN features -> shared FAN",
+    "onset": "shared FAN -> onset CNN -> onset linear head",
+    "offset": "shared FAN -> offset CNN -> offset linear head",
+    "pedal": "shared FAN -> pedal CNN -> pedal activity/onset/offset linear heads"
+  },
+  "parameters": {
+    "fft_encoders_and_fusion": 3479424,
+    "gru_and_normalization": 1726592,
+    "parallel_residual_cnn": 1772928,
+    "frame_residual_and_heads": 2491504,
+    "event_fan_layers": 150080,
+    "three_event_cnns": 333504,
+    "event_linear_heads": 34547,
+    "thresholds": 3
+  },
+  "tests": {
+    "v122_model": {"passed": 6, "skipped": 1},
+    "v122_pipeline": {"passed": 7},
+    "v121_model_and_pipeline_regression": {"passed": 12, "skipped": 1},
+    "comparison_harness": {"passed": 6},
+    "shared_regressions": {
+      "passed": 56,
+      "seconds": 34.482,
+      "suites": ["test_v111_pipeline", "test_v11_avgf", "test_v11_sustain", "test_v11_playback", "test_loss_reporting", "test_app_overlap", "test_inference_overlap", "test_checkpoint_io", "ReadmeCommandsTest"]
+    },
+    "total_unique_passed": 87,
+    "total_unique_skipped": 2,
+    "cuda_note": "Optional CUDA checks were skipped. Default four-second forward/backward/AdamW and finite nonzero gradients for every parameter were verified on CPU."
+  },
+  "verified_behaviors": [
+    "Exact parameter count and all seven output heads aligned to 201 frames for four seconds",
+    "Each event loss reaches its own CNN and shared features but not other task CNNs",
+    "Frame/velocity losses exclude the parallel CNN and all event branches",
+    "Event losses reach both recurrent and parallel-CNN features",
+    "Short and odd inputs, centered FFT amplitude scaling and float32 autocast behavior",
+    "Save/load/compatible initialization/resume and clear cross-version rejection",
+    "Sustain-extended targets, pedal losses/decoder, repeated strikes and playback handling",
+    "AvgF minimum selection, weighted loss reporting, exact LR patience and requested epoch completion",
+    "App discovery, all overlap methods, cancellation and older architecture compatibility",
+    "Preserved previous README commands and versioned checkpoint filenames",
+    "Known-case note/pedal/duration comparison metrics, boundary handling and pooled JSON",
+    "Comparison rejects missing, untrained, wrong-version checkpoints and checkpoint-overwriting output paths"
+  ],
+  "comparison": {
+    "tool": "compare_v121_v122.py",
+    "available": true,
+    "quality_run_completed": false,
+    "reason": "A trained V12.2 checkpoint is not yet available; the readiness check rejects the missing checkpoint before inference.",
+    "metrics": ["onset_f1", "onset_offset_note_f1", "duration_mae", "duration_signed_error", "duration_ratio", "pedal_activity_f1", "pedal_interval_f1", "pedal_onset_f1", "pedal_offset_f1", "inference_seconds", "analysis_seconds"],
+    "shared_defaults": {"context_seconds_per_side": 1.0, "overlap_blend": "crop", "min_note_seconds": 0.04, "release_frames": 3}
+  },
+  "data": {"training_recordings": 95, "validation_recordings": 16, "test_recordings": 4, "modified": false},
+  "limits": {
+    "long_training_launched": false,
+    "existing_checkpoints_modified": false,
+    "recognition_improvement_measured": false,
+    "speedup_measured": false
+  }
+}

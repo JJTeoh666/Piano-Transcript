@@ -1,0 +1,38 @@
+test_all_versions_shapes_counts_layers_and_graphs (tests.test_architecture_catalog.ArchitectureDescriptionsTest.test_all_versions_shapes_counts_layers_and_graphs) ... ok
+test_checkpoint_metadata_is_cpu_only_and_frozen_mismatch_is_rejected (tests.test_architecture_catalog.ArchitectureDescriptionsTest.test_checkpoint_metadata_is_cpu_only_and_frozen_mismatch_is_rejected) ... ok
+test_custom_widths_and_saved_fixed_policy (tests.test_architecture_catalog.ArchitectureDescriptionsTest.test_custom_widths_and_saved_fixed_policy) ... ok
+test_shared_plain_independent_and_bypass_routing (tests.test_architecture_catalog.ArchitectureDescriptionsTest.test_shared_plain_independent_and_bypass_routing) ... ok
+test_busy_timeout_and_invalid_report_are_reported (tests.test_architecture_catalog.ArchitectureHTTPTest.test_busy_timeout_and_invalid_report_are_reported) ... 127.0.0.1 - - [03/Nov/2026 19:31:31] "GET /api/architectures/default-v13.7 HTTP/1.1" 504 -
+ok
+test_catalog_assets_guards_and_unknown_ids (tests.test_architecture_catalog.ArchitectureHTTPTest.test_catalog_assets_guards_and_unknown_ids) ... ok
+test_cache_source_revision_checkpoint_replacement_and_single_worker (tests.test_architecture_catalog.CatalogTest.test_cache_source_revision_checkpoint_replacement_and_single_worker) ... ok
+test_discovery_never_starts_inspection_and_frozen_config_is_retained (tests.test_architecture_catalog.CatalogTest.test_discovery_never_starts_inspection_and_frozen_config_is_retained) ... ok
+test_frozen_report_survives_missing_snapshot (tests.test_architecture_catalog.CatalogTest.test_frozen_report_survives_missing_snapshot) ... ok
+test_normal_dashboard_import_has_no_torch (tests.test_architecture_catalog.CatalogTest.test_normal_dashboard_import_has_no_torch) ... ok
+test_localhost_request_guards (tests.test_web.WebAppTest.test_localhost_request_guards) ... ok
+test_root_and_training_assets (tests.test_web.WebAppTest.test_root_and_training_assets) ... ok
+test_transcription_endpoints_and_assets_removed (tests.test_web.WebAppTest.test_transcription_endpoints_and_assets_removed) ... ok
+test_legacy_resume_initializes_from_available_weights_not_historical_log (tests.test_training_improvements.CheckpointTest.test_legacy_resume_initializes_from_available_weights_not_historical_log) ... ok
+test_primary_secondary_ties_history_and_resume (tests.test_training_improvements.CheckpointTest.test_primary_secondary_ties_history_and_resume) ... ok
+test_all_checkpoints_are_snapshotted_before_inference (tests.test_training_improvements.ComparisonTest.test_all_checkpoints_are_snapshotted_before_inference) ... ok
+test_assessment_gate (tests.test_training_improvements.ComparisonTest.test_assessment_gate) ... ok
+test_candidate_bounds_and_smoke_experiment_guard (tests.test_training_improvements.ComparisonTest.test_candidate_bounds_and_smoke_experiment_guard) ... ok
+test_dataset_manifest_detects_content_change (tests.test_training_improvements.ComparisonTest.test_dataset_manifest_detects_content_change) ... ok
+test_preparation_writes_commands_without_training (tests.test_training_improvements.ComparisonTest.test_preparation_writes_commands_without_training) ... ok
+test_two_folds_cache_reuse_and_metadata (tests.test_training_improvements.ComparisonTest.test_two_folds_cache_reuse_and_metadata) ... ok
+test_page_etag_refresh_and_no_weights_loaded (tests.test_training_improvements.DashboardHTTPTest.test_page_etag_refresh_and_no_weights_loaded) ... ok
+test_empty_censored_and_window_crossing_notes (tests.test_training_improvements.DiagnosticTest.test_empty_censored_and_window_crossing_notes) ... ok
+test_head_losses_element_aggregation_and_weighted_components (tests.test_training_improvements.DiagnosticTest.test_head_losses_element_aggregation_and_weighted_components) ... ok
+test_maximum_matching_precedes_nearest_timing (tests.test_training_improvements.DiagnosticTest.test_maximum_matching_precedes_nearest_timing) ... ok
+test_offset_errors_are_not_filtered_by_correct_offsets (tests.test_training_improvements.DiagnosticTest.test_offset_errors_are_not_filtered_by_correct_offsets) ... ok
+test_pedal_events_and_activity (tests.test_training_improvements.DiagnosticTest.test_pedal_events_and_activity) ... ok
+test_discovery_numeric_versions_metadata_and_nested_runs (tests.test_training_improvements.LogIndexTest.test_discovery_numeric_versions_metadata_and_nested_runs) ... ok
+test_partial_append_malformed_line_and_no_checkpoint_reads (tests.test_training_improvements.LogIndexTest.test_partial_append_malformed_line_and_no_checkpoint_reads) ... ok
+test_restarted_segments_missing_metrics_and_deleted_file (tests.test_training_improvements.LogIndexTest.test_restarted_segments_missing_metrics_and_deleted_file) ... ok
+test_unchanged_read_truncation_and_larger_rewrite (tests.test_training_improvements.LogIndexTest.test_unchanged_read_truncation_and_larger_rewrite) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 16.558s
+
+OK
+{"date": "2026-11-03", "run": 31, "failures": 0, "errors": 0, "skipped": 0, "elapsed_seconds": 16.558, "groups": {"tests.test_architecture_catalog": 10, "tests.test_web": 3, "tests.test_training_improvements": 18}}

@@ -1,0 +1,360 @@
+{
+  "audio": "C:\\jj\\AI\\diagnostics\\quiet-normalization-smoke-attenuated\\validation-20-28s.wav",
+  "model": "C:\\jj\\AI\\checkpoints\\piano-v13.3.pt",
+  "architecture": "onsets-dual-stft-triple-gru-no-bypass-sustain",
+  "model_version": "13.3",
+  "duration": 8.0,
+  "threshold": 0.5,
+  "thresholds": {
+    "frame": 0.5,
+    "onset": 0.5,
+    "offset": 0.5
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "event_decoder": {
+    "profile": "triangular_peaks_v1",
+    "onset_peak_distance_frames": 2,
+    "onset_consolidation_seconds": 0.06,
+    "onset_consolidation_valley_ratio": 0.75,
+    "onset_consolidation_order": "strongest_first_earlier_on_ties",
+    "event_interpolation": "local_triangular",
+    "plateau_position": "midpoint",
+    "max_shift_frames": 0.5
+  },
+  "sample_rate": 16000,
+  "hop_length": 320,
+  "inference_config": {
+    "chunk_seconds": 4.0,
+    "context_seconds": 1.0,
+    "overlap_seconds": 2.0,
+    "overlap_blend": "weighted",
+    "quiet_normalization": {
+      "enabled": false,
+      "algorithm": "quiet_gain_v1",
+      "compensate_velocity": true,
+      "sample_rate": 16000,
+      "control_hop_samples": 160,
+      "rms_window_seconds": 0.5,
+      "gain_smoothing_seconds": 0.25,
+      "target_rms_dbfs": -24.0,
+      "max_gain_db": 12.0,
+      "noise_floor_dbfs": -60.0,
+      "noise_full_dbfs": -50.0,
+      "peak_ceiling": 0.98,
+      "min_applied_gain": 1.0,
+      "max_applied_gain": 1.0,
+      "boosted_control_fraction": 0.0
+    },
+    "sample_rate": 16000,
+    "hop_length": 320
+  },
+  "note_duration": "sustain_extended",
+  "avgf_betas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pedal_decoder": {
+    "frame": 0.5,
+    "onset": 0.3,
+    "offset": 0.2
+  },
+  "min_note_seconds": 0.04,
+  "notes": [
+    {
+      "pitch": 46,
+      "start": 1.507,
+      "end": 1.809,
+      "name": "A#2",
+      "confidence": 0.987,
+      "velocity": 63
+    },
+    {
+      "pitch": 58,
+      "start": 1.507,
+      "end": 1.811,
+      "name": "A#3",
+      "confidence": 0.977,
+      "velocity": 64
+    },
+    {
+      "pitch": 55,
+      "start": 1.511,
+      "end": 1.84,
+      "name": "G3",
+      "confidence": 0.832,
+      "velocity": 62
+    },
+    {
+      "pitch": 61,
+      "start": 1.511,
+      "end": 1.812,
+      "name": "C#4",
+      "confidence": 0.99,
+      "velocity": 67
+    },
+    {
+      "pitch": 41,
+      "start": 1.789,
+      "end": 2.986,
+      "name": "F2",
+      "confidence": 0.897,
+      "velocity": 69
+    },
+    {
+      "pitch": 68,
+      "start": 1.792,
+      "end": 3.147,
+      "name": "G#4",
+      "confidence": 0.926,
+      "velocity": 75
+    },
+    {
+      "pitch": 53,
+      "start": 1.793,
+      "end": 3.154,
+      "name": "F3",
+      "confidence": 0.831,
+      "velocity": 71
+    },
+    {
+      "pitch": 56,
+      "start": 1.794,
+      "end": 3.146,
+      "name": "G#3",
+      "confidence": 0.989,
+      "velocity": 72
+    },
+    {
+      "pitch": 37,
+      "start": 1.796,
+      "end": 1.84,
+      "name": "C#2",
+      "confidence": 0.669,
+      "velocity": 55
+    },
+    {
+      "pitch": 41,
+      "start": 2.986,
+      "end": 3.64,
+      "name": "F2",
+      "confidence": 0.76,
+      "velocity": 51
+    },
+    {
+      "pitch": 47,
+      "start": 2.99,
+      "end": 5.097,
+      "name": "B2",
+      "confidence": 0.905,
+      "velocity": 43
+    },
+    {
+      "pitch": 59,
+      "start": 3.005,
+      "end": 3.138,
+      "name": "B3",
+      "confidence": 0.808,
+      "velocity": 57
+    },
+    {
+      "pitch": 50,
+      "start": 3.046,
+      "end": 3.148,
+      "name": "D3",
+      "confidence": 0.642,
+      "velocity": 62
+    },
+    {
+      "pitch": 71,
+      "start": 3.133,
+      "end": 5.22,
+      "name": "B4",
+      "confidence": 0.766,
+      "velocity": 77
+    },
+    {
+      "pitch": 59,
+      "start": 3.138,
+      "end": 5.109,
+      "name": "B3",
+      "confidence": 0.987,
+      "velocity": 72
+    },
+    {
+      "pitch": 62,
+      "start": 3.143,
+      "end": 5.108,
+      "name": "D4",
+      "confidence": 0.948,
+      "velocity": 65
+    },
+    {
+      "pitch": 56,
+      "start": 3.146,
+      "end": 5.104,
+      "name": "G#3",
+      "confidence": 0.993,
+      "velocity": 77
+    },
+    {
+      "pitch": 68,
+      "start": 3.147,
+      "end": 5.24,
+      "name": "G#4",
+      "confidence": 0.979,
+      "velocity": 77
+    },
+    {
+      "pitch": 50,
+      "start": 3.148,
+      "end": 5.096,
+      "name": "D3",
+      "confidence": 0.986,
+      "velocity": 70
+    },
+    {
+      "pitch": 53,
+      "start": 3.154,
+      "end": 5.098,
+      "name": "F3",
+      "confidence": 0.813,
+      "velocity": 60
+    },
+    {
+      "pitch": 69,
+      "start": 5.092,
+      "end": 5.78,
+      "name": "A4",
+      "confidence": 0.925,
+      "velocity": 81
+    },
+    {
+      "pitch": 60,
+      "start": 5.094,
+      "end": 5.707,
+      "name": "C4",
+      "confidence": 0.988,
+      "velocity": 74
+    },
+    {
+      "pitch": 41,
+      "start": 5.095,
+      "end": 5.76,
+      "name": "F2",
+      "confidence": 0.946,
+      "velocity": 81
+    },
+    {
+      "pitch": 57,
+      "start": 5.096,
+      "end": 5.732,
+      "name": "A3",
+      "confidence": 0.941,
+      "velocity": 71
+    },
+    {
+      "pitch": 63,
+      "start": 5.096,
+      "end": 5.708,
+      "name": "D#4",
+      "confidence": 0.968,
+      "velocity": 76
+    },
+    {
+      "pitch": 53,
+      "start": 5.098,
+      "end": 5.2,
+      "name": "F3",
+      "confidence": 0.804,
+      "velocity": 73
+    },
+    {
+      "pitch": 48,
+      "start": 5.099,
+      "end": 5.729,
+      "name": "C3",
+      "confidence": 0.993,
+      "velocity": 73
+    },
+    {
+      "pitch": 51,
+      "start": 5.101,
+      "end": 5.725,
+      "name": "D#3",
+      "confidence": 0.972,
+      "velocity": 75
+    },
+    {
+      "pitch": 72,
+      "start": 5.694,
+      "end": 5.78,
+      "name": "C5",
+      "confidence": 0.859,
+      "velocity": 83
+    },
+    {
+      "pitch": 75,
+      "start": 5.696,
+      "end": 8.0,
+      "name": "D#5",
+      "confidence": 0.71,
+      "velocity": 80
+    },
+    {
+      "pitch": 66,
+      "start": 5.705,
+      "end": 7.98,
+      "name": "F#4",
+      "confidence": 0.906,
+      "velocity": 72
+    }
+  ],
+  "chords": [
+    {
+      "name": "G diminished",
+      "start": 1.52,
+      "end": 1.8
+    },
+    {
+      "name": "D dim7",
+      "start": 3.06,
+      "end": 5.1
+    },
+    {
+      "name": "F 7",
+      "start": 5.24,
+      "end": 5.72
+    }
+  ],
+  "pedals": [
+    {
+      "start": 0.12,
+      "end": 1.82
+    },
+    {
+      "start": 2.08,
+      "end": 3.22
+    },
+    {
+      "start": 3.76,
+      "end": 5.16
+    },
+    {
+      "start": 5.22,
+      "end": 5.74
+    },
+    {
+      "start": 6.58,
+      "end": 7.98
+    }
+  ],
+  "analysis_seconds": 0.3295531999319792
+}

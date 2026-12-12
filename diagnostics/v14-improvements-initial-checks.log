@@ -1,0 +1,103 @@
+test_completed_epochs_are_distinct_from_best_checkpoint_epoch (tests.test_release_integration.ReleaseCacheTest.test_completed_epochs_are_distinct_from_best_checkpoint_epoch) ... ok
+test_release_only_changes_reuse_probabilities_and_emit_per_record_counts (tests.test_release_integration.ReleaseCacheTest.test_release_only_changes_reuse_probabilities_and_emit_per_record_counts) ... ok
+test_app_preview_displays_checkpoint_release_settings (tests.test_release_integration.ReleaseIntegrationTest.test_app_preview_displays_checkpoint_release_settings) ... ok
+test_invalid_release_is_rejected_before_prediction (tests.test_release_integration.ReleaseIntegrationTest.test_invalid_release_is_rejected_before_prediction) ... ok
+test_saved_and_calibrated_settings_work_in_window_and_full_evaluation (tests.test_release_integration.ReleaseIntegrationTest.test_saved_and_calibrated_settings_work_in_window_and_full_evaluation) ... ok
+test_transcription_restores_release_settings_without_extra_forward_passes (tests.test_release_integration.ReleaseIntegrationTest.test_transcription_restores_release_settings_without_extra_forward_passes) ... ok
+test_cache_and_uncached_agree_across_profiles_and_release_choices (tests.test_release_hysteresis.ReleaseHysteresisTest.test_cache_and_uncached_agree_across_profiles_and_release_choices) ... ok
+test_calibration_release_settings_change_notes_but_not_frame_counts (tests.test_release_hysteresis.ReleaseHysteresisTest.test_calibration_release_settings_change_notes_but_not_frame_counts) ... ok
+test_frame_only_checkpoints_can_opt_into_release_hysteresis (tests.test_release_hysteresis.ReleaseHysteresisTest.test_frame_only_checkpoints_can_opt_into_release_hysteresis) ... ok
+test_lower_release_threshold_preserves_quiet_sustain_without_changing_start (tests.test_release_hysteresis.ReleaseHysteresisTest.test_lower_release_threshold_preserves_quiet_sustain_without_changing_start) ... ok
+test_missing_and_none_overrides_retain_exact_legacy_results (tests.test_release_hysteresis.ReleaseHysteresisTest.test_missing_and_none_overrides_retain_exact_legacy_results) ... ok
+test_offset_peak_wins_before_gap_and_on_confirmation_ties (tests.test_release_hysteresis.ReleaseHysteresisTest.test_offset_peak_wins_before_gap_and_on_confirmation_ties) ... ok
+test_persistence_bridges_short_gaps_and_backdates_a_real_release (tests.test_release_hysteresis.ReleaseHysteresisTest.test_persistence_bridges_short_gaps_and_backdates_a_real_release) ... ok
+test_repeated_strike_cap_and_recording_boundary_remain_authoritative (tests.test_release_hysteresis.ReleaseHysteresisTest.test_repeated_strike_cap_and_recording_boundary_remain_authoritative) ... ok
+test_settings_validation_json_roundtrip_and_invalid_hysteresis (tests.test_release_hysteresis.ReleaseHysteresisTest.test_settings_validation_json_roundtrip_and_invalid_hysteresis) ... ok
+test_ten_and_twenty_ms_grids_use_same_physical_persistence (tests.test_release_hysteresis.ReleaseHysteresisTest.test_ten_and_twenty_ms_grids_use_same_physical_persistence) ... ok
+test_deterministic_independent_of_order_epoch_and_record_order (tests.test_window_sampling.WindowSamplingTest.test_deterministic_independent_of_order_epoch_and_record_order) ... ok
+test_invalid_policies_and_resume_changes_fail_clearly (tests.test_window_sampling.WindowSamplingTest.test_invalid_policies_and_resume_changes_fail_clearly) ... ok
+test_omission_preserves_legacy_rng_and_augmentation_exactly (tests.test_window_sampling.WindowSamplingTest.test_omission_preserves_legacy_rng_and_augmentation_exactly) ... ok
+test_preflight_falls_back_only_after_cuda_oom (tests.test_window_sampling.WindowSamplingTest.test_preflight_falls_back_only_after_cuda_oom) ... ok
+test_same_gain_draws_separate_streams_and_unchanged_global_rngs (tests.test_window_sampling.WindowSamplingTest.test_same_gain_draws_separate_streams_and_unchanged_global_rngs) ... ok
+test_same_start_keeps_targets_velocity_and_augmented_waveform (tests.test_window_sampling.WindowSamplingTest.test_same_start_keeps_targets_velocity_and_augmented_waveform) ... ok
+test_stratified_bins_exact_record_contributions_and_short_recordings (tests.test_window_sampling.WindowSamplingTest.test_stratified_bins_exact_record_contributions_and_short_recordings) ... ok
+test_worker_and_single_process_outputs_agree (tests.test_window_sampling.WindowSamplingTest.test_worker_and_single_process_outputs_agree) ... ok
+test_training_resume_restores_sampler_and_all_model_updates_exactly (tests.test_window_sampling.WindowSamplingTrainingTest.test_training_resume_restores_sampler_and_all_model_updates_exactly) ... ok
+test_any_failed_gate_retains_uniform (tests.test_sampling_experiments.SamplingExperimentsTest.test_any_failed_gate_retains_uniform) ... ok
+test_assessment_ignores_study_legacy_rows_and_rejects_fold_leakage (tests.test_sampling_experiments.SamplingExperimentsTest.test_assessment_ignores_study_legacy_rows_and_rejects_fold_leakage) ... ok
+test_missing_metrics_and_unpaired_or_inconsistent_record_counts_are_rejected (tests.test_sampling_experiments.SamplingExperimentsTest.test_missing_metrics_and_unpaired_or_inconsistent_record_counts_are_rejected) ... ok
+test_missing_or_conflicting_controls_and_incomplete_training_are_rejected (tests.test_sampling_experiments.SamplingExperimentsTest.test_missing_or_conflicting_controls_and_incomplete_training_are_rejected) ... ok
+test_preparation_creates_exactly_two_fresh_runs_and_explicit_shared_controls (tests.test_sampling_experiments.SamplingExperimentsTest.test_preparation_creates_exactly_two_fresh_runs_and_explicit_shared_controls) ... ok
+test_preparation_rejects_wrong_architecture_status_and_batch (tests.test_sampling_experiments.SamplingExperimentsTest.test_preparation_rejects_wrong_architecture_status_and_batch) ... ok
+test_preparation_supports_paired_fallback_and_protects_frozen_manifest (tests.test_sampling_experiments.SamplingExperimentsTest.test_preparation_supports_paired_fallback_and_protects_frozen_manifest) ... ok
+test_promising_result_has_all_gates_bootstrap_and_no_automatic_followup (tests.test_sampling_experiments.SamplingExperimentsTest.test_promising_result_has_all_gates_bootstrap_and_no_automatic_followup) ... ok
+test_bootstrap_uses_pooled_counts_and_paired_recording_ids (tests.test_duration_study.DurationStudyTest.test_bootstrap_uses_pooled_counts_and_paired_recording_ids) ... ok
+test_corrupt_arrays_changed_inputs_references_and_checkpoint_are_rejected (tests.test_duration_study.DurationStudyTest.test_corrupt_arrays_changed_inputs_references_and_checkpoint_are_rejected) ... ok
+test_pair_diagnostics_separate_wrong_ending_censoring_and_reference_groups (tests.test_duration_study.DurationStudyTest.test_pair_diagnostics_separate_wrong_ending_censoring_and_reference_groups) ... ok
+test_recognizer_identity_excludes_thresholds_and_optimizer_but_includes_weights (tests.test_duration_study.DurationStudyTest.test_recognizer_identity_excludes_thresholds_and_optimizer_but_includes_weights) ... ok
+test_release_search_has_no_fold_leakage_and_cache_agrees_with_direct_diagnostics (tests.test_duration_study.DurationStudyTest.test_release_search_has_no_fold_leakage_and_cache_agrees_with_direct_diagnostics) ... ok
+test_smoke_study_writes_reports_csv_and_never_constructs_model_or_overwrites_baseline (tests.test_duration_study.DurationStudyTest.test_smoke_study_writes_reports_csv_and_never_constructs_model_or_overwrites_baseline) ... ok
+test_verified_old_probabilities_preserve_provenance_without_current_code_hash_match (tests.test_duration_study.DurationStudyTest.test_verified_old_probabilities_preserve_provenance_without_current_code_hash_match) ... ok
+test_legacy_resume_initializes_from_available_weights_not_historical_log (tests.test_training_improvements.CheckpointTest.test_legacy_resume_initializes_from_available_weights_not_historical_log) ... ok
+test_primary_secondary_ties_history_and_resume (tests.test_training_improvements.CheckpointTest.test_primary_secondary_ties_history_and_resume) ... ok
+test_all_checkpoints_are_snapshotted_before_inference (tests.test_training_improvements.ComparisonTest.test_all_checkpoints_are_snapshotted_before_inference) ... ok
+test_assessment_gate (tests.test_training_improvements.ComparisonTest.test_assessment_gate) ... ok
+test_candidate_bounds_and_smoke_experiment_guard (tests.test_training_improvements.ComparisonTest.test_candidate_bounds_and_smoke_experiment_guard) ... ok
+test_dataset_manifest_detects_content_change (tests.test_training_improvements.ComparisonTest.test_dataset_manifest_detects_content_change) ... ok
+test_preparation_writes_commands_without_training (tests.test_training_improvements.ComparisonTest.test_preparation_writes_commands_without_training) ... ok
+test_two_folds_cache_reuse_and_metadata (tests.test_training_improvements.ComparisonTest.test_two_folds_cache_reuse_and_metadata) ... ERROR
+test_page_etag_refresh_and_no_weights_loaded (tests.test_training_improvements.DashboardHTTPTest.test_page_etag_refresh_and_no_weights_loaded) ... ok
+test_empty_censored_and_window_crossing_notes (tests.test_training_improvements.DiagnosticTest.test_empty_censored_and_window_crossing_notes) ... ok
+test_head_losses_element_aggregation_and_weighted_components (tests.test_training_improvements.DiagnosticTest.test_head_losses_element_aggregation_and_weighted_components) ... ok
+test_maximum_matching_precedes_nearest_timing (tests.test_training_improvements.DiagnosticTest.test_maximum_matching_precedes_nearest_timing) ... ok
+test_offset_errors_are_not_filtered_by_correct_offsets (tests.test_training_improvements.DiagnosticTest.test_offset_errors_are_not_filtered_by_correct_offsets) ... ok
+test_pedal_events_and_activity (tests.test_training_improvements.DiagnosticTest.test_pedal_events_and_activity) ... ok
+test_discovery_numeric_versions_metadata_and_nested_runs (tests.test_training_improvements.LogIndexTest.test_discovery_numeric_versions_metadata_and_nested_runs) ... ok
+test_partial_append_malformed_line_and_no_checkpoint_reads (tests.test_training_improvements.LogIndexTest.test_partial_append_malformed_line_and_no_checkpoint_reads) ... ok
+test_restarted_segments_missing_metrics_and_deleted_file (tests.test_training_improvements.LogIndexTest.test_restarted_segments_missing_metrics_and_deleted_file) ... ok
+test_unchanged_read_truncation_and_larger_rewrite (tests.test_training_improvements.LogIndexTest.test_unchanged_read_truncation_and_larger_rewrite) ... ok
+test_canonical_lock_rejects_concurrent_updates_and_is_released_on_errors (tests.test_incremental_comparison.ReportExtensionTest.test_canonical_lock_rejects_concurrent_updates_and_is_released_on_errors) ... ok
+test_consolidation_preserves_new_measurements_and_hides_superseded_reports (tests.test_incremental_comparison.ReportExtensionTest.test_consolidation_preserves_new_measurements_and_hides_superseded_reports) ... ok
+test_extension_requires_selection_and_different_output_before_loading_data (tests.test_incremental_comparison.ReportExtensionTest.test_extension_requires_selection_and_different_output_before_loading_data) ... ok
+test_fold_mismatch_unfinished_report_and_unknown_smoke_duration (tests.test_incremental_comparison.ReportExtensionTest.test_fold_mismatch_unfinished_report_and_unknown_smoke_duration) ... ok
+test_incompatible_inputs_and_protocol_fail_without_rewriting_report (tests.test_incremental_comparison.ReportExtensionTest.test_incompatible_inputs_and_protocol_fail_without_rewriting_report) ... ok
+test_legacy_report_reuses_exact_scores_without_checkpoint_files (tests.test_incremental_comparison.ReportExtensionTest.test_legacy_report_reuses_exact_scores_without_checkpoint_files) ... ok
+test_selected_checkpoint_replaces_its_previous_row (tests.test_incremental_comparison.ReportExtensionTest.test_selected_checkpoint_replaces_its_previous_row) ... ok
+test_canonical_updates_in_place_without_rerunning_old_models_and_preserves_failed_replacement (tests.test_incremental_comparison.SingleModelComparisonTest.test_canonical_updates_in_place_without_rerunning_old_models_and_preserves_failed_replacement) ... ok
+test_only_new_model_runs_and_combined_report_is_discovered (tests.test_incremental_comparison.SingleModelComparisonTest.test_only_new_model_runs_and_combined_report_is_discovered) ... ok
+test_gain_alignment_all_blends_and_both_grids (tests.test_v1381.GainInferenceTest.test_gain_alignment_all_blends_and_both_grids) ... ok
+test_default_model_parameters_alignment_and_optimizer (tests.test_v1381.GainTest.test_default_model_parameters_alignment_and_optimizer) ... ok
+test_known_gains_peak_limit_and_silence (tests.test_v1381.GainTest.test_known_gains_peak_limit_and_silence) ... ok
+test_legacy_exact_and_seeded_new_policy (tests.test_v1381.GainTest.test_legacy_exact_and_seeded_new_policy) ... ok
+test_logging_preserves_gradients_and_forward_counts (tests.test_v1381.GainTest.test_logging_preserves_gradients_and_forward_counts) ... ok
+test_profile_guards_and_cpu_stats (tests.test_v1381.GainTest.test_profile_guards_and_cpu_stats) ... ok
+test_fresh_resume_labels_and_version_discovery (tests.test_v1381.ProfilePipelineTest.test_fresh_resume_labels_and_version_discovery) ... ok
+test_multiworker_metadata_and_legacy_resume (tests.test_v1381.ProfilePipelineTest.test_multiworker_metadata_and_legacy_resume) ... ok
+test_stress_cached_and_uncached_identical (tests.test_v1381.ProfilePipelineTest.test_stress_cached_and_uncached_identical) ... ok
+
+======================================================================
+ERROR: test_two_folds_cache_reuse_and_metadata (tests.test_training_improvements.ComparisonTest.test_two_folds_cache_reuse_and_metadata)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\jj\AI\tests\test_training_improvements.py", line 247, in test_two_folds_cache_reuse_and_metadata
+    second=compare(args);self.assertEqual(forward.call_count,2)
+  File "C:\jj\AI\piano_ml\comparison.py", line 376, in compare
+    return _compare(args)
+  File "C:\jj\AI\piano_ml\comparison.py", line 541, in _compare
+    write_comparison_outputs(output, report)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\jj\AI\piano_ml\comparison.py", line 551, in write_comparison_outputs
+    write_json(output / 'comparison.json', report)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\jj\AI\piano_ml\comparison.py", line 177, in write_json
+    temporary.replace(path)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 780, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\jj\\AI\\tmpmuncj7of\\comparison\\comparison.json.partial' -> 'C:\\jj\\AI\\tmpmuncj7of\\comparison\\comparison.json'
+
+----------------------------------------------------------------------
+Ran 76 tests in 24.052s
+
+FAILED (errors=1)

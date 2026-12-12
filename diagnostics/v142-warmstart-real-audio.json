@@ -1,0 +1,75 @@
+{
+  "model_version": "14.2",
+  "source_checkpoint": "checkpoints/piano-v14.pt",
+  "audio": "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+  "seconds": 4,
+  "device": "cpu",
+  "heads": {
+    "frame": {
+      "shape": [
+        1,
+        201,
+        88
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "velocity": {
+      "shape": [
+        1,
+        201,
+        88
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "onset": {
+      "shape": [
+        1,
+        201,
+        88
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "offset": {
+      "shape": [
+        1,
+        201,
+        88
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "pedal": {
+      "shape": [
+        1,
+        201,
+        1
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "pedal_onset": {
+      "shape": [
+        1,
+        201,
+        1
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    },
+    "pedal_offset": {
+      "shape": [
+        1,
+        201,
+        1
+      ],
+      "exactly_equal": true,
+      "maximum_probability_difference": 0.0
+    }
+  },
+  "elapsed_seconds": 0.849,
+  "weights_saved": false,
+  "training_started": false
+}

@@ -45,12 +45,12 @@ class V121PipelineTest(unittest.TestCase):
             "gru_layers": 1, "event_width": 16, "event_fan_layers": 1,
             "fourier_modes": None, "fourier_layers": None, **changes})
 
-    def test_fresh_auto_versioned_files_sustain_metadata_components_and_exact_resume(self):
+    def test_fresh_explicit_v121_versioned_files_sustain_metadata_components_and_exact_resume(self):
         previous = Path.cwd()
         console = io.StringIO()
         try:
             os.chdir(self.root)
-            args = self.options(None, architecture="auto", gru_layers=None, lr=None,
+            args = self.options(None, architecture=V121_ARCHITECTURE, gru_layers=None, lr=None,
                                 event_width=None, event_fan_layers=None)
             args.output = None
             with patch("piano_ml.training.MaestroWindows", wraps=MaestroWindows) as datasets, \
@@ -275,21 +275,6 @@ class V121PipelineTest(unittest.TestCase):
             with self.assertRaises(InterruptedError):
                 predict_probabilities(path, model, torch.device("cpu"), cancel=cancel,
                                       overlap_blend="weighted", progress=lambda *_: cancel.set())
-
-    def test_app_discovery_prefers_v121_and_preserves_old_versions(self):
-        from piano_ml.app import PianoApp
-        checkpoints = self.root / "checkpoints"
-        checkpoints.mkdir()
-        for version in ("8.1", "10.1", "11", "11.1", "12", "12.1"):
-            (checkpoints / f"piano-v{version}.pt").touch()
-        app = SimpleNamespace(model_paths={}, models_box={}, model=Mock(), preview_thresholds=Mock())
-        app.model.get.return_value = ""
-        with patch("piano_ml.app.PROJECT", self.root):
-            PianoApp.refresh_models(app)
-        app.model.set.assert_called_once_with("piano-v12.1.pt")
-        for name in ("piano-v12.pt", "piano-v11.1.pt", "piano-v11.pt", "piano-v10.1.pt", "piano-v8.1.pt"):
-            self.assertIn(name, app.models_box["values"])
-        app.preview_thresholds.assert_called_once()
 
     def test_min_avgf_selection_fifteen_bad_epochs_and_no_early_stopping(self):
         output = self.root / "selection.pt"

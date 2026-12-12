@@ -1,0 +1,99 @@
+{
+ "checkpoint": "final0",
+ "synthetic": {
+  "numpy": {
+   "tempo": 0.619,
+   "beatf1": 0.874,
+   "down": 0.881,
+   "meter": 0.69
+  },
+  "beat_this": {
+   "tempo": 0.476,
+   "beatf1": 0.817,
+   "down": 0.952,
+   "meter": 0.631
+  },
+  "pm2s": {
+   "tempo": 0.429,
+   "beatf1": 0.825,
+   "down": 0.821,
+   "meter": 0.56
+  }
+ },
+ "fermata": {
+  "numpy": {
+   "tempo": 0.567,
+   "beatf1": 0.813,
+   "down": 0.733,
+   "meter": 0.533
+  },
+  "beat_this": {
+   "tempo": 0.467,
+   "beatf1": 0.824,
+   "down": 0.867,
+   "meter": 0.533
+  },
+  "pm2s": {
+   "tempo": 0.4,
+   "beatf1": 0.81,
+   "down": 0.767,
+   "meter": 0.467
+  }
+ },
+ "tempo_change": {
+  "numpy": {
+   "tempo": 0.333,
+   "beatf1": 0.698,
+   "down": 0.533,
+   "meter": 0.533
+  },
+  "beat_this": {
+   "tempo": 0.133,
+   "beatf1": 0.791,
+   "down": 0.967,
+   "meter": 0.6
+  },
+  "pm2s": {
+   "tempo": 0.033,
+   "beatf1": 0.838,
+   "down": 0.667,
+   "meter": 0.4
+  }
+ },
+ "triplets": {
+  "numpy": {
+   "triplets_right": 0.645,
+   "duple_right": 0.703
+  },
+  "beat_this": {
+   "triplets_right": 0.546,
+   "duple_right": 0.556
+  },
+  "pm2s": {
+   "triplets_right": 0.593,
+   "duple_right": 0.644
+  }
+ },
+ "maestro_notation": {
+  "numpy": {
+   "events_per_note": 0.967,
+   "rests_per_note": 0.191,
+   "ties_per_note": 0.06,
+   "residual_ms": 13.126
+  },
+  "beat_this": {
+   "events_per_note": 0.923,
+   "rests_per_note": 0.181,
+   "ties_per_note": 0.057,
+   "residual_ms": 21.385
+  },
+  "pm2s": {
+   "events_per_note": 0.89,
+   "rests_per_note": 0.167,
+   "ties_per_note": 0.04,
+   "residual_ms": 15.584
+  },
+  "n": 30
+ },
+ "seconds": 32.9
+}

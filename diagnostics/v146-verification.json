@@ -1,0 +1,79 @@
+{
+  "model_version": "14.6",
+  "architecture": "onsets-dual-logmel-normalized-skip-orthogonal-coordinated-four-gru-sustain",
+  "format_version": 41,
+  "total_parameters": 30761974,
+  "trainable_parameters_fixed_thresholds": 30761971,
+  "orthogonal_weight": 0.004,
+  "weight_decay": 0.001,
+  "weight_decay_policy": "decoupled_2d_only",
+  "lr_schedule": "cosine",
+  "lr_warmup_epochs": 5,
+  "lr_min": 1e-05,
+  "selection_metric": "note_f_avg",
+  "client_date": "2026-12-01",
+  "created_at": "2026-12-01T08:42:19.064847+00:00",
+  "python_tests": {
+    "modules": 48,
+    "tests": 387,
+    "passed": true,
+    "report": "diagnostics/v146-checks.json"
+  },
+  "javascript_tests": {
+    "tests": 21,
+    "passed": true
+  },
+  "signal_flow_layout_check": {
+    "v14.6-default": {
+      "nodes": 62,
+      "edges": 82,
+      "width": 2364,
+      "height": 5886
+    },
+    "v14.6-depth2": {
+      "nodes": 66,
+      "edges": 86,
+      "width": 2364,
+      "height": 6104
+    },
+    "passed": true
+  },
+  "gpu_check": {
+    "schema": "v146_gpu_smoke_v1",
+    "model_version": "14.6",
+    "client_date": "2026-12-01",
+    "created_at": "2026-12-01T08:15:49.052466+00:00",
+    "run": false,
+    "status": "skipped",
+    "effective_batch_size": 16,
+    "seconds_per_window": 4,
+    "frames": 201,
+    "dtype": "float32",
+    "fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "synthetic_inputs": true,
+    "long_training_started": false,
+    "full_benchmark_started": false,
+    "dataset_changed": false,
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "utilization_before_percent": 30,
+    "memory_used_before_mib": 2181,
+    "total_memory_mib": 6141,
+    "reason": "GPU was active; no optimizer trial was launched."
+  },
+  "screenshots": [
+    "diagnostics/v146-normalized-skip.png"
+  ],
+  "colab_archive": {
+    "path": "c:\\jj\\AI\\piano-code-v14.6.tar",
+    "bytes": 1914880,
+    "sha256": "b7b79029fe36130c2c1050a1d74ee8b152ebc5a62ea756be6cfc8757c6927dbd",
+    "uploaded_to_drive": false
+  },
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false
+}

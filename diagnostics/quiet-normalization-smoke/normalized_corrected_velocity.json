@@ -1,0 +1,407 @@
+{
+  "audio": "C:\\jj\\AI\\diagnostics\\quiet-normalization-smoke\\validation-20-28s.wav",
+  "model": "C:\\jj\\AI\\checkpoints\\piano-v13.3.pt",
+  "architecture": "onsets-dual-stft-triple-gru-no-bypass-sustain",
+  "model_version": "13.3",
+  "duration": 8.0,
+  "threshold": 0.5,
+  "thresholds": {
+    "frame": 0.5,
+    "onset": 0.5,
+    "offset": 0.5
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "event_decoder": {
+    "profile": "triangular_peaks_v1",
+    "onset_peak_distance_frames": 2,
+    "onset_consolidation_seconds": 0.06,
+    "onset_consolidation_valley_ratio": 0.75,
+    "onset_consolidation_order": "strongest_first_earlier_on_ties",
+    "event_interpolation": "local_triangular",
+    "plateau_position": "midpoint",
+    "max_shift_frames": 0.5
+  },
+  "sample_rate": 16000,
+  "hop_length": 320,
+  "inference_config": {
+    "chunk_seconds": 4.0,
+    "context_seconds": 1.0,
+    "overlap_seconds": 2.0,
+    "overlap_blend": "weighted",
+    "quiet_normalization": {
+      "enabled": true,
+      "algorithm": "quiet_gain_v1",
+      "compensate_velocity": true,
+      "sample_rate": 16000,
+      "control_hop_samples": 160,
+      "rms_window_seconds": 0.5,
+      "gain_smoothing_seconds": 0.25,
+      "target_rms_dbfs": -24.0,
+      "max_gain_db": 12.0,
+      "noise_floor_dbfs": -60.0,
+      "noise_full_dbfs": -50.0,
+      "peak_ceiling": 0.98,
+      "min_applied_gain": 1.0,
+      "max_applied_gain": 3.981071710586548,
+      "boosted_control_fraction": 0.4519350811485643
+    },
+    "sample_rate": 16000,
+    "hop_length": 320
+  },
+  "note_duration": "sustain_extended",
+  "avgf_betas": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pedal_decoder": {
+    "frame": 0.5,
+    "onset": 0.3,
+    "offset": 0.2
+  },
+  "min_note_seconds": 0.04,
+  "notes": [
+    {
+      "pitch": 65,
+      "start": 1.506,
+      "end": 1.84,
+      "name": "F4",
+      "confidence": 0.779,
+      "velocity": 81,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 81
+    },
+    {
+      "pitch": 46,
+      "start": 1.507,
+      "end": 1.819,
+      "name": "A#2",
+      "confidence": 0.986,
+      "velocity": 73,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 73
+    },
+    {
+      "pitch": 55,
+      "start": 1.51,
+      "end": 1.825,
+      "name": "G3",
+      "confidence": 0.795,
+      "velocity": 73,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 73
+    },
+    {
+      "pitch": 61,
+      "start": 1.51,
+      "end": 1.828,
+      "name": "C#4",
+      "confidence": 0.996,
+      "velocity": 80,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 80
+    },
+    {
+      "pitch": 41,
+      "start": 1.79,
+      "end": 2.979,
+      "name": "F2",
+      "confidence": 0.883,
+      "velocity": 81,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 81
+    },
+    {
+      "pitch": 53,
+      "start": 1.79,
+      "end": 3.151,
+      "name": "F3",
+      "confidence": 0.794,
+      "velocity": 78,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 78
+    },
+    {
+      "pitch": 68,
+      "start": 1.791,
+      "end": 3.146,
+      "name": "G#4",
+      "confidence": 0.886,
+      "velocity": 81,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 81
+    },
+    {
+      "pitch": 56,
+      "start": 1.794,
+      "end": 3.147,
+      "name": "G#3",
+      "confidence": 0.99,
+      "velocity": 80,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 80
+    },
+    {
+      "pitch": 41,
+      "start": 2.979,
+      "end": 3.72,
+      "name": "F2",
+      "confidence": 0.744,
+      "velocity": 59,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 59
+    },
+    {
+      "pitch": 47,
+      "start": 2.994,
+      "end": 5.103,
+      "name": "B2",
+      "confidence": 0.961,
+      "velocity": 54,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 54
+    },
+    {
+      "pitch": 59,
+      "start": 3.01,
+      "end": 3.136,
+      "name": "B3",
+      "confidence": 0.852,
+      "velocity": 63,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 63
+    },
+    {
+      "pitch": 50,
+      "start": 3.049,
+      "end": 3.147,
+      "name": "D3",
+      "confidence": 0.664,
+      "velocity": 69,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 69
+    },
+    {
+      "pitch": 71,
+      "start": 3.133,
+      "end": 5.2,
+      "name": "B4",
+      "confidence": 0.662,
+      "velocity": 85,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 85
+    },
+    {
+      "pitch": 59,
+      "start": 3.136,
+      "end": 5.119,
+      "name": "B3",
+      "confidence": 0.967,
+      "velocity": 83,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 83
+    },
+    {
+      "pitch": 62,
+      "start": 3.143,
+      "end": 5.108,
+      "name": "D4",
+      "confidence": 0.957,
+      "velocity": 76,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 76
+    },
+    {
+      "pitch": 68,
+      "start": 3.146,
+      "end": 5.697,
+      "name": "G#4",
+      "confidence": 0.969,
+      "velocity": 84,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 84
+    },
+    {
+      "pitch": 50,
+      "start": 3.147,
+      "end": 5.099,
+      "name": "D3",
+      "confidence": 0.974,
+      "velocity": 79,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 79
+    },
+    {
+      "pitch": 56,
+      "start": 3.147,
+      "end": 5.108,
+      "name": "G#3",
+      "confidence": 0.988,
+      "velocity": 85,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 85
+    },
+    {
+      "pitch": 53,
+      "start": 3.151,
+      "end": 5.095,
+      "name": "F3",
+      "confidence": 0.807,
+      "velocity": 72,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 72
+    },
+    {
+      "pitch": 69,
+      "start": 5.092,
+      "end": 5.744,
+      "name": "A4",
+      "confidence": 0.946,
+      "velocity": 90,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 90
+    },
+    {
+      "pitch": 41,
+      "start": 5.093,
+      "end": 5.737,
+      "name": "F2",
+      "confidence": 0.958,
+      "velocity": 92,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 92
+    },
+    {
+      "pitch": 60,
+      "start": 5.093,
+      "end": 5.705,
+      "name": "C4",
+      "confidence": 0.993,
+      "velocity": 86,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 86
+    },
+    {
+      "pitch": 53,
+      "start": 5.095,
+      "end": 5.18,
+      "name": "F3",
+      "confidence": 0.83,
+      "velocity": 86,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 86
+    },
+    {
+      "pitch": 63,
+      "start": 5.095,
+      "end": 5.703,
+      "name": "D#4",
+      "confidence": 0.976,
+      "velocity": 87,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 87
+    },
+    {
+      "pitch": 48,
+      "start": 5.096,
+      "end": 5.737,
+      "name": "C3",
+      "confidence": 0.995,
+      "velocity": 84,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 84
+    },
+    {
+      "pitch": 57,
+      "start": 5.096,
+      "end": 5.744,
+      "name": "A3",
+      "confidence": 0.944,
+      "velocity": 79,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 79
+    },
+    {
+      "pitch": 51,
+      "start": 5.1,
+      "end": 5.707,
+      "name": "D#3",
+      "confidence": 0.947,
+      "velocity": 85,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 85
+    },
+    {
+      "pitch": 75,
+      "start": 5.694,
+      "end": 8.0,
+      "name": "D#5",
+      "confidence": 0.754,
+      "velocity": 90,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 90
+    },
+    {
+      "pitch": 72,
+      "start": 5.695,
+      "end": 5.78,
+      "name": "C5",
+      "confidence": 0.938,
+      "velocity": 95,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 95
+    },
+    {
+      "pitch": 66,
+      "start": 5.704,
+      "end": 7.98,
+      "name": "F#4",
+      "confidence": 0.983,
+      "velocity": 89,
+      "input_gain_ratio": 1.0,
+      "velocity_uncompensated": 89
+    }
+  ],
+  "chords": [
+    {
+      "name": "G m7b5",
+      "start": 1.52,
+      "end": 1.8
+    },
+    {
+      "name": "D dim7",
+      "start": 3.06,
+      "end": 5.1
+    }
+  ],
+  "pedals": [
+    {
+      "start": 0.1,
+      "end": 1.84
+    },
+    {
+      "start": 2.06,
+      "end": 3.24
+    },
+    {
+      "start": 4.04,
+      "end": 5.14
+    },
+    {
+      "start": 5.22,
+      "end": 5.76
+    },
+    {
+      "start": 6.78,
+      "end": 7.98
+    }
+  ],
+  "analysis_seconds": 0.31813169992528856
+}

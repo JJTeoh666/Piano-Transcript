@@ -27,8 +27,8 @@
     "python -m unittest tests.test_web -v",
     "node --test tests/test_web_transport.mjs",
     "python -m piano_ml predict path\\to\\solo-piano.wav --checkpoint checkpoints/piano-v9.pt --output prediction.json --device auto",
-    "python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v9.pt --split validation --full-recordings --output validation-v9.json --device auto",
-    "python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v9.pt --split test --full-recordings --output test-v9.json --device auto",
+    "python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v9.pt --split validation --full-recordings --output diagnostics/validation/validation-v9.json --device auto",
+    "python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v9.pt --split test --full-recordings --output diagnostics/tests/test-v9.json --device auto",
     "python -m unittest discover -s tests -v"
   ],
   "replacement_comparison_command": "python diagnostics/download_bytedance.py"
