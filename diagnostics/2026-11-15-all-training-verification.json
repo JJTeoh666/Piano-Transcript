@@ -1,0 +1,29 @@
+{
+  "verified_at": "2026-11-15T12:46:19.540717+00:00",
+  "status": "complete",
+  "training_recordings": 370,
+  "training_bytes": 19987936033,
+  "training_gb": 19.987936033,
+  "restored_backup_recordings": 91,
+  "new_training_recordings": 143,
+  "downloaded_additional_bytes": 8186742989,
+  "downloaded_additional_gb": 8.186742989,
+  "validation_recordings": 16,
+  "test_recordings": 4,
+  "held_out_files_unchanged": true,
+  "metadata_unchanged": true,
+  "all_new_files_crc32_verified": true,
+  "all_training_audio_headers_and_midi_valid": true,
+  "training_hours": 30.920613466433696,
+  "windows_per_recording": 32,
+  "windows_per_epoch": 11840,
+  "optimizer_updates_batch12_accumulation1": 987,
+  "manifest": "checkpoints\\datasets\\maestro-all-2026-11-15.json",
+  "manifest_sha256": "3e5d80968d5bc316360e27058f8fc538e6a9019958d1e329d878461ebbb8a157",
+  "split_bytes": {
+    "train": 19987936033,
+    "validation": 944677530,
+    "test": 110840825
+  },
+  "training_started": false
+}

@@ -8,6 +8,7 @@ import shutil
 import time
 import urllib.request
 import importlib.util
+import zlib
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -77,7 +78,8 @@ def download_subset(root: str | Path, counts: dict[str, int]) -> None:
 
 
 def download_additional(root: str | Path, gigabytes: float = 1.0, seed: int = 42,
-                        dry_run: bool = False, train_only: bool = False) -> dict:
+                        dry_run: bool = False, train_only: bool = False,
+                        selection_path: str | Path | None = None) -> dict:
     """Add approximately the requested GB of usable pairs, using archive sizes.
 
     Allocate all bytes to official training pairs when train_only is enabled;
@@ -104,6 +106,13 @@ def download_additional(root: str | Path, gigabytes: float = 1.0, seed: int = 42
     print("Reading sizes from the official audio and MIDI archive indexes…", flush=True)
     with RemoteZip(wav_url, timeout=90, initial_buffer_size=512 * 1024) as wav_zip, \
             RemoteZip(midi_url, timeout=90, initial_buffer_size=512 * 1024) as midi_zip:
+        archives = {"audio": wav_zip, "midi": midi_zip}
+        if selection_path is not None:
+            manifest = json.loads(Path(selection_path).read_text(encoding="utf-8"))
+            if manifest["version"] != "3.0.0" or manifest["planned_additional_bytes"] != sum(
+                    file["bytes"] for record in manifest["records"] for file in record["files"]):
+                raise ValueError("The saved selection does not describe a consistent MAESTRO v3 download.")
+            return _transfer_additional(root, manifest, archives)
         wav_names, midi_names = wav_zip.namelist(), midi_zip.namelist()
         randomizer = random.Random(seed)
         selected = []
@@ -152,37 +161,62 @@ def download_additional(root: str | Path, gigabytes: float = 1.0, seed: int = 42
               f"approximately {compressed / 1e9:.3f} GB transfer", flush=True)
         if dry_run:
             return manifest
-        completed = 0
-        for index, record in enumerate(selected, 1):
-            for file in record["files"]:
-                remote = wav_zip if file["kind"] == "audio" else midi_zip
-                output = root / file["path"]
-                output.parent.mkdir(parents=True, exist_ok=True)
-                temporary = output.with_name(output.name + ".partial")
-                print(f"[{index}/{len(selected)}] {record['split']} {file['path']} "
-                      f"({file['bytes'] / 1e6:.1f} MB)", flush=True)
-                for attempt in range(1, 4):
-                    try:
-                        with remote.open(file["member"]) as source, temporary.open("wb") as target:
-                            shutil.copyfileobj(source, target, 1024 * 1024)
-                        if temporary.stat().st_size != file["bytes"]:
-                            raise OSError("Downloaded file size differs from archive index.")
-                        # ZipExtFile verifies the archive CRC while reading to EOF.
-                        temporary.replace(output)
-                        break
-                    except Exception:
-                        temporary.unlink(missing_ok=True)
-                        if attempt == 3:
-                            raise
-                        print(f"Retrying file, attempt {attempt + 1}/3…", flush=True)
-                        time.sleep(2 * attempt)
-                completed += file["bytes"]
-            print(f"Completed {completed / 1e6:.1f}/{planned / 1e6:.1f} MB", flush=True)
-        manifest["status"] = "complete"
-        manifest["downloaded_additional_bytes"] = completed
-        plan_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-        print(f"Ready: added {completed / 1e9:.3f} GB in {len(selected)} paired recordings to {root}", flush=True)
-        return manifest
+        return _transfer_additional(root, manifest, archives)
+
+
+def _transfer_additional(root, manifest, archives):
+    """Verify and fetch only the archive members in the saved selection."""
+    root = root.resolve()
+    selected = manifest["records"]
+    planned = manifest["planned_additional_bytes"]
+    plan_path = root / "additional-download-plan.json"
+    manifest["status"] = "planned"
+    manifest.pop("downloaded_additional_bytes", None)
+    plan_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    completed = 0
+    for index, record in enumerate(selected, 1):
+        for file in record["files"]:
+            remote = archives[file["kind"]]
+            relative, member = file["path"], file["member"]
+            output = (root / relative).resolve()
+            if not output.is_relative_to(root) or not (member == relative or member.endswith("/" + relative)):
+                raise ValueError(f"Unsafe archive selection path: {relative}")
+            info = remote.getinfo(member)
+            if (info.file_size, f"{info.CRC:08x}") != (file["bytes"], file["crc32"]):
+                raise OSError(f"The archive member differs from the frozen selection: {relative}")
+            if output.is_file() and output.stat().st_size == info.file_size:
+                with output.open("rb") as existing:
+                    crc = 0
+                    while block := existing.read(1024 * 1024):
+                        crc = zlib.crc32(block, crc)
+                    if crc == info.CRC:
+                        completed += info.file_size
+                        continue
+            output.parent.mkdir(parents=True, exist_ok=True)
+            temporary = output.with_name(output.name + ".partial")
+            print(f"[{index}/{len(selected)}] {record['split']} {relative} ({info.file_size / 1e6:.1f} MB)", flush=True)
+            for attempt in range(1, 4):
+                try:
+                    with remote.open(member) as source, temporary.open("wb") as target:
+                        shutil.copyfileobj(source, target, 1024 * 1024)
+                    if temporary.stat().st_size != info.file_size:
+                        raise OSError("Downloaded file size differs from archive index.")
+                    # ZipExtFile verifies the archive CRC while reading to EOF.
+                    temporary.replace(output)
+                    break
+                except Exception:
+                    temporary.unlink(missing_ok=True)
+                    if attempt == 3:
+                        raise
+                    print(f"Retrying file, attempt {attempt + 1}/3…", flush=True)
+                    time.sleep(2 * attempt)
+            completed += info.file_size
+        print(f"Completed {completed / 1e6:.1f}/{planned / 1e6:.1f} MB", flush=True)
+    manifest["status"] = "complete"
+    manifest["downloaded_additional_bytes"] = completed
+    plan_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    print(f"Ready: verified {completed / 1e9:.3f} GB in {len(selected)} paired recordings in {root}", flush=True)
+    return manifest
 
 
 def download_validation(root: str | Path, total: int = 16, gigabytes: float = 1.0,

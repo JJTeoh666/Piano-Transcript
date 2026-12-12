@@ -1,5 +1,6 @@
 import csv
 import io
+import inspect
 import json
 import math
 import os
@@ -315,8 +316,10 @@ class V8PipelineTest(unittest.TestCase):
             self.assertEqual(resumed["training_config"][name], 1)
         self.assertEqual(resumed["training_config"]["pitch_emphasis_version"], 2)
         self.assertEqual(datasets[0].middle_anchors, [])
-        self.assertEqual(objective.call_count, 1)
-        self.assertIsNone(objective.call_args.args[-1])
+        self.assertEqual(objective.call_count, 2)  # Training objective plus detached validation reporting.
+        for call in objective.call_args_list:
+            arguments = inspect.signature(training_loss_components).bind_partial(*call.args, **call.kwargs)
+            self.assertIsNone(arguments.arguments["pitch_weights"])
         self.assertEqual(threshold_weights, [None])
         self.assertIn("Cleared saved pitch emphasis", console.getvalue())
         self.assertIn("Equal error weights for all 88 piano keys", console.getvalue())

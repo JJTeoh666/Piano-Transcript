@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-29",
+  "feature": "Optional desktop quiet-section normalization and inverse-gain velocity correction",
+  "algorithm": "quiet_gain_v1",
+  "tests": {
+    "report": "diagnostics/quiet-normalization-checks.json",
+    "run": 450,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 222.283
+  },
+  "verified": [
+    "Normalization disabled preserves prediction arrays and forward-pass counts.",
+    "RMS gain, +12 dB cap, noise gate, loud-section unity gain, peak protection and recording edges.",
+    "Streaming block agreement, including 30-second boundaries and source-rate resampling phase.",
+    "Absolute-time gain alignment for 10/20 ms models, every overlap method, zero overlap and partial sections.",
+    "One profile per analysis and one note-decoding pass; velocity correction leaves detection/timing/pedal results unchanged.",
+    "Velocity arithmetic, clipping, repeated correction safety, raw velocity inspection and legacy frame-only models.",
+    "GUI defaults, dependent busy states, worker settings, JSON restoration, legacy results and next-analysis-only behavior.",
+    "Own-result replacement clears playback cache while retaining ByteDance comparison and listening controls.",
+    "Normalization controls fit expanded analysis settings at 900x650 and 1260x850.",
+    "Existing model, training, inference, sustain, overlap, comparison and playback regressions."
+  ],
+  "real_audio_smoke": {
+    "checkpoint": "checkpoints/piano-v13.3.pt",
+    "device": "cpu",
+    "clip_duration_seconds": 8,
+    "overlap_seconds": 2,
+    "overlap_blend": "weighted",
+    "reports": [
+      "diagnostics/quiet-normalization-smoke.json",
+      "diagnostics/quiet-normalization-smoke-attenuated.json"
+    ],
+    "original_copy": {
+      "unprocessed_notes": 31,
+      "normalized_notes": 30,
+      "corrected_velocities": 0
+    },
+    "quarter_amplitude_copy": {
+      "unprocessed_notes": 31,
+      "normalized_notes": 33,
+      "corrected_velocities": 33
+    },
+    "correction_preserves_detections_and_timings": true
+  },
+  "unchanged": ["Model architectures and weights", "Training", "Thresholds and decoder policies", "Original recording", "ByteDance input", "Website and CLI controls"],
+  "limits": [
+    "MIDI velocity correction is an experimental inverse-amplitude approximation.",
+    "No retraining, full-recording benchmark or reference-MIDI recognition-quality comparison was performed.",
+    "Note-count changes are not accuracy improvements; normalization may amplify noise or sustain tails."
+  ]
+}

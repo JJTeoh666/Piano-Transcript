@@ -1,0 +1,137 @@
+{
+  "model_version": "14.5",
+  "architecture": "onsets-dual-logmel-identity-orthogonal-coordinated-four-gru-sustain",
+  "format_version": 40,
+  "total_parameters": 37710838,
+  "trainable_parameters_fixed_thresholds": 37710835,
+  "orthogonal_weight": 0.006,
+  "client_date": "2026-11-30",
+  "created_at": "2026-11-30T13:25:24.437552+00:00",
+  "python_tests": {
+    "tests": 329,
+    "passed": true,
+    "report": "diagnostics/v145-checks.json"
+  },
+  "final_architecture_clarification_tests": {
+    "tests": 6,
+    "passed": true,
+    "change": "Explicit B,C,T to B,T,C transpose description at residual addition"
+  },
+  "javascript_tests": {
+    "tests": 21,
+    "passed": true
+  },
+  "gpu_check": {
+    "schema": "v145_gpu_smoke_v1",
+    "model_version": "14.5",
+    "client_date": "2026-11-30",
+    "created_at": "2026-11-30T13:13:57.347512+00:00",
+    "run": true,
+    "status": "passed",
+    "effective_batch_size": 16,
+    "seconds_per_window": 4,
+    "frames": 201,
+    "dtype": "float32",
+    "fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "synthetic_inputs": true,
+    "long_training_started": false,
+    "full_benchmark_started": false,
+    "dataset_changed": false,
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "utilization_before_percent": 0,
+    "memory_used_before_mib": 843,
+    "total_memory_mib": 6141,
+    "trials": [
+      {
+        "batch_size": 16,
+        "accumulation_steps": 1,
+        "effective_batch_size": 16,
+        "optimizer_updates": 2,
+        "total_parameters": 37710838,
+        "trainable_parameters": 37710835,
+        "uses_cudnn_gru": false,
+        "correction_uses_cudnn_gru": false,
+        "status": "passed",
+        "updates": [
+          {
+            "optimizer_step": 1,
+            "metrics": {
+              "total_loss": 3.0857932842336595,
+              "frame_bce": 0.7403383851051331,
+              "loss_components": {
+                "frame": 0.7501598000526428,
+                "onset": 0.6874791383743286,
+                "offset": 0.721401035785675,
+                "release": 0.3926747739315033,
+                "velocity": 0.017940660938620567,
+                "pedal": 0.5141400694847107,
+                "threshold": 0.0,
+                "orthogonal": 0.0019977368116378784
+              },
+              "orthogonal_loss": 0.33295613527297974,
+              "supervised_loss": 3.0837955474220218,
+              "microbatches": 1,
+              "samples": 16,
+              "optimizer_steps": 1
+            },
+            "threshold_loss": 0.0
+          },
+          {
+            "optimizer_step": 2,
+            "metrics": {
+              "total_loss": 2.5638111408334225,
+              "frame_bce": 0.6324104070663452,
+              "loss_components": {
+                "frame": 0.6339918971061707,
+                "onset": 0.558487057685852,
+                "offset": 0.5689277052879333,
+                "release": 0.42350244522094727,
+                "velocity": 0.0020248822402209044,
+                "pedal": 0.37487635016441345,
+                "threshold": 0.0,
+                "orthogonal": 0.0020008857250213624
+              },
+              "orthogonal_loss": 0.33348095417022705,
+              "supervised_loss": 2.561810255108401,
+              "microbatches": 1,
+              "samples": 16,
+              "optimizer_steps": 1
+            },
+            "threshold_loss": 0.0
+          }
+        ],
+        "all_gradients_finite": true,
+        "all_trainable_gradients_nonzero_after_second_update": true,
+        "thresholds_unchanged": true,
+        "elapsed_seconds": 6.218,
+        "peak_allocated_mib": 1566.8,
+        "peak_reserved_mib": 1670.0
+      }
+    ],
+    "selected_batch_size": 16,
+    "selected_accumulation_steps": 1
+  },
+  "graph": {
+    "nodes": 3630,
+    "edges": 11483,
+    "missing_endpoints": 0
+  },
+  "screenshots": [
+    "diagnostics/v145-architecture.png",
+    "diagnostics/v145-desktop.png",
+    "diagnostics/v145-identity-paths.png"
+  ],
+  "colab_archive": {
+    "path": "C:\\jj\\AI\\piano-code-v14.5.tar",
+    "bytes": 1873920,
+    "sha256": "a7007c50f55352ce479fb909d8b14352c775c6f6b718d637643be49498da0ad2",
+    "uploaded_to_drive": false
+  },
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "dataset_changed": false
+}

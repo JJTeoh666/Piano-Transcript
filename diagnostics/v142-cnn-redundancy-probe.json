@@ -1,0 +1,142 @@
+{
+  "model_version": "14.2",
+  "checkpoint": "checkpoints\\piano-v14.2.pt",
+  "checkpoint_sha256": "4ac690899ce49228cbbcca7364ad370174a74f9154a165e3f666590bcc096212",
+  "config": {
+    "architecture": "onsets-dual-logmel-coordinated-four-gru-sustain",
+    "feature_width": 512,
+    "hidden_size": 224,
+    "gru_layers": 2,
+    "dropout": 0.2,
+    "rnn_backend": "auto",
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "short_mels": 512,
+    "long_mels": 512,
+    "release_frames": 3,
+    "residual_blocks": 1,
+    "head_width": 288,
+    "note_duration": "sustain_extended",
+    "hop_length": 320,
+    "offset_refine_width": 128,
+    "frame_refine_hidden": 128,
+    "coordination_policy": "detached_cross_task_residual_v1"
+  },
+  "method": "CPU eval; centered linear CKA across task CNN outputs and absolute Pearson correlation between channels; 8 unaugmented four-second clips from 4 validation recordings; pooled time frames; exploratory, not a pruning or accuracy test",
+  "clips": [
+    {
+      "audio": "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+      "start": 65.85957840475,
+      "seconds": 4
+    },
+    {
+      "audio": "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+      "start": 171.23490385235,
+      "seconds": 4
+    },
+    {
+      "audio": "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+      "start": 37.4481453125,
+      "seconds": 4
+    },
+    {
+      "audio": "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+      "start": 97.36517781250001,
+      "seconds": 4
+    },
+    {
+      "audio": "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+      "start": 88.864359922,
+      "seconds": 4
+    },
+    {
+      "audio": "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+      "start": 231.04733579720002,
+      "seconds": 4
+    },
+    {
+      "audio": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+      "start": 10.288802083325,
+      "seconds": 4
+    },
+    {
+      "audio": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+      "start": 26.750885416645,
+      "seconds": 4
+    }
+  ],
+  "frames": 1608,
+  "parameters": {
+    "total": 30759926,
+    "pre_gru_task_cnns": 20992000
+  },
+  "pairwise_output_cka": {
+    "frame__pedal": 0.6883413653507556,
+    "frame__offset": 0.8868220733343363,
+    "frame__onset": 0.6538784926865591,
+    "pedal__offset": 0.7458066513775046,
+    "pedal__onset": 0.5499677049639101,
+    "offset__onset": 0.731287918023197
+  },
+  "within_output_channel_correlation": {
+    "frame": {
+      "channels": 512,
+      "nonconstant_channels": 512,
+      "mean_nearest_absolute_correlation": 0.6183443508570629,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "pedal": {
+      "channels": 512,
+      "nonconstant_channels": 512,
+      "mean_nearest_absolute_correlation": 0.6693321541998891,
+      "fraction_with_partner_correlation_above_0_95": 0.005859375,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "offset": {
+      "channels": 512,
+      "nonconstant_channels": 512,
+      "mean_nearest_absolute_correlation": 0.5483335354705186,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "onset": {
+      "channels": 512,
+      "nonconstant_channels": 512,
+      "mean_nearest_absolute_correlation": 0.4992066221480807,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    }
+  },
+  "within_first_hidden_channel_correlation": {
+    "frame": {
+      "channels": 1024,
+      "nonconstant_channels": 1024,
+      "mean_nearest_absolute_correlation": 0.6328207540545405,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "pedal": {
+      "channels": 1024,
+      "nonconstant_channels": 1024,
+      "mean_nearest_absolute_correlation": 0.6846066319948088,
+      "fraction_with_partner_correlation_above_0_95": 0.0029296875,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "offset": {
+      "channels": 1024,
+      "nonconstant_channels": 1024,
+      "mean_nearest_absolute_correlation": 0.6046137679187008,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    },
+    "onset": {
+      "channels": 1024,
+      "nonconstant_channels": 1024,
+      "mean_nearest_absolute_correlation": 0.5241925648850156,
+      "fraction_with_partner_correlation_above_0_95": 0.0,
+      "fraction_with_partner_correlation_above_0_99": 0.0
+    }
+  },
+  "elapsed_seconds": 1.986481100000674
+}

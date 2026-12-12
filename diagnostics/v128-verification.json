@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-22",
+  "model_version": "12.8",
+  "architecture": "onsets-dual-stft-linear-heads-sustain-10ms",
+  "checkpoint_format": 23,
+  "trainable_parameters": 20058318,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 160,
+    "feature_width": 680,
+    "hidden_size_per_direction": 340,
+    "gru_layers": 2,
+    "pre_gru_residual_blocks": 1,
+    "right_residual_blocks": 1,
+    "event_input_width": 1360,
+    "event_width_formula": "2 * hidden_size + feature_width",
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 401,
+    "recommended_microbatch_size": 6,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 12,
+    "current_training_windows_per_epoch": 3040,
+    "current_microbatches_per_epoch": 507,
+    "current_optimizer_steps_per_epoch": 254,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false,
+    "absent_fan_fields": [
+      "event_width",
+      "event_fan_layers",
+      "fan_window"
+    ],
+    "prediction_interval_ms": 10,
+    "default_release_frames": 6
+  },
+  "parameter_budget": {
+    "fft_linear_projections_and_acoustic_fusion": 4413880,
+    "left_and_right_residual_cnns": 11109840,
+    "bigru_and_normalization": 4171120,
+    "frame_velocity_linear_heads": 119856,
+    "event_linear_heads": 243619,
+    "learned_thresholds": 3
+  },
+  "routing": {
+    "spectral_frontends": "Independent per-frame full-spectrum Linear -> LayerNorm -> GELU -> dropout, without convolution or pooling",
+    "left": "Fused FFT features -> residual CNN -> two-layer BiGRU -> LayerNorm -> independent frame and velocity linear heads",
+    "right": "Fused FFT features -> independent residual CNN -> raw right-CNN output",
+    "events": "Direct concatenation of normalized GRU 680 and raw right-CNN 680 -> five independent linear heads reading 1360 features",
+    "event_fusion": "No additional projection, normalization or activation between the two branch outputs and event linear heads",
+    "absent_modules": [
+      "event_fan",
+      "event_skip",
+      "frame_cnn",
+      "onset_cnn",
+      "offset_cnn",
+      "pedal_cnn"
+    ]
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 198,
+    "skipped": 0,
+    "groups": {
+      "v128_model_and_data": {
+        "passed": 10
+      },
+      "v128_decoder_and_calibration": {
+        "passed": 11
+      },
+      "v128_inference_and_evaluation": {
+        "passed": 8
+      },
+      "v128_training_pipeline": {
+        "passed": 11
+      },
+      "v127_model_and_pipeline_regressions": {
+        "passed": 20
+      },
+      "v126_v125_model_and_pipeline_regressions": {
+        "passed": 37
+      },
+      "shared_targets_decoder_accumulation_losses_sustain_playback_app_overlap_comparison": {
+        "passed": 97
+      },
+      "legacy_calibration_cache_regressions": {
+        "passed": 4
+      }
+    },
+    "default_size_check": "CPU four-second forward/backward/AdamW confirmed 20,058,318 parameters, 401 aligned frames and finite nonzero gradients for every trainable parameter.",
+    "timing": "100 FPS window/full targets; physical-duration rules; all triangle phases; repeated strikes; pedals; short/odd audio; boundaries; cached/uncached agreement; grid mismatch rejection; V12.7 -> V12.8 -> V12.7 exact isolation.",
+    "integration": "Fresh auto defaults, format23 best/latest/history, version-isolated initialization, older resume, all7heads, sample/hop metadata guards including duplicated training_config timing, legacy validation signature unchanged, new signature stable on resume, batch6/accum2 partial groups, component sums/gradients and release pool9, minimum F1-F5 AvgF, exact15-epoch LR timing, requested epoch completion, all overlap modes and zero overlap, desktop discovery.",
+    "final_shared_run": {
+      "passed": 158,
+      "seconds": 41.15
+    },
+    "pipeline_run": "40 passed in a 41-test run; one test used an unsupported torch.flatnonzero assertion. After correcting that assertion to torch.nonzero(...).flatten(), its rerun passed in the final shared run. No implementation failure remained.",
+    "temporary_directory": "Writable workspace used for tempfile fixtures."
+  },
+  "documentation": {
+    "older_training_command_rows_preserved": 40,
+    "v128_training_command_rows_added": 2,
+    "older_commands_verified_exactly_unchanged": true
+  },
+  "legacy_parameter_counts": {
+    "12.7": 20058318,
+    "12.6": 20057206,
+    "12.5": 20243718
+  },
+  "independent_review": "Cross-cut review found contradictory training_config timing was not guarded; fixed and regression tested. No further issues reported.",
+  "execution_device": "cpu",
+  "gpu_memory_or_runtime_measured": false,
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false,
+  "timing_rules": {
+    "onset_and_pedal_peak_distance_frames": 4,
+    "default_note_release_frames": 6,
+    "binary_pedal_event_frames": 4,
+    "frame_support_offsets": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "median_kernel": 5,
+    "release_loss_pool_kernel": 9,
+    "release_loss_pool_padding": 4,
+    "pedal_release_fallback_frames": 10,
+    "triangle_half_width_seconds": 0.04,
+    "duplicate_radius_seconds": 0.06,
+    "duplicate_valley_ratio": 0.75,
+    "max_interpolation_shift_frames": 0.5,
+    "max_interpolation_shift_ms": 5
+  },
+  "gpu_check": {
+    "run": false,
+    "reason": "An idle GPU could not be established: nvidia-smi reported 39% utilization and multiple processes with identities unavailable. No probe was launched to avoid interfering with active work.",
+    "observed_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "observed_total_memory_mib": 6141,
+    "observed_memory_used_mib": 1094,
+    "observed_utilization_percent": 39,
+    "batch_6_peak_allocated_mib": null,
+    "batch_6_peak_reserved_mib": null,
+    "batch_6_runtime_seconds": null,
+    "observations_are_not_model_memory_measurements": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-03",
+  "version": "12.10",
+  "architecture": "onsets-dual-stft-separate-cnn-sustain",
+  "format_version": 33,
+  "total_parameters": 10946086,
+  "trainable_parameters_fixed_thresholds": 10946083,
+  "fixed_thresholds_default": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "sample_rate": 16000,
+  "hop_length": 320,
+  "four_second_frames": 201,
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "training": {
+    "primary_selection": "minimum validation F1-F5 AvgF loss",
+    "secondary_selection": "maximum decoded onset-plus-offset note F1",
+    "lr": 0.0003,
+    "lr_patience": 15,
+    "early_stopping": false,
+    "documented_batch_size": 12,
+    "accumulation_steps": 1,
+    "windows_per_recording": 32
+  },
+  "verification": {
+    "python": {
+      "run": 165,
+      "passed": 164,
+      "skipped": 1,
+      "unresolved_errors": 0,
+      "report": "diagnostics\\v1210-cpu-checks.json"
+    },
+    "javascript_passed": 13,
+    "old_gpu_opt_in_test_skipped": true,
+    "geometry_versions": 17,
+    "small_training_smoke": "passed on synthetic audio/MIDI fixtures; requested-epoch and optimizer updates verified",
+    "default_size_cpu_forward_backward_optimizer": "passed",
+    "exact_lr_patience": "passed",
+    "checkpoint_resume_threshold_overrides_old_v122_compatibility": "passed",
+    "all_overlap_methods_normalization_velocity_correction": "passed",
+    "validation_calibration_and_separate_inference_checkpoint": "passed",
+    "syntax_whitespace": "passed"
+  },
+  "gpu": {
+    "date": "2026-11-03",
+    "model_version": "12.10",
+    "run": false,
+    "physical_batch_size": 12,
+    "accumulation_steps": 1,
+    "seconds_per_window": 4,
+    "frames": 201,
+    "dtype": "float32",
+    "rnn_backend": "auto",
+    "fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "expected_total_parameters": 10946086,
+    "fallback": "If batch12 exceeds VRAM, use batch6 with accumulation2.",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "utilization_before_percent": 32,
+    "memory_used_before_mib": 1054,
+    "total_memory_mib": 6141,
+    "reason": "GPU was active; bounded check was not launched."
+  },
+  "browser": {
+    "url": "http://127.0.0.1:8768/models?model=default-v12.10",
+    "total_parameters_displayed": 10946086,
+    "frozen_trainable_displayed": 10946083,
+    "nodes": 27,
+    "output_heads": 7,
+    "event_input_shape": [
+      1,
+      201,
+      832
+    ],
+    "fan_present": false,
+    "stage_selection": "passed",
+    "screenshot": "diagnostics/v1210-architecture.jpg"
+  },
+  "long_training_launched": false,
+  "full_benchmarks_launched": false,
+  "data_changed": false,
+  "limitations": [
+    "Batch12 GPU memory/runtime not measured because GPU was active",
+    "Recognition improvement has not been measured"
+  ]
+}

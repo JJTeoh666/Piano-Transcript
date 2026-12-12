@@ -1,0 +1,1947 @@
+{
+  "name": "v15.3-6s-crop-min20ms",
+  "created_at": "2026-12-04T13:09:21.717839+00:00",
+  "mode": "full_recordings",
+  "inference_config": {
+    "chunk_seconds": 6.0,
+    "context_seconds": 2.0,
+    "overlap_seconds": 4.0,
+    "overlap_blend": "crop",
+    "quiet_normalization": false
+  },
+  "decoding_config": {
+    "min_note_seconds": 0.02
+  },
+  "validation_files": [
+    "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+    "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.wav",
+    "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.wav",
+    "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.wav",
+    "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+    "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.wav",
+    "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.wav",
+    "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.wav",
+    "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+    "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.wav",
+    "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.wav",
+    "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.wav",
+    "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+    "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.wav",
+    "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.wav",
+    "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.wav"
+  ],
+  "calibration_protocol": {
+    "id": "alternating_validation_v1",
+    "coarse_candidates": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "include_stored_thresholds": true,
+    "refinement": [
+      -0.05,
+      0.0,
+      0.05
+    ],
+    "selection_metric": "note_f1",
+    "folds": "filename_sorted_alternating"
+  },
+  "smoke_seconds": null,
+  "software": {
+    "torch": "2.12.0.dev20260402+cu128",
+    "python": "3.13.11"
+  },
+  "runs": [
+    {
+      "name": "piano-v15.3-colab",
+      "source": "C:\\jj\\AI\\checkpoints\\piano-v15.3-colab.pt",
+      "status": "complete",
+      "software": {
+        "torch": "2.12.0.dev20260402+cu128",
+        "python": "3.13.11"
+      },
+      "training_config": {
+        "augment": true,
+        "training_profile": "v13.8.1",
+        "augmentation_policy": {
+          "algorithm": "clip_gain_db_v1",
+          "gain_db": [
+            -12.0,
+            6.0
+          ],
+          "peak_ceiling": 0.98
+        },
+        "window_sampling": "uniform",
+        "sampling_policy_version": "recording_window_streams_v1",
+        "sampling_seed": 186579,
+        "orthogonal_regularization": {
+          "policy": "normalized_offdiag_per_filter_v1",
+          "weight": 0.002,
+          "layers": "stage1_conv2_kernel3x3_per_task",
+          "reduction": "sum_offdiagonal_squared_cosines_per_filter_then_mean_layers"
+        },
+        "positive_weight": 2.0,
+        "initial_lr": 0.0003,
+        "selection_metric": "note_f_avg",
+        "run_start_epoch": 0,
+        "dataset_manifest_sha256": "7342ad0b41f970c9a5f85304f230e0c860be1684811e9d5cbdff90775f7fc3be",
+        "dataset_manifest": "checkpoints/datasets/maestro-v15.3-2026-12-03.json",
+        "event_weight": 4.0,
+        "threshold_grid": [],
+        "thresholds_only": false,
+        "freeze_thresholds": true,
+        "threshold_lr": 0.003,
+        "threshold_loss_weight": 1.0,
+        "threshold_temperature": 0.1,
+        "threshold_regularization": 0.05,
+        "threshold_objective": "pitch_f12345",
+        "seconds": 6.0,
+        "windows_per_file": 20,
+        "seed": 186579,
+        "batch_size": 20,
+        "accumulation_steps": 1,
+        "effective_batch_size": 20,
+        "event_policy": {
+          "event_target_mode": "triangular",
+          "event_target_half_width": 0.04,
+          "event_loss_weighting": "target_weighted_bce",
+          "decoder_profile": "triangular_peaks_v1",
+          "pedal_event_target_mode": "triangular"
+        },
+        "early_stopping": false,
+        "patience": 0,
+        "threshold_calibration": "training",
+        "lr_schedule": "cosine",
+        "lr_min": 1e-05,
+        "weight_decay": 0.001,
+        "weight_decay_policy": "decoupled_2d_only",
+        "lr_warmup_epochs": 5,
+        "lr_horizon": 100,
+        "lr_patience": 15,
+        "lr_patience_semantics": "consecutive_epochs",
+        "lr_min_improvement": 1e-06,
+        "lr_threshold_mode": "abs",
+        "calibration_values": [
+          0.35,
+          0.5,
+          0.65,
+          0.8
+        ],
+        "calibration_every": 5,
+        "pitch_emphasis_version": 2,
+        "bass_sampling": 0.0,
+        "bass_max_note": 47,
+        "treble_sampling": 0.0,
+        "treble_min_note": 84,
+        "middle_sampling": 0.0,
+        "middle_min_note": 30,
+        "middle_max_note": 68,
+        "edge_loss_weight": 1.0,
+        "middle_loss_weight": 1.0,
+        "offset_loss_weight": 1.0,
+        "release_loss_weight": 0.25,
+        "amp": "fp16",
+        "initialization": {
+          "mode": "random",
+          "seed": 186579
+        },
+        "fixed_thresholds": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "reference_thresholds": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "sample_rate": 16000,
+        "hop_length": 320,
+        "model_version": "15.3",
+        "note_duration": "sustain_extended",
+        "pedal_events": true,
+        "event_target_mode": "triangular",
+        "event_target_half_width": 0.04,
+        "pedal_event_target_mode": "triangular",
+        "avgf_betas": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "training_completed_epochs": 100,
+      "training_history_sha256": "183e5c529b1f91da7213edced43ff96771d0725d502a88157f10ed69877f0012",
+      "source_epoch": 95,
+      "checkpoint_role": "primary",
+      "source_sha256": "c6c9f8105bd3fb6f94a02c7a64e00d4011f3c8679434d5726925a2b1dcd6b5eb",
+      "snapshot": "C:\\jj\\AI\\diagnostics\\comparisons\\v15.3-6s-crop-min20ms\\snapshots\\piano-v15.3-colab-c6c9f8105bd3fb6f.pt",
+      "min_note_seconds": 0.02,
+      "model_config": {
+        "architecture": "onsets-dual-logfreq-norm-2d-cnn-velocity-coordinated-four-gru-sustain",
+        "feature_width": 512,
+        "hidden_size": 224,
+        "gru_layers": 2,
+        "dropout": 0.2,
+        "rnn_backend": "auto",
+        "short_fft": 2048,
+        "long_fft": 4096,
+        "release_frames": 3,
+        "head_width": 288,
+        "note_duration": "sustain_extended",
+        "hop_length": 320,
+        "offset_refine_width": 128,
+        "frame_refine_hidden": 128,
+        "coordination_policy": "detached_velocity_onset_offset_frame_residual_v1",
+        "freq_bins": 256,
+        "cnn2d_channels": [
+          32,
+          48,
+          64,
+          96
+        ],
+        "onset_refine_hidden": 128
+      },
+      "event_policy": {
+        "event_target_mode": "triangular",
+        "event_target_half_width": 0.04,
+        "event_loss_weighting": "target_weighted_bce",
+        "decoder_profile": "triangular_peaks_v1",
+        "pedal_event_target_mode": "triangular"
+      },
+      "baseline": {
+        "precision": 0.8643878202520306,
+        "recall": 0.9033105896430029,
+        "f1": 0.883420686720487,
+        "onset_f1": 0.9419066481671733,
+        "note_f0": 0.8568185324781238,
+        "note_f1": 0.8234322208924241,
+        "note_f2": 0.8046207790164803,
+        "note_f3": 0.7985398550947923,
+        "note_f4": 0.7960625776227297,
+        "note_f_avg": 0.8158947930209101,
+        "note_precision": 0.8568185324781238,
+        "note_recall": 0.7925501549502528,
+        "counts": {
+          "frame": [
+            1179197,
+            185002,
+            126220
+          ],
+          "onset": [
+            44466,
+            903,
+            4582
+          ],
+          "note": [
+            38873,
+            6496,
+            10175
+          ]
+        },
+        "timing": {
+          "onset": {
+            "count": 44466,
+            "mae_ms": 4.408769246915144,
+            "median_absolute_ms": 3.4895833333337123,
+            "p90_absolute_ms": 9.093750000003453,
+            "bias_ms": 0.25201183675926375
+          },
+          "offset": {
+            "count": 44456,
+            "mae_ms": 94.71476671805117,
+            "median_absolute_ms": 8.156250000013188,
+            "p90_absolute_ms": 162.94270833333968,
+            "bias_ms": -41.19321814338465
+          },
+          "duration": {
+            "count": 44456,
+            "mae_ms": 95.01788571961075,
+            "median_absolute_ms": 8.53125000000432,
+            "p90_absolute_ms": 163.49999999998488,
+            "bias_ms": -41.445759045250256
+          },
+          "matched_notes": 44466,
+          "reference_notes": 49048,
+          "predicted_notes": 45369,
+          "matched_reference_fraction": 0.9065813081063449
+        },
+        "pedal_metrics": {
+          "activity": {
+            "precision": 0.9479284799449325,
+            "recall": 0.970174334336184,
+            "f1": 0.9589224051825005,
+            "tp": 168008,
+            "fp": 9229,
+            "fn": 5165
+          },
+          "down": {
+            "precision": 0.7583547557840618,
+            "recall": 0.7540471456972451,
+            "f1": 0.7561948162916547,
+            "tp": 2655,
+            "fp": 846,
+            "fn": 866
+          },
+          "up": {
+            "precision": 0.8931428571428571,
+            "recall": 0.8880681818181818,
+            "f1": 0.8905982905982907,
+            "tp": 3126,
+            "fp": 374,
+            "fn": 394
+          }
+        },
+        "stitched_frame_bce": 0.040024079855352626
+      },
+      "calibrated": {
+        "precision": 0.8701092419830481,
+        "recall": 0.898442413420386,
+        "f1": 0.8840488711971544,
+        "onset_f1": 0.9443495857838486,
+        "note_f0": 0.8544621427012874,
+        "note_f1": 0.8254811442062439,
+        "note_f2": 0.8090173620579947,
+        "note_f3": 0.8036744092500544,
+        "note_f4": 0.8014948266188938,
+        "note_f_avg": 0.8188259769668947,
+        "note_precision": 0.8544621427012874,
+        "note_recall": 0.7984015658130811,
+        "counts": {
+          "frame": [
+            1172842,
+            175083,
+            132575
+          ],
+          "onset": [
+            44799,
+            1031,
+            4249
+          ],
+          "note": [
+            39160,
+            6670,
+            9888
+          ]
+        },
+        "timing": {
+          "onset": {
+            "count": 44799,
+            "mae_ms": 4.426919406683083,
+            "median_absolute_ms": 3.4999999999740794,
+            "p90_absolute_ms": 9.127083333351084,
+            "bias_ms": 0.24606715551696443
+          },
+          "offset": {
+            "count": 44789,
+            "mae_ms": 90.82356094802327,
+            "median_absolute_ms": 8.916666666664241,
+            "p90_absolute_ms": 148.13125000003268,
+            "bias_ms": -28.29250084542283
+          },
+          "duration": {
+            "count": 44789,
+            "mae_ms": 91.07346652379714,
+            "median_absolute_ms": 9.208333333361907,
+            "p90_absolute_ms": 148.66666666665697,
+            "bias_ms": -28.539091805256817
+          },
+          "matched_notes": 44799,
+          "reference_notes": 49048,
+          "predicted_notes": 45830,
+          "matched_reference_fraction": 0.9133705757625183
+        },
+        "pedal_metrics": {
+          "activity": {
+            "precision": 0.9479284799449325,
+            "recall": 0.970174334336184,
+            "f1": 0.9589224051825005,
+            "tp": 168008,
+            "fp": 9229,
+            "fn": 5165
+          },
+          "down": {
+            "precision": 0.7583547557840618,
+            "recall": 0.7540471456972451,
+            "f1": 0.7561948162916547,
+            "tp": 2655,
+            "fp": 846,
+            "fn": 866
+          },
+          "up": {
+            "precision": 0.8931428571428571,
+            "recall": 0.8880681818181818,
+            "f1": 0.8905982905982907,
+            "tp": 3126,
+            "fp": 374,
+            "fn": 394
+          }
+        },
+        "stitched_frame_bce": 0.040024079855352626
+      },
+      "folds": [
+        {
+          "tuning_files": [
+            "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+            "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.wav",
+            "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+            "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.wav",
+            "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+            "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.wav",
+            "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+            "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.wav"
+          ],
+          "scoring_files": [
+            "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.wav",
+            "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.wav",
+            "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.wav",
+            "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.wav",
+            "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.wav",
+            "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.wav",
+            "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.wav",
+            "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.wav"
+          ],
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "candidate_count": 54
+        },
+        {
+          "tuning_files": [
+            "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.wav",
+            "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.wav",
+            "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.wav",
+            "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.wav",
+            "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.wav",
+            "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.wav",
+            "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.wav",
+            "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.wav"
+          ],
+          "scoring_files": [
+            "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+            "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.wav",
+            "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+            "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.wav",
+            "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+            "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.wav",
+            "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+            "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.wav"
+          ],
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "candidate_count": 54
+        }
+      ],
+      "inference_seconds": 840.6962346996879,
+      "cache_hits": 0,
+      "records": 16,
+      "per_recording": [
+        {
+          "audio": "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.907124207385304,
+          "recall": 0.9212121212121213,
+          "f1": 0.9141138883668484,
+          "onset_f1": 0.9968487394957984,
+          "note_f0": 0.9284963196635121,
+          "note_f1": 0.9275210084033614,
+          "note_f2": 0.926936804534957,
+          "note_f3": 0.9267422334172963,
+          "note_f4": 0.9266621396382493,
+          "note_f_avg": 0.9272717011314752,
+          "note_precision": 0.9284963196635121,
+          "note_recall": 0.9265477439664218,
+          "counts": {
+            "frame": [
+              19456,
+              1992,
+              1664
+            ],
+            "onset": [
+              1898,
+              4,
+              8
+            ],
+            "note": [
+              1766,
+              136,
+              140
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1898,
+              "mae_ms": 4.84090709518798,
+              "median_absolute_ms": 4.37499999998181,
+              "p90_absolute_ms": 9.429166666674858,
+              "bias_ms": 0.5522260273972358
+            },
+            "offset": {
+              "count": 1898,
+              "mae_ms": 28.82035914998254,
+              "median_absolute_ms": 9.333333333330529,
+              "p90_absolute_ms": 43.604166666669634,
+              "bias_ms": -5.108469441516964
+            },
+            "duration": {
+              "count": 1898,
+              "mae_ms": 28.76743062873209,
+              "median_absolute_ms": 8.958333333334068,
+              "p90_absolute_ms": 42.49583333332793,
+              "bias_ms": -5.6606954689142
+            },
+            "matched_notes": 1898,
+            "reference_notes": 1906,
+            "predicted_notes": 1902,
+            "matched_reference_fraction": 0.9958027282266527
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.5726141078838174,
+              "recall": 0.5006045949214026,
+              "f1": 0.5341935483870968,
+              "tp": 414,
+              "fp": 309,
+              "fn": 413
+            },
+            "down": {
+              "precision": 0.23255813953488372,
+              "recall": 0.14084507042253522,
+              "f1": 0.17543859649122806,
+              "tp": 10,
+              "fp": 33,
+              "fn": 61
+            },
+            "up": {
+              "precision": 0.4418604651162791,
+              "recall": 0.2676056338028169,
+              "f1": 0.3333333333333333,
+              "tp": 19,
+              "fp": 24,
+              "fn": 52
+            }
+          }
+        },
+        {
+          "audio": "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8724603122754295,
+          "recall": 0.919447839033374,
+          "f1": 0.8953380207329439,
+          "onset_f1": 0.9470806483108768,
+          "note_f0": 0.8347372643401524,
+          "note_f1": 0.8127318883030658,
+          "note_f2": 0.800076893502499,
+          "note_f3": 0.7959456875119526,
+          "note_f4": 0.7942569767180799,
+          "note_f_avg": 0.80754974207515,
+          "note_precision": 0.8347372643401524,
+          "note_recall": 0.7918569254185692,
+          "counts": {
+            "frame": [
+              53419,
+              7809,
+              4680
+            ],
+            "onset": [
+              2425,
+              68,
+              203
+            ],
+            "note": [
+              2081,
+              412,
+              547
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 2425,
+              "mae_ms": 4.638427835051198,
+              "median_absolute_ms": 3.791666666643323,
+              "p90_absolute_ms": 9.51666666666142,
+              "bias_ms": 1.0160481099657142
+            },
+            "offset": {
+              "count": 2425,
+              "mae_ms": 71.74536512027483,
+              "median_absolute_ms": 9.052083333330074,
+              "p90_absolute_ms": 158.81250000000753,
+              "bias_ms": -15.894050687285198
+            },
+            "duration": {
+              "count": 2425,
+              "mae_ms": 71.99820876288621,
+              "median_absolute_ms": 9.510416666643096,
+              "p90_absolute_ms": 157.30624999999634,
+              "bias_ms": -16.91009879725091
+            },
+            "matched_notes": 2425,
+            "reference_notes": 2628,
+            "predicted_notes": 2493,
+            "matched_reference_fraction": 0.9227549467275494
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.8437137330754352,
+              "recall": 0.9612163948876157,
+              "f1": 0.8986402966625463,
+              "tp": 8724,
+              "fp": 1616,
+              "fn": 352
+            },
+            "down": {
+              "precision": 0.5709459459459459,
+              "recall": 0.6353383458646616,
+              "f1": 0.6014234875444839,
+              "tp": 169,
+              "fp": 127,
+              "fn": 97
+            },
+            "up": {
+              "precision": 0.8175675675675675,
+              "recall": 0.9097744360902256,
+              "f1": 0.8612099644128113,
+              "tp": 242,
+              "fp": 54,
+              "fn": 24
+            }
+          }
+        },
+        {
+          "audio": "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8337702448210923,
+          "recall": 0.8443798538319525,
+          "f1": 0.8390415112647441,
+          "onset_f1": 0.9062975357468817,
+          "note_f0": 0.8319300518134715,
+          "note_f1": 0.781563735929419,
+          "note_f2": 0.7541686237670268,
+          "note_f3": 0.7454587661772387,
+          "note_f4": 0.7419305517803751,
+          "note_f_avg": 0.7710103458935063,
+          "note_precision": 0.8319300518134715,
+          "note_recall": 0.7369477911646586,
+          "counts": {
+            "frame": [
+              110683,
+              22067,
+              20399
+            ],
+            "onset": [
+              5958,
+              218,
+              1014
+            ],
+            "note": [
+              5138,
+              1038,
+              1834
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 5958,
+              "mae_ms": 5.22903728879904,
+              "median_absolute_ms": 4.010416666687888,
+              "p90_absolute_ms": 10.697916666671148,
+              "bias_ms": -0.02145574577537399
+            },
+            "offset": {
+              "count": 5958,
+              "mae_ms": 80.80285085878953,
+              "median_absolute_ms": 10.41145833333701,
+              "p90_absolute_ms": 136.17187499998528,
+              "bias_ms": -19.24503293890445
+            },
+            "duration": {
+              "count": 5958,
+              "mae_ms": 80.70324388777064,
+              "median_absolute_ms": 10.276041666685387,
+              "p90_absolute_ms": 134.28229166667074,
+              "bias_ms": -19.22357719312908
+            },
+            "matched_notes": 5958,
+            "reference_notes": 6972,
+            "predicted_notes": 6176,
+            "matched_reference_fraction": 0.8545611015490534
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9484575105671567,
+              "recall": 0.9731374198977281,
+              "f1": 0.9606389776357828,
+              "tp": 15034,
+              "fp": 817,
+              "fn": 415
+            },
+            "down": {
+              "precision": 0.7335423197492164,
+              "recall": 0.7748344370860927,
+              "f1": 0.7536231884057971,
+              "tp": 234,
+              "fp": 85,
+              "fn": 68
+            },
+            "up": {
+              "precision": 0.8244514106583072,
+              "recall": 0.8708609271523179,
+              "f1": 0.8470209339774556,
+              "tp": 263,
+              "fp": 56,
+              "fn": 39
+            }
+          }
+        },
+        {
+          "audio": "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.9383652761085167,
+          "recall": 0.9258447918458238,
+          "f1": 0.9320629886817212,
+          "onset_f1": 0.9483191169091821,
+          "note_f0": 0.8544891640866873,
+          "note_f1": 0.8309081786251882,
+          "note_f2": 0.8173741362290227,
+          "note_f3": 0.812960235640648,
+          "note_f4": 0.8111565723506022,
+          "note_f_avg": 0.8253776573864297,
+          "note_precision": 0.8544891640866873,
+          "note_recall": 0.80859375,
+          "counts": {
+            "frame": [
+              102279,
+              6718,
+              8192
+            ],
+            "onset": [
+              1890,
+              48,
+              158
+            ],
+            "note": [
+              1656,
+              282,
+              392
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1890,
+              "mae_ms": 4.820188492063036,
+              "median_absolute_ms": 3.8749999999936335,
+              "p90_absolute_ms": 9.950000000031881,
+              "bias_ms": 1.988299162257077
+            },
+            "offset": {
+              "count": 1890,
+              "mae_ms": 130.05789620301334,
+              "median_absolute_ms": 6.510416666657193,
+              "p90_absolute_ms": 392.3281250000003,
+              "bias_ms": -68.76680617793888
+            },
+            "duration": {
+              "count": 1890,
+              "mae_ms": 130.76343522417812,
+              "median_absolute_ms": 7.18750000002899,
+              "p90_absolute_ms": 388.33854166663866,
+              "bias_ms": -70.75510534019595
+            },
+            "matched_notes": 1890,
+            "reference_notes": 2048,
+            "predicted_notes": 1938,
+            "matched_reference_fraction": 0.9228515625
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9768738516124944,
+              "recall": 0.9885868171325981,
+              "f1": 0.9826954332515377,
+              "tp": 15418,
+              "fp": 365,
+              "fn": 178
+            },
+            "down": {
+              "precision": 0.7633587786259542,
+              "recall": 0.7633587786259542,
+              "f1": 0.7633587786259542,
+              "tp": 100,
+              "fp": 31,
+              "fn": 31
+            },
+            "up": {
+              "precision": 0.9,
+              "recall": 0.8931297709923665,
+              "f1": 0.8965517241379312,
+              "tp": 117,
+              "fp": 13,
+              "fn": 14
+            }
+          }
+        },
+        {
+          "audio": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8264789209497121,
+          "recall": 0.8658337903668097,
+          "f1": 0.8456987553174727,
+          "onset_f1": 0.9273463095008672,
+          "note_f0": 0.8395729152588187,
+          "note_f1": 0.7980985417871138,
+          "note_f2": 0.7751241546255396,
+          "note_f3": 0.7677571652803697,
+          "note_f4": 0.7647642428324173,
+          "note_f_avg": 0.7890634039568518,
+          "note_precision": 0.8395729152588187,
+          "note_recall": 0.7605288932419196,
+          "counts": {
+            "frame": [
+              107353,
+              22539,
+              16635
+            ],
+            "onset": [
+              7218,
+              181,
+              950
+            ],
+            "note": [
+              6212,
+              1187,
+              1956
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 7218,
+              "mae_ms": 4.325478260368032,
+              "median_absolute_ms": 3.4895833333337123,
+              "p90_absolute_ms": 8.773958333338784,
+              "bias_ms": 0.03197590514462626
+            },
+            "offset": {
+              "count": 7218,
+              "mae_ms": 63.827829153966626,
+              "median_absolute_ms": 9.656249999977717,
+              "p90_absolute_ms": 127.56458333334423,
+              "bias_ms": -2.475639604692141
+            },
+            "duration": {
+              "count": 7218,
+              "mae_ms": 64.31489130183783,
+              "median_absolute_ms": 10.239583333316205,
+              "p90_absolute_ms": 127.60937499997752,
+              "bias_ms": -2.507615509836767
+            },
+            "matched_notes": 7218,
+            "reference_notes": 8168,
+            "predicted_notes": 7399,
+            "matched_reference_fraction": 0.883692458374143
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9575876274734922,
+              "recall": 0.9509087251022735,
+              "f1": 0.9542364896695604,
+              "tp": 14179,
+              "fp": 628,
+              "fn": 732
+            },
+            "down": {
+              "precision": 0.8383371824480369,
+              "recall": 0.7857142857142857,
+              "f1": 0.8111731843575419,
+              "tp": 363,
+              "fp": 70,
+              "fn": 99
+            },
+            "up": {
+              "precision": 0.9191685912240185,
+              "recall": 0.8614718614718615,
+              "f1": 0.8893854748603353,
+              "tp": 398,
+              "fp": 35,
+              "fn": 64
+            }
+          }
+        },
+        {
+          "audio": "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8956180808183982,
+          "recall": 0.8935679849488496,
+          "f1": 0.8945918583570739,
+          "onset_f1": 0.9839381320642475,
+          "note_f0": 0.8502802241793435,
+          "note_f1": 0.842355740630577,
+          "note_f2": 0.8376715570279224,
+          "note_f3": 0.8361217179073338,
+          "note_f4": 0.8354852144939608,
+          "note_f_avg": 0.8403828908478275,
+          "note_precision": 0.8502802241793435,
+          "note_recall": 0.8345776031434184,
+          "counts": {
+            "frame": [
+              113988,
+              13285,
+              13577
+            ],
+            "onset": [
+              2481,
+              17,
+              64
+            ],
+            "note": [
+              2124,
+              374,
+              421
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 2481,
+              "mae_ms": 4.154054144833845,
+              "median_absolute_ms": 3.375000000005457,
+              "p90_absolute_ms": 8.510416666666742,
+              "bias_ms": 0.018851605535325836
+            },
+            "offset": {
+              "count": 2481,
+              "mae_ms": 179.84334508020595,
+              "median_absolute_ms": 10.260416666667993,
+              "p90_absolute_ms": 553.3020833333353,
+              "bias_ms": -115.49393491441984
+            },
+            "duration": {
+              "count": 2481,
+              "mae_ms": 180.24182351631993,
+              "median_absolute_ms": 11.041666666699257,
+              "p90_absolute_ms": 555.9062500000209,
+              "bias_ms": -115.51278651995517
+            },
+            "matched_notes": 2481,
+            "reference_notes": 2545,
+            "predicted_notes": 2498,
+            "matched_reference_fraction": 0.974852652259332
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9857585139318885,
+              "recall": 0.9669973678882365,
+              "f1": 0.9762878168438266,
+              "tp": 19104,
+              "fp": 276,
+              "fn": 652
+            },
+            "down": {
+              "precision": 0.8097560975609757,
+              "recall": 0.8217821782178217,
+              "f1": 0.8157248157248157,
+              "tp": 332,
+              "fp": 78,
+              "fn": 72
+            },
+            "up": {
+              "precision": 0.9390243902439024,
+              "recall": 0.9529702970297029,
+              "f1": 0.9459459459459459,
+              "tp": 385,
+              "fp": 25,
+              "fn": 19
+            }
+          }
+        },
+        {
+          "audio": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.9026677155886434,
+          "recall": 0.9080865794180855,
+          "f1": 0.905369039256629,
+          "onset_f1": 0.9593662151801687,
+          "note_f0": 0.8812893081761006,
+          "note_f1": 0.8594428826986966,
+          "note_f2": 0.8468473005640612,
+          "note_f3": 0.842730416478725,
+          "note_f4": 0.8410468400611981,
+          "note_f_avg": 0.8542713495957563,
+          "note_precision": 0.8812893081761006,
+          "note_recall": 0.8386533665835412,
+          "counts": {
+            "frame": [
+              141133,
+              15218,
+              14285
+            ],
+            "onset": [
+              3754,
+              62,
+              256
+            ],
+            "note": [
+              3363,
+              453,
+              647
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 3754,
+              "mae_ms": 3.6003596164090714,
+              "median_absolute_ms": 2.625000000023192,
+              "p90_absolute_ms": 7.500000000003126,
+              "bias_ms": 0.14280323210767149
+            },
+            "offset": {
+              "count": 3754,
+              "mae_ms": 102.27064464571036,
+              "median_absolute_ms": 7.4166666666544145,
+              "p90_absolute_ms": 216.45833333335702,
+              "bias_ms": -63.8734683004803
+            },
+            "duration": {
+              "count": 3754,
+              "mae_ms": 102.44084088083773,
+              "median_absolute_ms": 7.499999999993179,
+              "p90_absolute_ms": 216.4916666666802,
+              "bias_ms": -64.01627153258796
+            },
+            "matched_notes": 3754,
+            "reference_notes": 4010,
+            "predicted_notes": 3816,
+            "matched_reference_fraction": 0.9361596009975063
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.967864804518191,
+              "recall": 0.9868755859113433,
+              "f1": 0.9772777507625658,
+              "tp": 22107,
+              "fp": 734,
+              "fn": 294
+            },
+            "down": {
+              "precision": 0.8433179723502304,
+              "recall": 0.8452655889145496,
+              "f1": 0.8442906574394464,
+              "tp": 366,
+              "fp": 68,
+              "fn": 67
+            },
+            "up": {
+              "precision": 0.9815668202764977,
+              "recall": 0.9838337182448037,
+              "f1": 0.9826989619377162,
+              "tp": 426,
+              "fp": 8,
+              "fn": 7
+            }
+          }
+        },
+        {
+          "audio": "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.wav",
+          "thresholds": {
+            "frame": 0.55,
+            "onset": 0.45,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8650603626812143,
+          "recall": 0.9340998592763093,
+          "f1": 0.8982554785108102,
+          "onset_f1": 0.9301060647266793,
+          "note_f0": 0.8462837837837838,
+          "note_f1": 0.817514277943976,
+          "note_f2": 0.8011727078891258,
+          "note_f3": 0.795869737887212,
+          "note_f4": 0.7937065109343936,
+          "note_f_avg": 0.8109094036876983,
+          "note_precision": 0.8462837837837838,
+          "note_recall": 0.7906365071015256,
+          "counts": {
+            "frame": [
+              85628,
+              13357,
+              6041
+            ],
+            "onset": [
+              1710,
+              66,
+              191
+            ],
+            "note": [
+              1503,
+              273,
+              398
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1710,
+              "mae_ms": 4.7955531189082,
+              "median_absolute_ms": 3.8749999999936335,
+              "p90_absolute_ms": 9.66562499997964,
+              "bias_ms": -0.3350999025343241
+            },
+            "offset": {
+              "count": 1710,
+              "mae_ms": 140.14564449317749,
+              "median_absolute_ms": 7.208333333323935,
+              "p90_absolute_ms": 286.87500000000966,
+              "bias_ms": -30.63139010721244
+            },
+            "duration": {
+              "count": 1710,
+              "mae_ms": 140.64218445419078,
+              "median_absolute_ms": 7.713541666653612,
+              "p90_absolute_ms": 286.98020833334505,
+              "bias_ms": -30.296290204678115
+            },
+            "matched_notes": 1710,
+            "reference_notes": 1901,
+            "predicted_notes": 1776,
+            "matched_reference_fraction": 0.8995265649658075
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9840654304448988,
+              "recall": 0.9933100846914811,
+              "f1": 0.9886661471984132,
+              "tp": 13957,
+              "fp": 226,
+              "fn": 94
+            },
+            "down": {
+              "precision": 0.9051094890510949,
+              "recall": 0.8794326241134752,
+              "f1": 0.8920863309352517,
+              "tp": 124,
+              "fp": 13,
+              "fn": 17
+            },
+            "up": {
+              "precision": 0.9635036496350365,
+              "recall": 0.9361702127659575,
+              "f1": 0.9496402877697842,
+              "tp": 132,
+              "fp": 5,
+              "fn": 9
+            }
+          }
+        },
+        {
+          "audio": "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8762043512043513,
+          "recall": 0.877312068462511,
+          "f1": 0.8767578599543224,
+          "onset_f1": 0.920844327176781,
+          "note_f0": 0.8096980786825252,
+          "note_f1": 0.7783641160949868,
+          "note_f2": 0.7607013924703455,
+          "note_f3": 0.7549906159358472,
+          "note_f4": 0.7526639651808494,
+          "note_f_avg": 0.7712836336729108,
+          "note_precision": 0.8096980786825252,
+          "note_recall": 0.7493649449618967,
+          "counts": {
+            "frame": [
+              90214,
+              12746,
+              12616
+            ],
+            "onset": [
+              1047,
+              46,
+              134
+            ],
+            "note": [
+              885,
+              208,
+              296
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1047,
+              "mae_ms": 6.448742438713614,
+              "median_absolute_ms": 5.4583333333368955,
+              "p90_absolute_ms": 13.29166666667021,
+              "bias_ms": -1.4053645335877183
+            },
+            "offset": {
+              "count": 1037,
+              "mae_ms": 284.1944712311151,
+              "median_absolute_ms": 10.874999999998636,
+              "p90_absolute_ms": 892.2500000000041,
+              "bias_ms": -125.1792831886853
+            },
+            "duration": {
+              "count": 1037,
+              "mae_ms": 284.5740919318544,
+              "median_absolute_ms": 11.70833333330279,
+              "p90_absolute_ms": 890.1249999999948,
+              "bias_ms": -123.78061716489907
+            },
+            "matched_notes": 1047,
+            "reference_notes": 1181,
+            "predicted_notes": 1093,
+            "matched_reference_fraction": 0.88653683319221
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.989111289031225,
+              "recall": 0.9786896934167789,
+              "f1": 0.9838728945167843,
+              "tp": 12354,
+              "fp": 136,
+              "fn": 269
+            },
+            "down": {
+              "precision": 0.5698924731182796,
+              "recall": 0.6385542168674698,
+              "f1": 0.6022727272727274,
+              "tp": 53,
+              "fp": 40,
+              "fn": 30
+            },
+            "up": {
+              "precision": 0.7634408602150538,
+              "recall": 0.8658536585365854,
+              "f1": 0.8114285714285714,
+              "tp": 71,
+              "fp": 22,
+              "fn": 11
+            }
+          }
+        },
+        {
+          "audio": "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8515207331865762,
+          "recall": 0.920801097926813,
+          "f1": 0.884806824879065,
+          "onset_f1": 0.9775784753363228,
+          "note_f0": 0.8362637362637363,
+          "note_f1": 0.8272863160755537,
+          "note_f2": 0.8219917908835601,
+          "note_f3": 0.8202419767723855,
+          "note_f4": 0.8195236285316103,
+          "note_f_avg": 0.8250614897053692,
+          "note_precision": 0.8362637362637363,
+          "note_recall": 0.8184995966657703,
+          "counts": {
+            "frame": [
+              75816,
+              13220,
+              6521
+            ],
+            "onset": [
+              3597,
+              43,
+              122
+            ],
+            "note": [
+              3044,
+              596,
+              675
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 3597,
+              "mae_ms": 3.8948284450001096,
+              "median_absolute_ms": 3.145833333292103,
+              "p90_absolute_ms": 7.972916666659558,
+              "bias_ms": 0.8343092623485775
+            },
+            "offset": {
+              "count": 3597,
+              "mae_ms": 82.36003672041547,
+              "median_absolute_ms": 11.364583333332234,
+              "p90_absolute_ms": 178.65624999999454,
+              "bias_ms": -8.230762325085745
+            },
+            "duration": {
+              "count": 3597,
+              "mae_ms": 82.67064567695299,
+              "median_absolute_ms": 11.94791666665651,
+              "p90_absolute_ms": 183.16458333328004,
+              "bias_ms": -9.065071587434323
+            },
+            "matched_notes": 3597,
+            "reference_notes": 3719,
+            "predicted_notes": 3640,
+            "matched_reference_fraction": 0.9671954826566281
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.8168557536466775,
+              "recall": 0.9083536090835361,
+              "f1": 0.8601783504714767,
+              "tp": 10080,
+              "fp": 2260,
+              "fn": 1017
+            },
+            "down": {
+              "precision": 0.5380434782608695,
+              "recall": 0.5129533678756477,
+              "f1": 0.5251989389920424,
+              "tp": 198,
+              "fp": 170,
+              "fn": 188
+            },
+            "up": {
+              "precision": 0.8369565217391305,
+              "recall": 0.7979274611398963,
+              "f1": 0.8169761273209548,
+              "tp": 308,
+              "fp": 60,
+              "fn": 78
+            }
+          }
+        },
+        {
+          "audio": "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.7389608313349321,
+          "recall": 0.8884403951870219,
+          "f1": 0.8068356374807988,
+          "onset_f1": 0.9009921036647094,
+          "note_f0": 0.8119478334034498,
+          "note_f1": 0.7815347236282648,
+          "note_f2": 0.7643564356435644,
+          "note_f3": 0.7587969333595439,
+          "note_f4": 0.7565311628121469,
+          "note_f_avg": 0.774633417769394,
+          "note_precision": 0.8119478334034498,
+          "note_recall": 0.7533177205308352,
+          "counts": {
+            "frame": [
+              23111,
+              8164,
+              2902
+            ],
+            "onset": [
+              2225,
+              152,
+              337
+            ],
+            "note": [
+              1930,
+              447,
+              632
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 2225,
+              "mae_ms": 4.742397003745315,
+              "median_absolute_ms": 3.729166666666117,
+              "p90_absolute_ms": 10.033333333331033,
+              "bias_ms": 0.15455992509355562
+            },
+            "offset": {
+              "count": 2225,
+              "mae_ms": 54.01693820224731,
+              "median_absolute_ms": 12.239583333334636,
+              "p90_absolute_ms": 78.51041666666993,
+              "bias_ms": 3.898876404494519
+            },
+            "duration": {
+              "count": 2225,
+              "mae_ms": 53.85407303370789,
+              "median_absolute_ms": 11.968750000001194,
+              "p90_absolute_ms": 78.68541666666148,
+              "bias_ms": 3.744316479400962
+            },
+            "matched_notes": 2225,
+            "reference_notes": 2562,
+            "predicted_notes": 2377,
+            "matched_reference_fraction": 0.8684621389539422
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9159251304081006,
+              "recall": 0.9545890629996802,
+              "f1": 0.9348575007829626,
+              "tp": 2985,
+              "fp": 274,
+              "fn": 142
+            },
+            "down": {
+              "precision": 0.7868852459016393,
+              "recall": 0.8,
+              "f1": 0.7933884297520661,
+              "tp": 96,
+              "fp": 26,
+              "fn": 24
+            },
+            "up": {
+              "precision": 0.8852459016393442,
+              "recall": 0.9,
+              "f1": 0.8925619834710743,
+              "tp": 108,
+              "fp": 14,
+              "fn": 12
+            }
+          }
+        },
+        {
+          "audio": "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8605667957580803,
+          "recall": 0.9170382141038893,
+          "f1": 0.8879055055772771,
+          "onset_f1": 0.9615218331171639,
+          "note_f0": 0.8362676056338029,
+          "note_f1": 0.8214440121054907,
+          "note_f2": 0.8127994524298425,
+          "note_f3": 0.8099582232074346,
+          "note_f4": 0.8087940705128205,
+          "note_f_avg": 0.8178526727778783,
+          "note_precision": 0.8362676056338029,
+          "note_recall": 0.8071367884451996,
+          "counts": {
+            "frame": [
+              118883,
+              19262,
+              10755
+            ],
+            "onset": [
+              2224,
+              48,
+              130
+            ],
+            "note": [
+              1900,
+              372,
+              454
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 2224,
+              "mae_ms": 4.408226543764587,
+              "median_absolute_ms": 3.463541666675951,
+              "p90_absolute_ms": 9.045833333328803,
+              "bias_ms": -0.38726206534726254
+            },
+            "offset": {
+              "count": 2224,
+              "mae_ms": 177.37604916067139,
+              "median_absolute_ms": 8.927083333340136,
+              "p90_absolute_ms": 513.0000000000224,
+              "bias_ms": -73.76837904676287
+            },
+            "duration": {
+              "count": 2224,
+              "mae_ms": 177.92257756294958,
+              "median_absolute_ms": 9.437500000000654,
+              "p90_absolute_ms": 508.5312500000073,
+              "bias_ms": -73.38111698141562
+            },
+            "matched_notes": 2224,
+            "reference_notes": 2354,
+            "predicted_notes": 2272,
+            "matched_reference_fraction": 0.9447748513169074
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9665218091099308,
+              "recall": 0.989726403691902,
+              "f1": 0.9779864824516165,
+              "tp": 18015,
+              "fp": 624,
+              "fn": 187
+            },
+            "down": {
+              "precision": 0.8333333333333334,
+              "recall": 0.8154506437768241,
+              "f1": 0.824295010845987,
+              "tp": 190,
+              "fp": 38,
+              "fn": 43
+            },
+            "up": {
+              "precision": 0.9078947368421053,
+              "recall": 0.8884120171673819,
+              "f1": 0.8980477223427331,
+              "tp": 207,
+              "fp": 21,
+              "fn": 26
+            }
+          }
+        },
+        {
+          "audio": "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8610325029987539,
+          "recall": 0.8987103283132164,
+          "f1": 0.8794680560016177,
+          "onset_f1": 0.9410261869278262,
+          "note_f0": 0.8618303571428572,
+          "note_f1": 0.8220140515222483,
+          "note_f2": 0.799842558833278,
+          "note_f3": 0.7927154765326654,
+          "note_f4": 0.7898175779745861,
+          "note_f_avg": 0.813244004401127,
+          "note_precision": 0.8618303571428572,
+          "note_recall": 0.7857142857142857,
+          "counts": {
+            "frame": [
+              73936,
+              11933,
+              8333
+            ],
+            "onset": [
+              4420,
+              60,
+              494
+            ],
+            "note": [
+              3861,
+              619,
+              1053
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 4420,
+              "mae_ms": 4.273303167420764,
+              "median_absolute_ms": 3.4270833333422956,
+              "p90_absolute_ms": 8.90729166666233,
+              "bias_ms": -0.3647954374057429
+            },
+            "offset": {
+              "count": 4420,
+              "mae_ms": 69.42026300904914,
+              "median_absolute_ms": 8.869791666654692,
+              "p90_absolute_ms": 119.69375000000447,
+              "bias_ms": -1.8490761689290356
+            },
+            "duration": {
+              "count": 4420,
+              "mae_ms": 69.83786764705826,
+              "median_absolute_ms": 9.11979166666299,
+              "p90_absolute_ms": 119.9958333333256,
+              "bias_ms": -1.4842807315232944
+            },
+            "matched_notes": 4420,
+            "reference_notes": 4914,
+            "predicted_notes": 4480,
+            "matched_reference_fraction": 0.8994708994708994
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9420536051340128,
+              "recall": 0.9786274509803922,
+              "f1": 0.9599923062127332,
+              "tp": 9982,
+              "fp": 614,
+              "fn": 218
+            },
+            "down": {
+              "precision": 0.8175675675675675,
+              "recall": 0.8231292517006803,
+              "f1": 0.8203389830508475,
+              "tp": 242,
+              "fp": 54,
+              "fn": 52
+            },
+            "up": {
+              "precision": 0.8986486486486487,
+              "recall": 0.9047619047619048,
+              "f1": 0.9016949152542374,
+              "tp": 266,
+              "fp": 30,
+              "fn": 28
+            }
+          }
+        },
+        {
+          "audio": "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.9247270453561637,
+          "recall": 0.9564698273717726,
+          "f1": 0.9403306270175096,
+          "onset_f1": 0.9947201689545935,
+          "note_f0": 0.9686836518046709,
+          "note_f1": 0.9635691657866948,
+          "note_f2": 0.9605263157894737,
+          "note_f3": 0.9595162986330179,
+          "note_f4": 0.9591010263385681,
+          "note_f_avg": 0.9622792916704851,
+          "note_precision": 0.9686836518046709,
+          "note_recall": 0.9585084033613446,
+          "counts": {
+            "frame": [
+              19226,
+              1565,
+              875
+            ],
+            "onset": [
+              1884,
+              0,
+              20
+            ],
+            "note": [
+              1825,
+              59,
+              79
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1884,
+              "mae_ms": 3.3425059713374417,
+              "median_absolute_ms": 2.8802083333303585,
+              "p90_absolute_ms": 6.69791666666697,
+              "bias_ms": 0.9851214171976315
+            },
+            "offset": {
+              "count": 1884,
+              "mae_ms": 16.98731643665978,
+              "median_absolute_ms": 5.2968749999990905,
+              "p90_absolute_ms": 19.119791666670242,
+              "bias_ms": 1.4759708952583506
+            },
+            "duration": {
+              "count": 1884,
+              "mae_ms": 16.93244095010605,
+              "median_absolute_ms": 5.229166666666174,
+              "p90_absolute_ms": 19.02187499999144,
+              "bias_ms": 0.4908494780607195
+            },
+            "matched_notes": 1884,
+            "reference_notes": 1904,
+            "predicted_notes": 1884,
+            "matched_reference_fraction": 0.9894957983193278
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.7341040462427746,
+              "recall": 0.810207336523126,
+              "f1": 0.7702805155420773,
+              "tp": 508,
+              "fp": 184,
+              "fn": 119
+            },
+            "down": {
+              "precision": 0.7777777777777778,
+              "recall": 0.7,
+              "f1": 0.7368421052631577,
+              "tp": 28,
+              "fp": 8,
+              "fn": 12
+            },
+            "up": {
+              "precision": 0.8611111111111112,
+              "recall": 0.775,
+              "f1": 0.8157894736842106,
+              "tp": 31,
+              "fp": 5,
+              "fn": 9
+            }
+          }
+        },
+        {
+          "audio": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8895693401817464,
+          "recall": 0.8308629066978289,
+          "f1": 0.8592145015105741,
+          "onset_f1": 0.9342214820982515,
+          "note_f0": 0.8688811188811189,
+          "note_f1": 0.8276436303080766,
+          "note_f2": 0.8047279792746114,
+          "note_f3": 0.7973688432536499,
+          "note_f4": 0.7943775855584806,
+          "note_f_avg": 0.8185998314551874,
+          "note_precision": 0.8688811188811189,
+          "note_recall": 0.7901430842607313,
+          "counts": {
+            "frame": [
+              13509,
+              1677,
+              2750
+            ],
+            "onset": [
+              561,
+              11,
+              68
+            ],
+            "note": [
+              497,
+              75,
+              132
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 561,
+              "mae_ms": 4.717245989304782,
+              "median_absolute_ms": 3.6249999999995453,
+              "p90_absolute_ms": 9.500000000000064,
+              "bias_ms": 1.937982768865146
+            },
+            "offset": {
+              "count": 561,
+              "mae_ms": 88.28178847296502,
+              "median_absolute_ms": 7.708333333333428,
+              "p90_absolute_ms": 134.08333333333644,
+              "bias_ms": -65.27896613190765
+            },
+            "duration": {
+              "count": 561,
+              "mae_ms": 88.00007427213325,
+              "median_absolute_ms": 8.33333333333286,
+              "p90_absolute_ms": 131.9583333333334,
+              "bias_ms": -67.2169489007728
+            },
+            "matched_notes": 561,
+            "reference_notes": 629,
+            "predicted_notes": 572,
+            "matched_reference_fraction": 0.8918918918918919
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9699769053117783,
+              "recall": 0.9917355371900827,
+              "f1": 0.9807355516637478,
+              "tp": 1680,
+              "fp": 52,
+              "fn": 14
+            },
+            "down": {
+              "precision": 0.9534883720930233,
+              "recall": 0.9534883720930233,
+              "f1": 0.9534883720930233,
+              "tp": 41,
+              "fp": 2,
+              "fn": 2
+            },
+            "up": {
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116,
+              "f1": 0.9767441860465116,
+              "tp": 42,
+              "fp": 1,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "audio": "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.wav",
+          "thresholds": {
+            "frame": 0.5,
+            "onset": 0.5,
+            "offset": 0.7
+          },
+          "release_settings": {},
+          "precision": 0.8727062979919968,
+          "recall": 0.9115144212666616,
+          "f1": 0.8916883069046172,
+          "onset_f1": 0.9657161166292856,
+          "note_f0": 0.9081902245706737,
+          "note_f1": 0.881127843639859,
+          "note_f2": 0.8656509695290858,
+          "note_f3": 0.8606121299367842,
+          "note_f4": 0.8585543230735326,
+          "note_f_avg": 0.8748270981499872,
+          "note_precision": 0.9081902245706737,
+          "note_recall": 0.8556316116988176,
+          "counts": {
+            "frame": [
+              24208,
+              3531,
+              2350
+            ],
+            "onset": [
+              1507,
+              7,
+              100
+            ],
+            "note": [
+              1375,
+              139,
+              232
+            ]
+          },
+          "timing": {
+            "onset": {
+              "count": 1507,
+              "mae_ms": 3.6018579960185644,
+              "median_absolute_ms": 2.7499999999918145,
+              "p90_absolute_ms": 7.683333333332602,
+              "bias_ms": 0.8612032736119963
+            },
+            "offset": {
+              "count": 1507,
+              "mae_ms": 58.067656491926726,
+              "median_absolute_ms": 6.250000000001421,
+              "p90_absolute_ms": 39.63333333333036,
+              "bias_ms": -13.892418712674155
+            },
+            "duration": {
+              "count": 1507,
+              "mae_ms": 58.06743530192447,
+              "median_absolute_ms": 6.374999999998465,
+              "p90_absolute_ms": 37.95833333333011,
+              "bias_ms": -14.753621986286154
+            },
+            "matched_notes": 1507,
+            "reference_notes": 1607,
+            "predicted_notes": 1514,
+            "matched_reference_fraction": 0.9377722464219042
+          },
+          "pedal_metrics": {
+            "activity": {
+              "precision": 0.9681653169505725,
+              "recall": 0.9804864253393665,
+              "f1": 0.9742869186454968,
+              "tp": 3467,
+              "fp": 114,
+              "fn": 69
+            },
+            "down": {
+              "precision": 0.9732142857142857,
+              "recall": 0.9732142857142857,
+              "f1": 0.9732142857142857,
+              "tp": 109,
+              "fp": 3,
+              "fn": 3
+            },
+            "up": {
+              "precision": 0.9910714285714286,
+              "recall": 0.9910714285714286,
+              "f1": 0.9910714285714286,
+              "tp": 111,
+              "fp": 1,
+              "fn": 1
+            }
+          }
+        }
+      ],
+      "rank": 1
+    }
+  ],
+  "validation_fingerprints": {
+    "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.wav": "0cefeb07b4df6b38798ea52c9840ff84616ed41f940d66f89adab3945f74b597",
+    "2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.midi": "f5c4e932b52043e46b770f7f33f21ce386e4e8b33fe5268cafe0ee3f802bd6d3",
+    "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.wav": "b0b7dc6c65017ade4cc233f8e93b24b80ab31cf80e3cc7ce45712f6e8252f10f",
+    "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_01_Track01_wav.midi": "752693ebd32959efdf669736599aff7827d0231ba614d4f39b0282bfe9f6f870",
+    "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.wav": "7091070d07af0c8326dabd98587d88608ac2e0879130593d2067255970f4bc8a",
+    "2006/MIDI-Unprocessed_08_R1_2006_01-04_ORIG_MID--AUDIO_08_R1_2006_Disk1_02_Track02_wav.midi": "0504fdc3a47dd2e10b341e798a3261c12ac49f90d2655fac6e59683f4be0a7e6",
+    "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.wav": "dc7a9edf80a29fab78ccd166d96c309bd63ed111a839ef5c5c06786a29abe362",
+    "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.midi": "60e072d0bf988a2a7ea53e1ee389371a203fb3ed075f6495134e3d90fb4bba86",
+    "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.wav": "1e44683aba28f959209e26101fad699826b2f7e2aeabcbf45779ef5bd6a40fc4",
+    "2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.midi": "7a506ae85c655aa39e941eff75041d5fe7b9249bfda62a19e5ae07abf450894c",
+    "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.wav": "783fc43f22653bb58be48b83ed69a97be59ffe521617e185adc9f60af6c4dbad",
+    "2008/MIDI-Unprocessed_09_R2_2008_01-05_ORIG_MID--AUDIO_09_R2_2008_wav--5.midi": "a1dea29fb8e9ca7b6580fda60f94c6e83b136e3b6e0b2d54fd99a0bc06b7b6fe",
+    "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.wav": "ec0ddc984ea65b0295625fb778b41181a62f652273b2665e5a14e1cf76d3de94",
+    "2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.midi": "22a3d0aa0c1bc087685754dc0d30a62815ecdea03937df6c34fa736c897c0fcf",
+    "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.wav": "8f2aa2484efa87948d11a49ebcd2e92ed843a3ecf83681c434ec13807776ca43",
+    "2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.midi": "167194be7df2193640ea73cac64a36604d482bf4ca34f249244c68a1807652de",
+    "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.wav": "04bf186334b13c3455aa2469c68160b94a509731172d52cfb1039da7d6fd939c",
+    "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.midi": "a5056ec36babc52172c8399d10614270fa1503664fc94e8ee3bb2c76da61b1f7",
+    "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.wav": "341489f504a0dfbfb0fce1d602c89d92892c653da6eefde9c6a542382262d9ba",
+    "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.midi": "028b808b63ba4a875d814f463ce869d3ea5f538c40528fcffb9968c5b64ff33d",
+    "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.wav": "8d91424b25af7624321848932d891abee275c525ce1e334e885077e7120d4f77",
+    "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--1.midi": "950e103919e74ec82b91861dc707350c7258bb193bda8c624dbb14c024e2e777",
+    "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.wav": "8bb4749d3f51edda17ed900c1433248245b579352a8d5a23b409f5d79ff86d44",
+    "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--5.midi": "13ebf931677abd6e05b7bb746a42b92137fa44c27d15aea43982fb79ba3c04a7",
+    "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.wav": "040e85a32b576074dc3af60fa8175472d6584bd76fb6156808449df66ecfb77e",
+    "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3.midi": "c72281527ca6588836bd1e109de848a8fd2ac246bbf06e25a58939d3168468fe",
+    "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.wav": "bca6a040036ee17fd8fca62e8b3fd51b49c4852d0e95d84003a08906ee88b6e7",
+    "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_14_R1_2015_wav--3.midi": "8c11d8af9408363ab9cc0f05e2345f7dbfea38dff26b6ac326003b2b563c42f4",
+    "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.wav": "e210a4534ee100bb5a83828d666c0eef3f332126d10b21ead55ef30d349c66f2",
+    "2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--2.midi": "ebf94c93cf21f85b71ac7066b2d8d49a5a9220720e67994680f78e4cfafe3756",
+    "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.wav": "ea3bb185cc3dfb4b7c171e7fe5d1c57e6f0295380be56c4287dd51fb1b8f296d",
+    "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--3.midi": "5643c30e6af513f3cb690a46fc4e7c3213eb8701cac7ad442845dcc6ed835a6a"
+  },
+  "evaluated_checkpoints": [
+    "C:\\jj\\AI\\checkpoints\\piano-v15.3-colab.pt"
+  ],
+  "winner": "piano-v15.3-colab",
+  "ranking": [
+    "piano-v15.3-colab"
+  ],
+  "completed_at": "2026-12-04T13:26:13.463632+00:00"
+}

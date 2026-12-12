@@ -5,6 +5,9 @@ import numpy as np
 
 from .thresholds import HEADS
 from .model import AVGF_ARCHITECTURES
+from .event_targets import (DEFAULT_EVENT_TARGET_HALF_WIDTH, LEGACY_EVENT_TARGET_MODE,
+                            TRIANGULAR_EVENT_TARGET_MODE, build_note_event_targets,
+                            validate_event_target_policy)
 
 
 class AvgFLoss:
@@ -68,13 +71,22 @@ def avgf_accumulators(model, grid, temperature=0.1, regularization=0.05):
                             betas=model.threshold_module.betas) for values in grid}
 
 
-def event_targets(frame, notes, duration, frames_per_second=50):
-    """The training dataset's two-frame event labels, on a complete timeline."""
+def event_targets(frame, notes, duration, frames_per_second=50, *,
+                  event_target_mode=LEGACY_EVENT_TARGET_MODE,
+                  event_target_half_width=DEFAULT_EVENT_TARGET_HALF_WIDTH):
+    """Match training event labels on a complete timeline, including edge tails."""
+    validate_event_target_policy(event_target_mode, event_target_half_width)
+    if event_target_mode == TRIANGULAR_EVENT_TARGET_MODE:
+        events = build_note_event_targets(np.arange(len(frame), dtype=np.float64) / frames_per_second, notes,
+            event_target_mode=event_target_mode, event_target_half_width=event_target_half_width,
+            include_velocity=False)
+        return {"frame": frame, **events}
     targets = {"frame": frame, "onset": np.zeros_like(frame, dtype=np.float32),
                "offset": np.zeros_like(frame, dtype=np.float32)}
+    event_frames = max(1, round(0.04 * frames_per_second))
     for note in notes:
         for head, time in (("onset", note["start"]), ("offset", note["end"])):
             if 0 <= time < duration:
                 first = min(len(frame) - 1, round(time * frames_per_second))
-                targets[head][first:first + 2, note["pitch"] - 21] = 1
+                targets[head][first:first + event_frames, note["pitch"] - 21] = 1
     return targets

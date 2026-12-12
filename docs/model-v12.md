@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Training command table](../README.md#training-commands) · [V11 sustain reference](model-v11.md#sustain-targets-and-playback) · [V11.1 FFT reference](model-v111.md)
 
-V12 is **`onsets-dual-stft-split-fan-sustain`**, available through its explicit architecture flag, with **9,991,654 trainable parameters** at its default dimensions. Model version is **`12`** and checkpoint format version is **`15`**. Fresh automatic training now selects V12.1. V11.1 and earlier architectures retain their explicit training commands and checkpoint compatibility.
+V12 is **`onsets-dual-stft-split-fan-sustain`**, available through its explicit architecture flag, with **9,991,654 trainable parameters** at its default dimensions. Model version is **`12`** and checkpoint format version is **`15`**. Fresh automatic training now selects V12.4. V11.1 and earlier architectures retain their explicit training commands and checkpoint compatibility.
 
 ## Structure
 

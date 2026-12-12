@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-19",
+  "model_version": "12.4",
+  "architecture": "onsets-dual-stft-pregru-residual-fan-sustain",
+  "checkpoint_format": 19,
+  "trainable_parameters": 19909894,
+  "configuration": {
+    "sample_rate": 16000,
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "hop_samples": 320,
+    "feature_width": 576,
+    "hidden_size_per_direction": 288,
+    "gru_layers": 2,
+    "pre_gru_residual_blocks": 1,
+    "right_residual_blocks": 1,
+    "event_width": 288,
+    "event_fan_layers": 2,
+    "dropout": 0.2,
+    "training_seconds": 4,
+    "frames_per_training_window": 201,
+    "recommended_microbatch_size": 3,
+    "recommended_accumulation_steps": 2,
+    "nominal_effective_batch_size": 6,
+    "recognizer_lr": 0.0003,
+    "threshold_lr": 0.003,
+    "lr_patience_consecutive_epochs": 15,
+    "early_stopping": false
+  },
+  "parameter_budget": {
+    "fft_encoders_and_acoustic_fusion": 5361216,
+    "left_pre_gru_residual": 3986496,
+    "right_residual": 3986496,
+    "bigru_and_normalization": 2994048,
+    "frame_cnn_and_frame_velocity_heads": 1098608,
+    "fan_and_normalization": 189216,
+    "three_event_cnns": 2242080,
+    "event_linear_heads": 51731,
+    "learned_thresholds": 3
+  },
+  "routing": {
+    "left": "Fused FFT features -> residual CNN -> two-layer BiGRU -> LayerNorm -> plain CNN -> frame and velocity linears",
+    "right": "Fused FFT features -> independent residual CNN -> FAN -> FAN",
+    "events": "Concatenate normalized GRU 576 and FAN 288 after FAN processing -> three independent CNNs 864 to 288 -> onset, offset and three pedal linears"
+  },
+  "event_policy": {
+    "event_target_mode": "triangular",
+    "event_target_half_width": 0.04,
+    "event_loss_weighting": "target_weighted_bce",
+    "decoder_profile": "triangular_peaks_v1"
+  },
+  "tests": {
+    "unique_passed": 89,
+    "optional_cuda_unittest_skipped": 2,
+    "groups": {
+      "v124_model": {"passed": 7, "skipped": 1},
+      "v123_model_regression": {"passed": 7, "skipped": 1},
+      "v124_pipeline": {"passed": 9},
+      "v123_pipeline_regression": {"passed": 9},
+      "shared_accumulation_targets_decoder_avgf_loss_app_overlap_readme": {"passed": 57}
+    },
+    "default_size_check": "CPU four-second forward/backward/AdamW, 201 frames and finite nonzero gradients for every trainable parameter.",
+    "branch_isolation": "Left residual output is the GRU input; right residual output is the FAN input. FAN-only loss leaves GRU and pre-GRU without gradients. Event losses reach both branches but not other task CNNs. Frame/velocity losses exclude right residual, FAN and event paths.",
+    "integration": "Fresh defaults, versioned checkpoint roundtrips, compatible initialization, cross-version rejection, saved event policies, accumulation/counters, exact LR patience, AvgF selection, requested epoch completion, evaluation/calibration, app discovery and all overlap methods passed."
+  },
+  "independent_routing_review": "No blocking graph or integration mismatch found.",
+  "gpu_memory_or_runtime_measured": false,
+  "gpu_skip_reason": "The RTX 4050 was in use; all execution checks used CPU without interrupting the GPU workload.",
+  "training_data_changed": false,
+  "existing_checkpoints_modified": false,
+  "long_training_launched": false,
+  "trained_quality_comparison_run": false,
+  "recognition_improvement_claimed": false
+}

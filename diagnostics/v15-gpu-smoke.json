@@ -1,0 +1,173 @@
+{
+  "created_at": "2026-12-01T13:11:55.960612+00:00",
+  "model_version": "15",
+  "status": "passed",
+  "effective_batch_size": 16,
+  "synthetic_inputs": true,
+  "windows": [
+    {
+      "seconds": 4,
+      "experimental": false,
+      "status": "passed",
+      "trials": [
+        {
+          "seconds": 4,
+          "frames": 201,
+          "batch_size": 16,
+          "accumulation_steps": 1,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5060,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 38.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 4.94 GiB allowed; Of the allocated memory 4.79 GiB is allocated by PyTorch, and 126.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 4920.5,
+          "peak_reserved_mib": 5028.0
+        },
+        {
+          "seconds": 4,
+          "frames": 201,
+          "batch_size": 8,
+          "accumulation_steps": 2,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5564,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.43 GiB allowed; Of the allocated memory 5.22 GiB is allocated by PyTorch, and 219.71 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5342.3,
+          "peak_reserved_mib": 5562.0
+        },
+        {
+          "seconds": 4,
+          "frames": 201,
+          "batch_size": 4,
+          "accumulation_steps": 4,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5508,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.38 GiB allowed; Of the allocated memory 5.17 GiB is allocated by PyTorch, and 213.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5294.0,
+          "peak_reserved_mib": 5506.0
+        },
+        {
+          "seconds": 4,
+          "frames": 201,
+          "batch_size": 2,
+          "accumulation_steps": 8,
+          "precision": "bf16",
+          "step_seconds": [
+            21.425,
+            21.291
+          ],
+          "allocator_limit_mib": 5752,
+          "status": "passed",
+          "peak_allocated_mib": 4333.8,
+          "peak_reserved_mib": 4524.0
+        }
+      ],
+      "selected": {
+        "seconds": 4,
+        "physical_batch_size": 2,
+        "accumulation_steps": 8,
+        "precision": "bf16",
+        "peak_allocated_mib": 4333.8,
+        "peak_reserved_mib": 4524.0,
+        "step_seconds": [
+          21.425,
+          21.291
+        ]
+      }
+    },
+    {
+      "seconds": 8,
+      "experimental": true,
+      "status": "cuda_oom",
+      "trials": [
+        {
+          "seconds": 8,
+          "frames": 401,
+          "batch_size": 16,
+          "accumulation_steps": 1,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5321,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.20 GiB allowed; Of the allocated memory 5.07 GiB is allocated by PyTorch, and 125.64 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5194.4,
+          "peak_reserved_mib": 5320.0
+        },
+        {
+          "seconds": 8,
+          "frames": 401,
+          "batch_size": 8,
+          "accumulation_steps": 2,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5443,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 52.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.31 GiB allowed; Of the allocated memory 5.11 GiB is allocated by PyTorch, and 195.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5232.8,
+          "peak_reserved_mib": 5428.0
+        },
+        {
+          "seconds": 8,
+          "frames": 401,
+          "batch_size": 4,
+          "accumulation_steps": 4,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5731,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 52.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.60 GiB allowed; Of the allocated memory 5.28 GiB is allocated by PyTorch, and 311.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5430.2,
+          "peak_reserved_mib": 5718.0
+        },
+        {
+          "seconds": 8,
+          "frames": 401,
+          "batch_size": 2,
+          "accumulation_steps": 8,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5459,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.33 GiB allowed; Of the allocated memory 4.95 GiB is allocated by PyTorch, and 392.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 5065.6,
+          "peak_reserved_mib": 5458.0
+        },
+        {
+          "seconds": 8,
+          "frames": 401,
+          "batch_size": 1,
+          "accumulation_steps": 16,
+          "precision": "bf16",
+          "step_seconds": [],
+          "allocator_limit_mib": 5418,
+          "status": "cuda_oom",
+          "error": "CUDA out of memory. Tried to allocate 2.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. 5.29 GiB allowed; Of the allocated memory 4.84 GiB is allocated by PyTorch, and 459.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+          "peak_allocated_mib": 4956.8,
+          "peak_reserved_mib": 5416.0
+        }
+      ]
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "utilization_percent": 26,
+  "memory_used_mib": 1017,
+  "total_memory_mib": 6141,
+  "compute_utilization_percent": 0.0,
+  "successful_configurations": [
+    {
+      "seconds": 4,
+      "physical_batch_size": 2,
+      "accumulation_steps": 8,
+      "precision": "bf16",
+      "peak_allocated_mib": 4333.8,
+      "peak_reserved_mib": 4524.0,
+      "step_seconds": [
+        21.425,
+        21.291
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Training and resume command table](../README.md#training-commands) · [V10 reference](model-v10.md)
 
-V10.1 is `onsets-stft-cqt-harmonic-recurrent`, with **3,054,988 trainable parameters** at default settings. Fresh auto training now selects V12.1; use the explicit V10.1 architecture flag for this version. Model version is `10.1`; checkpoint format version is `12`. Resume restores the saved architecture, and explicit V10/V9/V8.1 commands remain available in the README table.
+V10.1 is `onsets-stft-cqt-harmonic-recurrent`, with **3,054,988 trainable parameters** at default settings. Fresh auto training now selects V12.2; use the explicit V10.1 architecture flag for this version. Model version is `10.1`; checkpoint format version is `12`. Resume restores the saved architecture, and explicit V10/V9/V8.1 commands remain available in the README table.
 
 ## Structure
 

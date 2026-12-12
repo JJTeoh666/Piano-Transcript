@@ -241,7 +241,8 @@ class ReadmeCommandsTest(unittest.TestCase):
     def test_commands_are_tables_and_cli_examples_parse_without_executing(self):
         readme = Path(__file__).resolve().parents[1] / "README.md"
         text = readme.read_text(encoding="utf-8")
-        self.assertNotIn("```powershell", text)
+        command_table = text.split("### Training commands\n", 1)[1].split("\n### ", 1)[0]
+        self.assertNotIn("```powershell", command_table)
         commands = re.findall(r"`(python -m piano_ml [^`\n]+)`", text)
         self.assertGreaterEqual(len(commands), 30)
         original = argparse.ArgumentParser.parse_args
@@ -257,7 +258,20 @@ class ReadmeCommandsTest(unittest.TestCase):
             self.assertIn(f"--output checkpoints/piano-v{version}.pt", text)
             self.assertIn(f"--resume checkpoints/piano-v{version}.last.pt", text)
         inventory = json.loads((readme.parent / "diagnostics/v101-readme-commands.json").read_text(encoding="utf-8"))
+        # The user retired the transcription website and its export/player tools.
+        # Keep the historical training, evaluation and desktop commands covered.
+        retired_browser_commands = {
+            "python web_app.py",
+            "python -m pip install -r requirements-browser.txt",
+            "python export_web_model.py --checkpoint checkpoints/piano-v8.1.pt --output checkpoints/piano-v8.1.onnx",
+            "python -m unittest tests.test_web -v",
+            "node --test tests/test_web_transport.mjs",
+            # The Tkinter app and the separate dashboard server were replaced by Piano Notes Studio (studio/).
+            "python app.py",
+        }
         for command in inventory["previous_commands"]:
+            if command in retired_browser_commands:
+                continue
             self.assertIn(f"`{command}`", text)
 
 

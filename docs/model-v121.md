@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Training command table](../README.md#training-commands) · [V12 reference](model-v12.md)
 
-V12.1 is `onsets-dual-stft-parallel-fan-sustain`, the default for fresh automatic training. It has **9,976,422 trainable parameters**, **0.15% fewer than V12**. Model version is **12.1**; checkpoint format is **16**.
+V12.1 is `onsets-dual-stft-parallel-fan-sustain`, available through its explicit architecture flag. Fresh automatic training now selects V12.4. It has **9,976,422 trainable parameters**, **0.15% fewer than V12**. Model version is **12.1**; checkpoint format is **16**.
 
 ## Structure
 

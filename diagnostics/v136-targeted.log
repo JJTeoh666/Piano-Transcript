@@ -1,0 +1,123 @@
+usage: piano_ml train [-h] [--data DATA] [--output OUTPUT]
+                      [--architecture {auto,frame,onsets,onsets-calibrated,onsets-recurrent,onsets-recurrent-global,onsets-multires-global,onsets-multires-balanced,onsets-fourier-recurrent,onsets-triple-residual-recurrent,onsets-cqt-harmonic-recurrent,onsets-stft-cqt-harmonic-recurrent,onsets-stft-fan-sustain-recurrent,onsets-dual-stft-sustain-recurrent,onsets-dual-stft-split-fan-sustain,onsets-dual-stft-parallel-fan-sustain,onsets-dual-stft-separate-fan-sustain,onsets-dual-stft-separate-fan-sustain-large,onsets-dual-stft-pregru-residual-fan-sustain,onsets-dual-stft-linear-pregru-residual-fan-sustain,onsets-dual-stft-linear-heads-fan-sustain,onsets-dual-stft-linear-heads-sustain,onsets-dual-stft-linear-heads-sustain-10ms,onsets-long-stft-linear-heads-sustain,onsets-dual-stft-dual-gru-sustain,onsets-dual-stft-triple-gru-sustain,onsets-single-stft-triple-gru-sustain,onsets-dual-stft-triple-gru-no-bypass-sustain,onsets-dual-stft-four-gru-no-bypass-sustain,onsets-single-stft-four-gru-no-bypass-sustain}]
+                      [--init-from INIT_FROM] [--hidden-size HIDDEN_SIZE]
+                      [--gru-layers GRU_LAYERS] [--conv-steps CONV_STEPS]
+                      [--feature-width FEATURE_WIDTH]
+                      [--residual-blocks RESIDUAL_BLOCKS]
+                      [--head-width HEAD_WIDTH] [--event-width EVENT_WIDTH]
+                      [--event-fan-layers EVENT_FAN_LAYERS]
+                      [--fourier-modes FOURIER_MODES]
+                      [--fourier-layers FOURIER_LAYERS] [--long-fft LONG_FFT]
+                      [--short-fft SHORT_FFT] [--fan-window FAN_WINDOW]
+                      [--release-frames RELEASE_FRAMES]
+                      [--bass-sampling BASS_SAMPLING]
+                      [--bass-max-note BASS_MAX_NOTE]
+                      [--treble-sampling TREBLE_SAMPLING]
+                      [--middle-sampling MIDDLE_SAMPLING]
+                      [--middle-min-note MIDDLE_MIN_NOTE]
+                      [--middle-max-note MIDDLE_MAX_NOTE]
+                      [--treble-min-note TREBLE_MIN_NOTE]
+                      [--edge-loss-weight EDGE_LOSS_WEIGHT]
+                      [--middle-loss-weight MIDDLE_LOSS_WEIGHT]
+                      [--offset-loss-weight OFFSET_LOSS_WEIGHT]
+                      [--release-loss-weight RELEASE_LOSS_WEIGHT]
+                      [--threshold-calibration {training,validation}]
+                      [--calibration-values CALIBRATION_VALUES]
+                      [--calibration-every CALIBRATION_EVERY]
+                      [--thresholds-only | --joint-training]
+                      [--freeze-thresholds | --learn-thresholds]
+                      [--fixed-thresholds FRAME ONSET OFFSET]
+                      [--initial-thresholds FRAME ONSET OFFSET]
+                      [--reference-thresholds FRAME ONSET OFFSET]
+                      [--threshold-lr THRESHOLD_LR]
+                      [--threshold-loss-weight THRESHOLD_LOSS_WEIGHT]
+                      [--threshold-temperature THRESHOLD_TEMPERATURE]
+                      [--threshold-regularization THRESHOLD_REGULARIZATION]
+                      [--rnn-backend {auto,native,cudnn}] [--epochs EPOCHS]
+                      [--resume RESUME] [--reset-optimizer]
+                      [--reset-early-stopping] [--batch-size BATCH_SIZE]
+                      [--accumulation-steps ACCUMULATION_STEPS]
+                      [--seconds SECONDS]
+                      [--windows-per-file WINDOWS_PER_FILE]
+                      [--max-files MAX_FILES]
+                      [--positive-weight POSITIVE_WEIGHT]
+                      [--event-weight EVENT_WEIGHT] [--lr LR]
+                      [--patience PATIENCE] [--lr-patience LR_PATIENCE]
+                      [--selection-metric {auto,avgf_loss,f1,onset_f1,note_f1,note_f_avg,note_macro_f03,note_macro_f0123}]
+                      [--thresholds THRESHOLDS]
+                      [--frame-thresholds FRAME_THRESHOLDS]
+                      [--onset-thresholds ONSET_THRESHOLDS]
+                      [--offset-thresholds OFFSET_THRESHOLDS]
+                      [--min-note-seconds MIN_NOTE_SECONDS] [--augment |
+                      --no-augment] [--seed SEED] [--workers WORKERS]
+                      [--device DEVICE]
+piano_ml train: error: argument --architecture: invalid choice: 'onsets-single-stft-four-gru-plain-cnn-sustain' (choose from auto, frame, onsets, onsets-calibrated, onsets-recurrent, onsets-recurrent-global, onsets-multires-global, onsets-multires-balanced, onsets-fourier-recurrent, onsets-triple-residual-recurrent, onsets-cqt-harmonic-recurrent, onsets-stft-cqt-harmonic-recurrent, onsets-stft-fan-sustain-recurrent, onsets-dual-stft-sustain-recurrent, onsets-dual-stft-split-fan-sustain, onsets-dual-stft-parallel-fan-sustain, onsets-dual-stft-separate-fan-sustain, onsets-dual-stft-separate-fan-sustain-large, onsets-dual-stft-pregru-residual-fan-sustain, onsets-dual-stft-linear-pregru-residual-fan-sustain, onsets-dual-stft-linear-heads-fan-sustain, onsets-dual-stft-linear-heads-sustain, onsets-dual-stft-linear-heads-sustain-10ms, onsets-long-stft-linear-heads-sustain, onsets-dual-stft-dual-gru-sustain, onsets-dual-stft-triple-gru-sustain, onsets-single-stft-triple-gru-sustain, onsets-dual-stft-triple-gru-no-bypass-sustain, onsets-dual-stft-four-gru-no-bypass-sustain, onsets-single-stft-four-gru-no-bypass-sustain)
+======================================================================
+ERROR: test_commands_are_tables_and_cli_examples_parse_without_executing (tests.test_v101.ReadmeCommandsTest.test_commands_are_tables_and_cli_examples_parse_without_executing) (command='python -m piano_ml train --data data/maestro --architecture onsets-single-stft-four-gru-plain-cnn-sustain --output checkpoints/piano-v13.6.pt --fixed-thresholds 0.5 0.5 0.5 --epochs 100 --lr 0.0003 --selection-metric avgf_loss --lr-patience 15 --windows-per-file 32 --batch-size 12 --accumulation-steps 1 --seed 42 --augment --bass-sampling 0 --treble-sampling 0 --middle-sampling 0 --device auto')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1937, in _parse_known_args2
+    namespace, args = self._parse_known_args(args, namespace, intermixed)
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2188, in _parse_known_args
+    start_index = consume_optional(start_index)
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2112, in consume_optional
+    take_action(action, args, option_string)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1998, in take_action
+    argument_values = self._get_values(action, argument_strings)
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2519, in _get_values
+    self._check_value(action, value)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2578, in _check_value
+    raise ArgumentError(action, msg % args)
+argparse.ArgumentError: argument --architecture: invalid choice: 'onsets-single-stft-four-gru-plain-cnn-sustain' (choose from auto, frame, onsets, onsets-calibrated, onsets-recurrent, onsets-recurrent-global, onsets-multires-global, onsets-multires-balanced, onsets-fourier-recurrent, onsets-triple-residual-recurrent, onsets-cqt-harmonic-recurrent, onsets-stft-cqt-harmonic-recurrent, onsets-stft-fan-sustain-recurrent, onsets-dual-stft-sustain-recurrent, onsets-dual-stft-split-fan-sustain, onsets-dual-stft-parallel-fan-sustain, onsets-dual-stft-separate-fan-sustain, onsets-dual-stft-separate-fan-sustain-large, onsets-dual-stft-pregru-residual-fan-sustain, onsets-dual-stft-linear-pregru-residual-fan-sustain, onsets-dual-stft-linear-heads-fan-sustain, onsets-dual-stft-linear-heads-sustain, onsets-dual-stft-linear-heads-sustain-10ms, onsets-long-stft-linear-heads-sustain, onsets-dual-stft-dual-gru-sustain, onsets-dual-stft-triple-gru-sustain, onsets-single-stft-triple-gru-sustain, onsets-dual-stft-triple-gru-no-bypass-sustain, onsets-dual-stft-four-gru-no-bypass-sustain, onsets-single-stft-four-gru-no-bypass-sustain)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\jj\AI\tests\test_v101.py", line 255, in test_commands_are_tables_and_cli_examples_parse_without_executing
+    main()
+    ~~~~^^
+  File "C:\jj\AI\piano_ml\__main__.py", line 218, in main
+    args = parser.parse_args()
+  File "C:\jj\AI\tests\test_v101.py", line 249, in parse_only
+    parsed = original(parser, *args, **kwargs)
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1898, in parse_args
+    args, argv = self.parse_known_args(args, namespace)
+                 ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1908, in parse_known_args
+    return self._parse_known_args2(args, namespace, intermixed=False)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1937, in _parse_known_args2
+    namespace, args = self._parse_known_args(args, namespace, intermixed)
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2169, in _parse_known_args
+    positionals_end_index = consume_positionals(start_index)
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2144, in consume_positionals
+    take_action(action, args)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2013, in take_action
+    action(self, namespace, argument_values, option_string)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1258, in __call__
+    subnamespace, arg_strings = subparser.parse_known_args(arg_strings, None)
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1908, in parse_known_args
+    return self._parse_known_args2(args, namespace, intermixed=False)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 1939, in _parse_known_args2
+    self.error(str(err))
+    ~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2658, in error
+    self.exit(2, _('%(prog)s: error: %(message)s\n') % args)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jjteo\AppData\Local\Programs\Python\Python313\Lib\argparse.py", line 2645, in exit
+    _sys.exit(status)
+    ~~~~~~~~~^^^^^^^^
+SystemExit: 2
+
+----------------------------------------------------------------------
+Ran 27 tests in 33.703s
+
+FAILED (errors=1)

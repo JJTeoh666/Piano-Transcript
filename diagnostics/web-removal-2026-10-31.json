@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-31",
+  "local_transcription_web_app": "removed",
+  "browser_site_source_build_and_dependencies": "removed",
+  "onnx_browser_export_tools": "removed",
+  "desktop_app": "preserved",
+  "training_dashboard": "preserved",
+  "dashboard_url": "http://127.0.0.1:8766/training",
+  "python_tests_passed": 21,
+  "chart_tests_passed": 4,
+  "dashboard_imports_torch": false,
+  "hosted_site": {
+    "project_id": "appgprj_6ac87e746eec8191bfe238152ced8dc5",
+    "url": "https://piano-notes-studio.tender-bean-8755.chatgpt.site",
+    "status": "active; deletion requires manual Sites management",
+    "blocker": "No Sites delete operation is exposed by the connector; browser management session is signed out."
+  }
+}

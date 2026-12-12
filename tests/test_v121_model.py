@@ -5,7 +5,7 @@ import unittest
 import torch
 from torch.nn import functional as F
 
-from piano_ml.model import (DEFAULT_ARCHITECTURE, FIVE_SCORE_ARCHITECTURES,
+from piano_ml.model import (FIVE_SCORE_ARCHITECTURES,
                             V121_ARCHITECTURE, ParallelFANSustainPianoNet,
                             SplitFANSustainPianoNet, DualSTFTSustainPianoNet,
                             STFTFANSustainPianoNet, STFTCQTPianoNet,
@@ -37,7 +37,7 @@ class V121ModelTest(unittest.TestCase):
 
     def test_default_budget_routing_alignment_and_all_gradients(self):
         model = ParallelFANSustainPianoNet()
-        self.assertEqual(DEFAULT_ARCHITECTURE, V121_ARCHITECTURE)
+        self.assertEqual(model.architecture, V121_ARCHITECTURE)
         self.assertIn(V121_ARCHITECTURE, FIVE_SCORE_ARCHITECTURES)
         self.assertEqual(sum(p.numel() for p in model.parameters()), 9976422)
         expected = {"short_encoder": 706944, "long_encoder": 2476416,

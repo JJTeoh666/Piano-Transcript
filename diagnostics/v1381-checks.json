@@ -1,0 +1,15 @@
+{
+  "tests": 73,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "gpu_check": "Skipped: GPU was active at 16% utilization (565 MiB / 6141 MiB) before verification.",
+  "long_training_started": false,
+  "full_benchmark_started": false,
+  "javascript_tests": 15,
+  "javascript_passed": true,
+  "graph_nodes": 2944,
+  "graph_connections": 9240,
+  "graph_updated": true
+}

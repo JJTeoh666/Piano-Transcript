@@ -2,13 +2,29 @@
 
 [Back to the README](../README.md) · [V8.1 structure](model-v8.md) · [Current training commands](../README.md#training-commands)
 
-Use this reference to resume older checkpoints or reproduce earlier experiments. Current start/resume commands for every version are in the README table; fresh auto training creates V10.1. Run commands from the project root.
+Use this reference to resume older checkpoints or reproduce earlier experiments. Current start/resume commands for every version are in the README table; fresh auto training creates V15. Run commands from the project root.
 
-Dataset counts, test totals and trial scores below are historical snapshots from when each version was introduced. Check the README for the latest verified dataset inventory. The desktop app prefers V10.1 when its checkpoint exists; choose older models explicitly in the Model dropdown.
+Dataset counts, test totals and trial scores below are historical snapshots from when each version was introduced. Check the README for the latest verified dataset inventory. The desktop app prefers V15 when its checkpoint exists; choose older models explicitly in the Model dropdown.
 
 **Current training behavior:** early stopping has been removed for all versions. Commands below retain historical options for reference; `--patience` is accepted and ignored. Runs complete all requested epochs, and old stop counts cannot stop a resumed run. Best-checkpoint selection and learning rate scheduling still use each version's selection metric. `--reset-early-stopping` remains a compatibility option that clears diagnostic non-improvement and scheduler counts.
 
 All versions now default to ordinary random training windows and equal pitch weights for every piano key. Previous saved pitch emphasis is cleared on the first resume with this trainer. The focus settings described below are historical; commands containing explicit bass/treble/middle focus flags still enable those requested experiments. Use the [equal-note continuation command](../README.md#continue-training-with-equal-note-weights) for current defaults.
+
+The [V16.1 reference](model-v161.md) describes V16 on a 10 ms grid with ±50 ms event triangles, an 8192-point long STFT, an onset/velocity transient stem, onset weight 2.5 with quiet-note weighting, velocity BCE, pedal dropout 0.35 and EMA weights, **14,029,630 parameters** and checkpoint format 46. The desktop app now prefers V16.1, then V16, when those checkpoints exist.
+
+The [V16 reference](model-v16.md) describes the shared frequency-attention encoder with 88 learned key queries on V15.3's frontend and coordination, **13,483,982 parameters**, six-second windows, a 20 ms grid and checkpoint format 45. The desktop app now prefers V16, then V15.3, when those checkpoints exist.
+
+The [V15 reference](model-v15.md) describes the four 2D CNN pyramids, 256-bin logarithmic frequency frontend, **13,957,238 parameters**, 20 ms grid and checkpoint format 42.
+
+The [V14.6 reference](model-v146.md) documents `1024 -> 1024 -> 512` task CNNs with GroupNorm-aligned `1x1` projected skips, 512-feature GRU inputs, orthogonal weight 0.004, decoupled weight decay 0.001, warmup+cosine LR decay, `note_f_avg` primary selection, **30,761,974 parameters**, a 20 ms grid and checkpoint format 41.
+
+The historical [V14.5 reference](model-v145.md) documents identity `1024 -> 1024 -> 1024` residual CNNs, 1024-feature GRU inputs, orthogonal weight 0.006, **37,710,838 parameters**, a 20 ms grid and checkpoint format 40.
+
+The historical [V14.4 reference](model-v144.md) documents restored `1024 -> 1024 -> 512` task CNNs, orthogonal weight 0.003, **30,759,926 parameters**, a 20 ms grid and checkpoint format 39.
+
+The historical [V14.3 reference](model-v143.md) documents the narrower coordinated model with orthogonal weight 0.001, **26,038,262 parameters**, a 20 ms grid and checkpoint format 38.
+
+The historical [V14.2 model reference](model-v142.md) documents V14’s dual log-mel paths with offset and frame coordination, **30,759,926 parameters**, a 20 ms grid and checkpoint format 37. Historical version descriptions below retain their original architecture and results.
 
 ## Contents
 
@@ -82,8 +98,8 @@ Console output shows macro F0, F3 and F03 and thresholds to six decimal places. 
 ### Evaluate and select V7 in the app
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v7.pt --split validation --full-recordings --output validation-v7.json --device auto
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v7.pt --split test --full-recordings --output test-v7.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v7.pt --split validation --full-recordings --output diagnostics/validation/validation-v7.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v7.pt --split test --full-recordings --output diagnostics/tests/test-v7.json --device auto
 python app.py
 ```
 
@@ -170,8 +186,8 @@ python -m piano_ml train --data data/maestro --resume checkpoints/piano-v6.last.
 ### Evaluate and use the app
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v6.pt --split validation --full-recordings --output validation-v6.json --device auto
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v6.pt --split test --full-recordings --output test-v6.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v6.pt --split validation --full-recordings --output diagnostics/validation/validation-v6.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v6.pt --split test --full-recordings --output diagnostics/tests/test-v6.json --device auto
 python app.py
 ```
 
@@ -245,15 +261,15 @@ Training prints only the macro summary and number of covered pitches beside the 
 Generate a readable CSV and the full evaluation JSON:
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v5.pt --split validation --full-recordings --output validation-v5-pitches.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v5.pt --split validation --full-recordings --output diagnostics/validation/validation-v5-pitches.json --device auto
 ```
 
-This creates `validation-v5-pitches.json` and **`validation-v5-pitches.pitches.csv`**. Open the CSV to compare keys and their reference counts. Use `--pitch-output your-report.csv` to choose another CSV filename, including when no JSON output is requested. Window-based evaluation creates the same pitch reports; window reference counts describe the evaluated clips and may count a note more than once if clips overlap. Complete-recording evaluation avoids these artificial clip boundaries and repetitions.
+This creates `diagnostics/validation/validation-v5-pitches.json` and **`diagnostics/validation/validation-v5-pitches.pitches.csv`**. Open the CSV to compare keys and their reference counts. Use `--pitch-output your-report.csv` to choose another CSV filename, including when no JSON output is requested. Window-based evaluation creates the same pitch reports; window reference counts describe the evaluated clips and may count a note more than once if clips overlap. Complete-recording evaluation avoids these artificial clip boundaries and repetitions.
 
 **Evaluate and open the app after training:**
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v5.pt --split validation --full-recordings --output validation-v5.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v5.pt --split validation --full-recordings --output diagnostics/validation/validation-v5.json --device auto
 python app.py
 ```
 
@@ -310,7 +326,7 @@ Changing which parameters are trainable starts a fresh optimizer and validation 
 **Evaluate on the expanded validation set, then use the app:**
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v4.pt --split validation --full-recordings --output validation-v4.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v4.pt --split validation --full-recordings --output diagnostics/validation/validation-v4.json --device auto
 python app.py
 ```
 
@@ -325,7 +341,7 @@ On all 16 **complete validation recordings**, with identical thresholds:
 | Original recognizer (`piano-v3.pt`) | 0.205805 | 0.437627 | 0.454672 |
 | Recurrent convolution (`piano-v4-trial.pt`) | 0.205771 | 0.440759 | 0.449764 |
 
-Complete-note accuracy was essentially unchanged; this short trial does not establish a benefit from the new architecture. Keep the original available for comparison. Results on the expanded set should be compared separately from the previous four-recording results. No test recordings were used. Detailed reports are `validation-v4-baseline.json`, `validation-v4-trial.json`, and `validation-v4-comparison.json`; training output is `training-v4-trial.log`.
+Complete-note accuracy was essentially unchanged; this short trial does not establish a benefit from the new architecture. Keep the original available for comparison. Results on the expanded set should be compared separately from the previous four-recording results. No test recordings were used. Detailed reports are `diagnostics/validation/validation-v4-baseline.json`, `diagnostics/validation/validation-v4-trial.json`, and `diagnostics/validation/validation-v4-comparison.json`; training output is `training-v4-trial.log`.
 
 **Continue the actual saved trial**, using more windows and a separate output to preserve the current trial:
 
@@ -347,7 +363,7 @@ To expand validation further, specify a **target total** and additional-byte bud
 python -m piano_ml download --data data/maestro --validation-total 24 --validation-budget-gb 1 --seed 42
 ```
 
-Only official validation recordings are added. The manifest is `data/maestro/validation-download-plan.json`; the verified current inventory is `validation-data-expanded.json`. If the target cannot fit the budget, the downloader stops before downloading and asks for a larger budget or smaller target. Added validation files are automatically used by training and evaluation when `--max-files` is omitted. The trainer resets the validation comparison and early-stopping count when the validation file list changes. Scores obtained on the old four-recording set should be compared separately from scores on the expanded set.
+Only official validation recordings are added. The manifest is `data/maestro/validation-download-plan.json`; the verified current inventory is `diagnostics/validation/validation-data-expanded.json`. If the target cannot fit the budget, the downloader stops before downloading and asks for a larger budget or smaller target. Added validation files are automatically used by training and evaluation when `--max-files` is omitted. The trainer resets the validation comparison and early-stopping count when the validation file list changes. Scores obtained on the old four-recording set should be compared separately from scores on the expanded set.
 
 ## Version 3
 
@@ -395,8 +411,8 @@ Changing training mode starts a fresh optimizer and validation comparison becaus
 **Evaluate and use the model:**
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v3.pt --split validation --full-recordings --output validation-v3.json --device auto
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v3.pt --split test --full-recordings --output test-v3.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v3.pt --split validation --full-recordings --output diagnostics/validation/validation-v3.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v3.pt --split test --full-recordings --output diagnostics/tests/test-v3.json --device auto
 python app.py
 ```
 
@@ -413,7 +429,7 @@ Evaluation can use the existing fixed overrides and validation sweeps. Saving a 
 | Original `piano-v2-separate.pt` | 0.2374 | 0.4086 | 0.4029 |
 | Learned `piano-v3-trial.pt` | 0.2245 | 0.3871 | 0.4044 |
 
-This trial **did not improve note transcription**. Keep the original as the preferred model while experimenting with joint training, stronger regularization or more varied data. The report is `validation-v3-trial-comparison.json`; the training log is `training-v3-trial.log`. The starting-model check described above was added after this trial. No test recordings were used for fitting or selecting these settings.
+This trial **did not improve note transcription**. Keep the original as the preferred model while experimenting with joint training, stronger regularization or more varied data. The report is `diagnostics/validation/validation-v3-trial-comparison.json`; the training log is `training-v3-trial.log`. The starting-model check described above was added after this trial. No test recordings were used for fitting or selecting these settings.
 
 The app preferred `piano-v2-separate.pt` at the time of this trial; its current preference is V8 when available. Select `piano-v3-trial.pt` explicitly to inspect the experimental model. A real 46.16-second validation recording was also transcribed and synthesized into `prediction-v3-trial.json` and `prediction-v3-trial.wav`; open the JSON in the app to inspect the staff and use **Play result**.
 
@@ -470,7 +486,7 @@ After training, start `python app.py`, select **Refresh**, choose **piano-v2.pt*
 
 The app displays all three controls above the Device/Analyze row. Uncheck **Use model thresholds** to edit them independently, then analyze again. Prediction JSON includes a `thresholds` object with `frame`, `onset` and `offset`. The older `threshold` field remains an alias for the frame value.
 
-Your epoch-11 best checkpoint was calibrated on 2026-10-06 using all four complete validation recordings and 27 combinations. **`checkpoints/piano-v2-tuned.pt`** contains the same model weights with **frame 0.50, onset 0.50 and offset 0.70**. On those same complete validation recordings, note F1 with offsets improved from **0.1842 to 0.2219**. This is a calibration-set result; compare test performance separately. The detailed report is `validation-v2-thresholds.json`. These complete-recording scores differ from the window scores printed during training.
+Your epoch-11 best checkpoint was calibrated on 2026-10-06 using all four complete validation recordings and 27 combinations. **`checkpoints/piano-v2-tuned.pt`** contains the same model weights with **frame 0.50, onset 0.50 and offset 0.70**. On those same complete validation recordings, note F1 with offsets improved from **0.1842 to 0.2219**. This is a calibration-set result; compare test performance separately. The detailed report is `diagnostics/validation/validation-v2-thresholds.json`. These complete-recording scores differ from the window scores printed during training.
 
 Override each setting from the command line:
 
@@ -526,8 +542,8 @@ This example applies to an older V2 checkpoint. V8 learns its three global cutof
 Calibrate a model using complete validation recordings and save a separately named checkpoint:
 
 ```powershell
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v2.pt --split validation --full-recordings --frame-thresholds 0.35,0.5,0.65 --onset-thresholds 0.3,0.5,0.7 --offset-thresholds 0.3,0.5,0.7 --selection-metric note_f1 --calibrate-output checkpoints/piano-v2-tuned.pt --output validation-v2-thresholds.json --device auto
-python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v2-tuned.pt --split test --full-recordings --output test-v2.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v2.pt --split validation --full-recordings --frame-thresholds 0.35,0.5,0.65 --onset-thresholds 0.3,0.5,0.7 --offset-thresholds 0.3,0.5,0.7 --selection-metric note_f1 --calibrate-output checkpoints/piano-v2-tuned.pt --output diagnostics/validation/validation-v2-thresholds.json --device auto
+python -m piano_ml evaluate --data data/maestro --checkpoint checkpoints/piano-v2-tuned.pt --split test --full-recordings --output diagnostics/tests/test-v2.json --device auto
 ```
 
 For baseline checkpoints, sweep only `--frame-thresholds`. Threshold sweeps and calibration are restricted to validation data. Compare both architectures on the same test recordings and metrics. Single `--frame-threshold`, `--onset-threshold` and `--offset-threshold` flags also work in evaluation; unspecified settings come from the checkpoint. `--min-note-seconds 0.04` changes minimum duration. Try frame loss positive weights 5, 10 and 20 in separate training runs, selecting settings on validation data. Calibrating an existing checkpoint changes decoding settings and does not require retraining its weights; improvements measured on the calibration split still need independent test evaluation.

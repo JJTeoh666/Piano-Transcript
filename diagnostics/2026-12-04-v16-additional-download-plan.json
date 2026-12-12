@@ -1,0 +1,2850 @@
+{
+  "source": "https://magenta.withgoogle.com/datasets/maestro",
+  "version": "3.0.0",
+  "requested_additional_bytes": 7000000000,
+  "planned_additional_bytes": 6996802620,
+  "estimated_transfer_bytes": 5975105469,
+  "seed": 1604,
+  "train_only": true,
+  "split_counts": {
+    "train": 118,
+    "validation": 0,
+    "test": 0
+  },
+  "records": [
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in F Major, WTC I, BWV 856",
+      "seconds": 127.639583333,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.wav",
+          "bytes": 22692068,
+          "compressed_bytes": 18097522,
+          "crc32": "77ba342c"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1.midi",
+          "bytes": 10303,
+          "compressed_bytes": 7730,
+          "crc32": "cf39d21f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in D-Major, K. 311, First Movement",
+      "seconds": 194.098363594,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.wav",
+          "bytes": 34516412,
+          "compressed_bytes": 31394196,
+          "crc32": "db763cf9"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_07_R1_2011_MID--AUDIO_R1-D3_04_Track04_wav.midi",
+          "bytes": 23338,
+          "compressed_bytes": 16329,
+          "crc32": "79c05a29"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in B-flat Major D. 962",
+      "seconds": 216.3032025,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.wav",
+          "bytes": 38155952,
+          "compressed_bytes": 33910955,
+          "crc32": "16708c99"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.midi",
+          "bytes": 25360,
+          "compressed_bytes": 18702,
+          "crc32": "a152f108"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 90 No. 2 in E-flat Major",
+      "seconds": 274.862171719,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.wav",
+          "bytes": 48662084,
+          "compressed_bytes": 43636262,
+          "crc32": "eb9ba464"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.midi",
+          "bytes": 40891,
+          "compressed_bytes": 27473,
+          "crc32": "d81005b8"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Etude Op. 10 No. 4 in C-sharp Minor",
+      "seconds": 123.041063763,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.wav",
+          "bytes": 23816384,
+          "compressed_bytes": 21480512,
+          "crc32": "65ccfaf8"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_044_PIANO044_MID--AUDIO-split_07-06-17_Piano-e_1-04_wav--3.midi",
+          "bytes": 19403,
+          "compressed_bytes": 14289,
+          "crc32": "edf498bf"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata Op. 81 No. 26, 'Les Adieux'",
+      "seconds": 563.933165452,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.wav",
+          "bytes": 99828776,
+          "compressed_bytes": 82948529,
+          "crc32": "f508bfca"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_03_Track03_wav.midi",
+          "bytes": 66987,
+          "compressed_bytes": 49199,
+          "crc32": "48e2df5d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach / Franz Liszt",
+      "title": "Prelude and Fugue in A Minor, S.462/1",
+      "seconds": 362.185802344,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.wav",
+          "bytes": 64086084,
+          "compressed_bytes": 59167624,
+          "crc32": "be57de9a"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_03_Track03_wav.midi",
+          "bytes": 47176,
+          "compressed_bytes": 31696,
+          "crc32": "4c9eb68f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 21 in C Major, Op. 53, \"Waldstein\", First Movement",
+      "seconds": 521.564649375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.wav",
+          "bytes": 92180400,
+          "compressed_bytes": 82866225,
+          "crc32": "59f07d2c"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_04_Track04_wav.midi",
+          "bytes": 67864,
+          "compressed_bytes": 47647,
+          "crc32": "aac4c650"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in B-flat Major D. 963",
+      "seconds": 434.902075781,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.wav",
+          "bytes": 77008556,
+          "compressed_bytes": 66924033,
+          "crc32": "29971f67"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.midi",
+          "bytes": 70783,
+          "compressed_bytes": 46954,
+          "crc32": "a171b34c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Alexander Scriabin",
+      "title": "Etudes from Op.8",
+      "seconds": 550.997045156,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.wav",
+          "bytes": 97514564,
+          "compressed_bytes": 83021630,
+          "crc32": "666f66cc"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_04_Track04_wav.midi",
+          "bytes": 64161,
+          "compressed_bytes": 44916,
+          "crc32": "892e5e0f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op.142 No.3, in B-Flat Major, D935",
+      "seconds": 445.906338281,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.wav",
+          "bytes": 78834276,
+          "compressed_bytes": 64646976,
+          "crc32": "e30c3766"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.midi",
+          "bytes": 34220,
+          "compressed_bytes": 25110,
+          "crc32": "30fcac41"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in C Minor K457, First Movement",
+      "seconds": 230.639459531,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.wav",
+          "bytes": 40861200,
+          "compressed_bytes": 35247073,
+          "crc32": "02c04919"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--2.midi",
+          "bytes": 19060,
+          "compressed_bytes": 14204,
+          "crc32": "fdd12365"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Son. in Bb D.961",
+      "seconds": 468.100493438,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.wav",
+          "bytes": 82573076,
+          "compressed_bytes": 68646428,
+          "crc32": "18f14424"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_05_R2_2006_01_ORIG_MID--AUDIO_05_R2_2006_02_Track02_wav.midi",
+          "bytes": 58445,
+          "compressed_bytes": 35113,
+          "crc32": "6b6622a4"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude & Fugue in G Minor, WTK II",
+      "seconds": 311.725576133,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.wav",
+          "bytes": 55164940,
+          "compressed_bytes": 48960671,
+          "crc32": "c295c737"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.midi",
+          "bytes": 25777,
+          "compressed_bytes": 18795,
+          "crc32": "5b0805bd"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Barcarolle in F#",
+      "seconds": 486.925260938,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.wav",
+          "bytes": 86096396,
+          "compressed_bytes": 73816028,
+          "crc32": "da7d686f"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.midi",
+          "bytes": 59708,
+          "compressed_bytes": 40382,
+          "crc32": "bb7f76eb"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in E Major, WTC I, BWV 854  ",
+      "seconds": 159.4875,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.wav",
+          "bytes": 28357816,
+          "compressed_bytes": 21764359,
+          "crc32": "cb1aabe2"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.midi",
+          "bytes": 10415,
+          "compressed_bytes": 7940,
+          "crc32": "0f83febc"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 21, Op. 53, \"Waldstein\", I. Allegro con brio",
+      "seconds": 480.396150321,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.wav",
+          "bytes": 92537416,
+          "compressed_bytes": 80476408,
+          "crc32": "0fa4f1fb"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--2.midi",
+          "bytes": 60724,
+          "compressed_bytes": 43932,
+          "crc32": "8da67e5f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Mikhail Glinka / Mily Balakirev",
+      "title": "Lark",
+      "seconds": 326.59155375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.wav",
+          "bytes": 58217264,
+          "compressed_bytes": 47366776,
+          "crc32": "53cfe700"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--5.midi",
+          "bytes": 28500,
+          "compressed_bytes": 20005,
+          "crc32": "5cf4767a"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Sonata No. 3 in B Minor, Op. 58, I. Allegro maestoso",
+      "seconds": 507.502855104,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.wav",
+          "bytes": 97632784,
+          "compressed_bytes": 85138496,
+          "crc32": "edf5694c"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--5.midi",
+          "bytes": 46721,
+          "compressed_bytes": 34001,
+          "crc32": "8737cddd"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Barcarolle, Op. 60",
+      "seconds": 476.111970469,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.wav",
+          "bytes": 84162548,
+          "compressed_bytes": 74264724,
+          "crc32": "7fe4e02b"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_08_R3_2008_01-05_ORIG_MID--AUDIO_08_R3_2008_wav--1.midi",
+          "bytes": 69038,
+          "compressed_bytes": 46306,
+          "crc32": "762a769c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in E-flat Minor, WTC I, BWV 853",
+      "seconds": 483.489083883,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.wav",
+          "bytes": 93022128,
+          "compressed_bytes": 76768062,
+          "crc32": "0a2ee959"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--3.midi",
+          "bytes": 72333,
+          "compressed_bytes": 41732,
+          "crc32": "e94f0695"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Mazurka in C-sharp Minor, Op. 50 No. 3",
+      "seconds": 235.214775469,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.wav",
+          "bytes": 41798088,
+          "compressed_bytes": 34689904,
+          "crc32": "1503c6d7"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--3.midi",
+          "bytes": 21813,
+          "compressed_bytes": 15135,
+          "crc32": "55287393"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach / Ferruccio Busoni",
+      "title": "Toccata in DMin.",
+      "seconds": 530.895569531,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.wav",
+          "bytes": 93857708,
+          "compressed_bytes": 82920317,
+          "crc32": "78cc272a"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_21_R1_2006_01-04_ORIG_MID--AUDIO_21_R1_2006_01_Track01_wav.midi",
+          "bytes": 62373,
+          "compressed_bytes": 44274,
+          "crc32": "d50fc414"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 21 in C Major, Op. 53, I. Allegro con brio",
+      "seconds": 484.226041667,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.wav",
+          "bytes": 85746428,
+          "compressed_bytes": 69171105,
+          "crc32": "e94d8f58"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_07_R1_2015_wav--2.midi",
+          "bytes": 66640,
+          "compressed_bytes": 48093,
+          "crc32": "243a1f51"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Claude Debussy",
+      "title": "Etude \"Pour les huit doigts\"",
+      "seconds": 90.9961696875,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.wav",
+          "bytes": 16228120,
+          "compressed_bytes": 14343896,
+          "crc32": "e4235c3c"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_11_R1_2009_01-05_ORIG_MID--AUDIO_11_R1_2009_11_R1_2009_03_WAV.midi",
+          "bytes": 20013,
+          "compressed_bytes": 13074,
+          "crc32": "7dff3a05"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Joseph Haydn",
+      "title": "Sonata in C Major, Hob. XVI:50, 1st mov.",
+      "seconds": 290.9612475,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.wav",
+          "bytes": 51598548,
+          "compressed_bytes": 43110524,
+          "crc32": "288d9cab"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--2.midi",
+          "bytes": 26200,
+          "compressed_bytes": 19426,
+          "crc32": "8253b9ce"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Sergei Rachmaninoff",
+      "title": "Prelude in D Major, Op. 23, No. 4",
+      "seconds": 263.720355938,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.wav",
+          "bytes": 46696668,
+          "compressed_bytes": 36783171,
+          "crc32": "b7f87cfe"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--3.midi",
+          "bytes": 14853,
+          "compressed_bytes": 10807,
+          "crc32": "7dc75ae3"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in C Minor, D. 958",
+      "seconds": 493.521141094,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.wav",
+          "bytes": 87901148,
+          "compressed_bytes": 76968444,
+          "crc32": "2d43f8c7"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.midi",
+          "bytes": 65455,
+          "compressed_bytes": 44812,
+          "crc32": "ead4a5c7"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 90 No. 3 in G-flat Major, D. 899",
+      "seconds": 366.462947912,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.wav",
+          "bytes": 71257888,
+          "compressed_bytes": 58446046,
+          "crc32": "6beca443"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_073_PIANO073_MID--AUDIO-split_07-08-17_Piano-e_2-02_wav--2.midi",
+          "bytes": 32029,
+          "compressed_bytes": 22303,
+          "crc32": "ed4bb9ca"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Claude Debussy",
+      "title": "\"Voiles\" from Preludes, Book I",
+      "seconds": 212.295460781,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.wav",
+          "bytes": 37625320,
+          "compressed_bytes": 30152040,
+          "crc32": "e9e029e7"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.midi",
+          "bytes": 11254,
+          "compressed_bytes": 8180,
+          "crc32": "fdd0e02c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 142 No. 3, in B-Flat Major, D935",
+      "seconds": 399.084803906,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.wav",
+          "bytes": 70398612,
+          "compressed_bytes": 61147266,
+          "crc32": "984c46a9"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_04_Track04_wav.midi",
+          "bytes": 51738,
+          "compressed_bytes": 34821,
+          "crc32": "10690a55"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude & Fugue in B flat minor, Book I, BWV 867",
+      "seconds": 323.019174844,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.wav",
+          "bytes": 57156980,
+          "compressed_bytes": 43901713,
+          "crc32": "dab94a8a"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.midi",
+          "bytes": 22982,
+          "compressed_bytes": 15194,
+          "crc32": "6856cb5d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Pyotr Ilyich Tchaikovsky / Sergei Rachmaninoff",
+      "title": "Lullaby Op. 16, No. 1",
+      "seconds": 295.250197385,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.wav",
+          "bytes": 52258680,
+          "compressed_bytes": 46140732,
+          "crc32": "dd37686d"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_05_Track05_wav.midi",
+          "bytes": 21170,
+          "compressed_bytes": 15918,
+          "crc32": "b331d866"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in D-flat Major, WTC I, BWV 848",
+      "seconds": 229.831138779,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.wav",
+          "bytes": 44506992,
+          "compressed_bytes": 38452130,
+          "crc32": "e5c28ca0"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--1.midi",
+          "bytes": 19120,
+          "compressed_bytes": 14375,
+          "crc32": "9314a0da"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Ballade No. 1 in G Minor, Op. 23",
+      "seconds": 516.970757429,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.wav",
+          "bytes": 91376484,
+          "compressed_bytes": 77639251,
+          "crc32": "7ee3012a"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.midi",
+          "bytes": 54096,
+          "compressed_bytes": 40343,
+          "crc32": "a88c7249"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in D Major, D850",
+      "seconds": 440.98053671,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.wav",
+          "bytes": 78303096,
+          "compressed_bytes": 67440438,
+          "crc32": "2c69139b"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.midi",
+          "bytes": 43425,
+          "compressed_bytes": 32798,
+          "crc32": "b51b5fb6"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Two Preludes from Op. 28, Nos. 15 and 24",
+      "seconds": 282.30741,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.wav",
+          "bytes": 49798984,
+          "compressed_bytes": 44216670,
+          "crc32": "d263a188"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_11_R1_2011_MID--AUDIO_R1-D4_10_Track10_wav.midi",
+          "bytes": 21690,
+          "compressed_bytes": 14982,
+          "crc32": "b6ae5135"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in G Minor, WTC II, BWV 885",
+      "seconds": 330.161458333,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.wav",
+          "bytes": 58435116,
+          "compressed_bytes": 45077224,
+          "crc32": "ee380ff6"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.midi",
+          "bytes": 27307,
+          "compressed_bytes": 19226,
+          "crc32": "0c2b62c9"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Domenico Scarlatti",
+      "title": "Sonata in G Major, K. 146",
+      "seconds": 143.520155625,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.wav",
+          "bytes": 25493352,
+          "compressed_bytes": 22408331,
+          "crc32": "81994ae6"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_05_WAV.midi",
+          "bytes": 13148,
+          "compressed_bytes": 9575,
+          "crc32": "8eab39a4"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in G Major, WTC I",
+      "seconds": 218.721736406,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.wav",
+          "bytes": 38758912,
+          "compressed_bytes": 34912315,
+          "crc32": "5fd3e9a6"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--1.midi",
+          "bytes": 19317,
+          "compressed_bytes": 14243,
+          "crc32": "0586e416"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in F Major, K280",
+      "seconds": 114.696242842,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.wav",
+          "bytes": 20524584,
+          "compressed_bytes": 17839669,
+          "crc32": "203150a5"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.midi",
+          "bytes": 12837,
+          "compressed_bytes": 9452,
+          "crc32": "0cb76583"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in C Minor, WTC II, BWV 871",
+      "seconds": 238.729729219,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.wav",
+          "bytes": 42288324,
+          "compressed_bytes": 38391979,
+          "crc32": "eeeed7a1"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_07_Track07_wav.midi",
+          "bytes": 17661,
+          "compressed_bytes": 12137,
+          "crc32": "2de3e38e"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in B-flat Major, K. 281, First Movement",
+      "seconds": 183.08742375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.wav",
+          "bytes": 32536968,
+          "compressed_bytes": 29617565,
+          "crc32": "42e699e2"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_02_R1_2011_MID--AUDIO_R1-D1_09_Track09_wav.midi",
+          "bytes": 20125,
+          "compressed_bytes": 14393,
+          "crc32": "b172f636"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in B-flat Major, D960",
+      "seconds": 225.191643375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.wav",
+          "bytes": 39743840,
+          "compressed_bytes": 35315331,
+          "crc32": "9eb2b0b2"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.midi",
+          "bytes": 34626,
+          "compressed_bytes": 24785,
+          "crc32": "eeb5132e"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Toccata from Partita No. 6 in E Minor, Missing Opening!!!!",
+      "seconds": 342.48897375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.wav",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.wav",
+          "bytes": 60591500,
+          "compressed_bytes": 49724754,
+          "crc32": "8533a2e2"
+        },
+        {
+          "kind": "midi",
+          "path": "2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.midi",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_06_R1_2014_wav--1.midi",
+          "bytes": 24850,
+          "compressed_bytes": 17552,
+          "crc32": "c60f58cc"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Felix Mendelssohn / Sergei Rachmaninoff",
+      "title": "Scherzo from Mendelssohn's \"Midsummer Night's Dream\"",
+      "seconds": 261.753210469,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.wav",
+          "bytes": 46349616,
+          "compressed_bytes": 41160640,
+          "crc32": "0904f9da"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_08_R2_2008_01-04_ORIG_MID--AUDIO_08_R2_2008_wav--4.midi",
+          "bytes": 51286,
+          "compressed_bytes": 35630,
+          "crc32": "30039254"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in F Minor, WTC I, BWV 857",
+      "seconds": 355.026041667,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.wav",
+          "bytes": 63275644,
+          "compressed_bytes": 48516967,
+          "crc32": "91d1b63f"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--1.midi",
+          "bytes": 30233,
+          "compressed_bytes": 20935,
+          "crc32": "2f8b292c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 26 in E-Flat Major, Op. 81a, \"Les Adiex\", First Movement",
+      "seconds": 338.045869219,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.wav",
+          "bytes": 59831248,
+          "compressed_bytes": 51134634,
+          "crc32": "0b2fb59e"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_03_Track03_wav.midi",
+          "bytes": 46316,
+          "compressed_bytes": 29334,
+          "crc32": "e7cd7819"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach / Egon Petri",
+      "title": "Sheep May Safely Graze, from Bach's Birthday Cantata",
+      "seconds": 273.688295181,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.wav",
+          "bytes": 48278812,
+          "compressed_bytes": 42686462,
+          "crc32": "1784c58b"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_14_R1_2004_01-03_ORIG_MID--AUDIO_14_R1_2004_01_Track01_wav.midi",
+          "bytes": 28570,
+          "compressed_bytes": 20817,
+          "crc32": "a7a05afb"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+      "seconds": 384.556876346,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.wav",
+          "bytes": 74027112,
+          "compressed_bytes": 59647619,
+          "crc32": "969f53f3"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.midi",
+          "bytes": 28077,
+          "compressed_bytes": 20302,
+          "crc32": "a0c7ee9d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in C-sharp Major, WTC I",
+      "seconds": 180.019852031,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.wav",
+          "bytes": 31931896,
+          "compressed_bytes": 28302167,
+          "crc32": "12136e9a"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.midi",
+          "bytes": 13688,
+          "compressed_bytes": 10103,
+          "crc32": "c585da90"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "title": "Dumka, Op.59",
+      "seconds": 499.677652031,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.wav",
+          "bytes": 88340028,
+          "compressed_bytes": 73167278,
+          "crc32": "009e8ae6"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.midi",
+          "bytes": 60858,
+          "compressed_bytes": 41399,
+          "crc32": "3379048c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Domenico Scarlatti",
+      "title": "Sonata in D Minor, K. 141",
+      "seconds": 194.772775312,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.wav",
+          "member": "maestro-v3.0.0/2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.wav",
+          "bytes": 37588368,
+          "compressed_bytes": 32254942,
+          "crc32": "9ffe4f25"
+        },
+        {
+          "kind": "midi",
+          "path": "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.midi",
+          "member": "maestro-v3.0.0/2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--6.midi",
+          "bytes": 29298,
+          "compressed_bytes": 21010,
+          "crc32": "054dd541"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "title": "The Seasons, Op. 37a (Selections)",
+      "seconds": 469.876666875,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.wav",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.wav",
+          "bytes": 83848524,
+          "compressed_bytes": 70419926,
+          "crc32": "d8010868"
+        },
+        {
+          "kind": "midi",
+          "path": "2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.midi",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_18_R1_2014_wav--5.midi",
+          "bytes": 52622,
+          "compressed_bytes": 35340,
+          "crc32": "577d25be"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in D Major, K. 576, I - Allegro",
+      "seconds": 214.958385469,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.wav",
+          "bytes": 38095056,
+          "compressed_bytes": 30936108,
+          "crc32": "70410110"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.midi",
+          "bytes": 19751,
+          "compressed_bytes": 14125,
+          "crc32": "f6ce20d3"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Isaac Alb\u00e9niz",
+      "title": "Iberia, Evocation, Triana",
+      "seconds": 361.027781119,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.wav",
+          "bytes": 63685464,
+          "compressed_bytes": 47731930,
+          "crc32": "a2fa5358"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_04_Track04_wav.midi",
+          "bytes": 21405,
+          "compressed_bytes": 15999,
+          "crc32": "c0afee1b"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Claude Debussy",
+      "title": "\"Les collines d'Anacapri\" from Preludes, Book I",
+      "seconds": 166.49556,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.wav",
+          "bytes": 30206772,
+          "compressed_bytes": 26478972,
+          "crc32": "8b70d8cf"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--3.midi",
+          "bytes": 18562,
+          "compressed_bytes": 13089,
+          "crc32": "0984f2a2"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Ballade No. 1 in G Minor, Op. 23",
+      "seconds": 502.698482344,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.wav",
+          "bytes": 88904472,
+          "compressed_bytes": 78411995,
+          "crc32": "970840c1"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.midi",
+          "bytes": 58745,
+          "compressed_bytes": 40643,
+          "crc32": "e80e1a2d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude from English Suite No. 3 in G Major",
+      "seconds": 182.581281094,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.wav",
+          "bytes": 32383732,
+          "compressed_bytes": 27286738,
+          "crc32": "620974e3"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_16_R1_2013_wav--1.midi",
+          "bytes": 15276,
+          "compressed_bytes": 11561,
+          "crc32": "b9f2c018"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude from English Suite No. 6 in D Minor, BWV 811",
+      "seconds": 444.076746094,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.wav",
+          "bytes": 78511536,
+          "compressed_bytes": 64591920,
+          "crc32": "0603112f"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.midi",
+          "bytes": 32493,
+          "compressed_bytes": 24052,
+          "crc32": "31ad5e32"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in B-flat Major, D. 963",
+      "seconds": 515.92897125,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.wav",
+          "bytes": 91335624,
+          "compressed_bytes": 79293242,
+          "crc32": "aa8c8901"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_10_R2_2009_01_ORIG_MID--AUDIO_10_R2_2009_10_R2_2009_04_WAV.midi",
+          "bytes": 93588,
+          "compressed_bytes": 60882,
+          "crc32": "3678842e"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Pyotr Ilyich Tchaikovsky / Mikhail Pletnev",
+      "title": "Concert Suite from the Nutcracker",
+      "seconds": 310.470237956,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.wav",
+          "bytes": 54767132,
+          "compressed_bytes": 48369203,
+          "crc32": "857b60cf"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_11_R1_2004_03-04_ORIG_MID--AUDIO_11_R1_2004_03_Track03_wav.midi",
+          "bytes": 30346,
+          "compressed_bytes": 23455,
+          "crc32": "cc4e07cc"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Sergei Rachmaninoff",
+      "title": "Moments Musicaux, Op. 16",
+      "seconds": 162.591984844,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.wav",
+          "bytes": 28911804,
+          "compressed_bytes": 27190979,
+          "crc32": "24f582c0"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_06_Track06_wav.midi",
+          "bytes": 23931,
+          "compressed_bytes": 17503,
+          "crc32": "1124bf33"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in C Minor, D958",
+      "seconds": 465.319140125,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.wav",
+          "bytes": 82082484,
+          "compressed_bytes": 64122726,
+          "crc32": "394c6329"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_02_Track02_wav.midi",
+          "bytes": 47505,
+          "compressed_bytes": 33571,
+          "crc32": "d95508a8"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Liszt",
+      "title": "Sonetto 104 del Petrarca",
+      "seconds": 398.729569219,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.wav",
+          "bytes": 70512248,
+          "compressed_bytes": 57425943,
+          "crc32": "fb90a21c"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--4.midi",
+          "bytes": 26914,
+          "compressed_bytes": 18748,
+          "crc32": "7984e6e3"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 142 No. 3 in B-flat Major, D935",
+      "seconds": 462.785327812,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.wav",
+          "bytes": 81811728,
+          "compressed_bytes": 63648838,
+          "crc32": "7e2b6bd0"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--2.midi",
+          "bytes": 40817,
+          "compressed_bytes": 29140,
+          "crc32": "3fa979e4"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Sergei Rachmaninoff",
+      "title": "Moments Musicaux, Op. 16",
+      "seconds": 380.377557656,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.wav",
+          "bytes": 67098748,
+          "compressed_bytes": 59097749,
+          "crc32": "ffcefd0a"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.midi",
+          "bytes": 36300,
+          "compressed_bytes": 24748,
+          "crc32": "caf0ace7"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach / Myra Hess",
+      "title": "Jesu, Joy of Man\u2019s Desiring, BWV 147",
+      "seconds": 204.798139219,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.wav",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.wav",
+          "bytes": 36504680,
+          "compressed_bytes": 29510704,
+          "crc32": "a2ebf8d3"
+        },
+        {
+          "kind": "midi",
+          "path": "2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.midi",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--2.midi",
+          "bytes": 15848,
+          "compressed_bytes": 11201,
+          "crc32": "e9a44653"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in G Major, WTC I, BWV 860",
+      "seconds": 220.686210937,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.wav",
+          "bytes": 39412636,
+          "compressed_bytes": 32256528,
+          "crc32": "30ed8548"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--1.midi",
+          "bytes": 15182,
+          "compressed_bytes": 11570,
+          "crc32": "25c872a7"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Claude Debussy",
+      "title": "Preludes, Book II, III - La puerta del vino",
+      "seconds": 179.321401875,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.wav",
+          "bytes": 31808692,
+          "compressed_bytes": 24188515,
+          "crc32": "f847d1e0"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_02_R2_2013_wav--2.midi",
+          "bytes": 13400,
+          "compressed_bytes": 9483,
+          "crc32": "b159fed2"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 21, Op. 53, \"Waldstein\", I. Allegro con brio",
+      "seconds": 484.191003521,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.wav",
+          "bytes": 93170436,
+          "compressed_bytes": 80301855,
+          "crc32": "11e83eb5"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_048_PIANO048_MID--AUDIO-split_07-06-17_Piano-e_2-05_wav--2.midi",
+          "bytes": 72150,
+          "compressed_bytes": 51121,
+          "crc32": "8bd33358"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in E Major, WTC I, BWV 854",
+      "seconds": 150.834730992,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.wav",
+          "bytes": 29174112,
+          "compressed_bytes": 25048357,
+          "crc32": "706fd8c5"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--1.midi",
+          "bytes": 12334,
+          "compressed_bytes": 8741,
+          "crc32": "6f49d971"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in A Major, WTC I, BWV 864",
+      "seconds": 211.635416667,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.wav",
+          "bytes": 37508932,
+          "compressed_bytes": 31018147,
+          "crc32": "cdcc1f53"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.midi",
+          "bytes": 14351,
+          "compressed_bytes": 10829,
+          "crc32": "23df9c13"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 142 No. 1, in F Minor, D935",
+      "seconds": 537.582261562,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.wav",
+          "bytes": 95005908,
+          "compressed_bytes": 86752482,
+          "crc32": "ebceca2f"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.midi",
+          "bytes": 78925,
+          "compressed_bytes": 51772,
+          "crc32": "8d592840"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 17, Op. 31 No. 2 in D Minor \"Tempest\", I. Largo-Allegro",
+      "seconds": 376.117815133,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.wav",
+          "bytes": 72740960,
+          "compressed_bytes": 54455185,
+          "crc32": "2e6125be"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.midi",
+          "bytes": 34147,
+          "compressed_bytes": 23526,
+          "crc32": "3afd3cfc"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in C Minor, D958",
+      "seconds": 452.828792356,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.wav",
+          "bytes": 79879180,
+          "compressed_bytes": 69324125,
+          "crc32": "af40de9f"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.midi",
+          "bytes": 67165,
+          "compressed_bytes": 47715,
+          "crc32": "e386ddaf"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in A Minor, WTC II, BWV 889",
+      "seconds": 215.636763887,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.wav",
+          "bytes": 41651000,
+          "compressed_bytes": 35520949,
+          "crc32": "33130f53"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_062_PIANO062_MID--AUDIO-split_07-07-17_Piano-e_2-07_wav--2.midi",
+          "bytes": 15702,
+          "compressed_bytes": 11631,
+          "crc32": "e6bc9e09"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in C-Sharp Major, WTC I, BWV 848",
+      "seconds": 208.378530937,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.wav",
+          "bytes": 37191148,
+          "compressed_bytes": 34880465,
+          "crc32": "47c6a77d"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_02_Track02_wav.midi",
+          "bytes": 13882,
+          "compressed_bytes": 10422,
+          "crc32": "92881843"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 7, Op. 10 No. 3 in D Major, I. Presto",
+      "seconds": 304.532695817,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.wav",
+          "bytes": 58725000,
+          "compressed_bytes": 50241824,
+          "crc32": "6b54b567"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--1.midi",
+          "bytes": 49476,
+          "compressed_bytes": 33768,
+          "crc32": "50f707ce"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Toccata in E Minor, BWV 914",
+      "seconds": 419.617635937,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.wav",
+          "bytes": 74196948,
+          "compressed_bytes": 64645109,
+          "crc32": "6115d1d8"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.midi",
+          "bytes": 40916,
+          "compressed_bytes": 27317,
+          "crc32": "4f5393e9"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in G Minor, WTC II,  BWV 885",
+      "seconds": 303.6535425,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.wav",
+          "bytes": 53740880,
+          "compressed_bytes": 49673269,
+          "crc32": "08564dc0"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_02_Track02_wav.midi",
+          "bytes": 13876,
+          "compressed_bytes": 10686,
+          "crc32": "061feb65"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Mazurka Op. 50 No. 3 in C-sharp Minor",
+      "seconds": 265.483174688,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.wav",
+          "bytes": 47040848,
+          "compressed_bytes": 37673958,
+          "crc32": "7ba7e02b"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--3.midi",
+          "bytes": 24459,
+          "compressed_bytes": 16793,
+          "crc32": "c24ee196"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in A Minor, WTC II, BWV 889",
+      "seconds": 241.077878542,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.wav",
+          "bytes": 46479088,
+          "compressed_bytes": 39312699,
+          "crc32": "48fce531"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_052_PIANO052_MID--AUDIO-split_07-06-17_Piano-e_3-03_wav--2.midi",
+          "bytes": 14990,
+          "compressed_bytes": 11181,
+          "crc32": "a782bc37"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Joseph Haydn",
+      "title": "Sonata in C Major, Hob. XVI:50, First Movement",
+      "seconds": 325.782259688,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.wav",
+          "bytes": 58013300,
+          "compressed_bytes": 50086266,
+          "crc32": "267271d2"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_04_R1_2008_01-04_ORIG_MID--AUDIO_04_R1_2008_wav--2.midi",
+          "bytes": 39055,
+          "compressed_bytes": 27512,
+          "crc32": "b40e12f7"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 17 in D Minor, Op. 31 No. 2, First Movement",
+      "seconds": 397.774709062,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.wav",
+          "bytes": 70167392,
+          "compressed_bytes": 60133365,
+          "crc32": "d0060ba4"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_08_R1_2011_MID--AUDIO_R1-D3_08_Track08_wav.midi",
+          "bytes": 30616,
+          "compressed_bytes": 22060,
+          "crc32": "68471baf"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Duet in E Minor, BWV 802",
+      "seconds": 131.834804063,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.wav",
+          "bytes": 23255628,
+          "compressed_bytes": 19767165,
+          "crc32": "9bdbdeb5"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV.midi",
+          "bytes": 8309,
+          "compressed_bytes": 6346,
+          "crc32": "3f529b73"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in A Minor, WTC I, BWV 865",
+      "seconds": 309.229254,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.wav",
+          "bytes": 59564176,
+          "compressed_bytes": 50840301,
+          "crc32": "b000d88b"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--1.midi",
+          "bytes": 24000,
+          "compressed_bytes": 17705,
+          "crc32": "35aeb18f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in E-flat Major, WTC II, BWV 876",
+      "seconds": 226.341921094,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.wav",
+          "bytes": 40103112,
+          "compressed_bytes": 36807111,
+          "crc32": "9dcecba3"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.midi",
+          "bytes": 15070,
+          "compressed_bytes": 10946,
+          "crc32": "55a820a7"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Thirty-Two Variations in C Minor, WoO 80",
+      "seconds": 544.017885469,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.wav",
+          "bytes": 96141152,
+          "compressed_bytes": 85818400,
+          "crc32": "88dbacd0"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_02_R3_2008_01-03_ORIG_MID--AUDIO_02_R3_2008_wav--1.midi",
+          "bytes": 69864,
+          "compressed_bytes": 50118,
+          "crc32": "b23b50c6"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in A Minor, WTC I, BWV 865",
+      "seconds": 303.235540781,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.wav",
+          "bytes": 53683404,
+          "compressed_bytes": 49676759,
+          "crc32": "2ff19045"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_25_R1_2011_MID--AUDIO_R1-D9_14_Track14_wav.midi",
+          "bytes": 28553,
+          "compressed_bytes": 20443,
+          "crc32": "d363cead"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Robert Schumann",
+      "title": "ABEGG Variations, Op. 1",
+      "seconds": 451.479249375,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.wav",
+          "bytes": 79884948,
+          "compressed_bytes": 69957980,
+          "crc32": "d9b75883"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--3.midi",
+          "bytes": 69045,
+          "compressed_bytes": 47154,
+          "crc32": "d3172abd"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude from the English Suite No. 6 in D Minor, BWV 811",
+      "seconds": 460.567114219,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.wav",
+          "bytes": 81420436,
+          "compressed_bytes": 75818265,
+          "crc32": "614a7934"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_10_R1_2011_MID--AUDIO_R1-D4_02_Track02_wav.midi",
+          "bytes": 51013,
+          "compressed_bytes": 35607,
+          "crc32": "e6ed475b"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Sonata in D Major, K 576, First Movement",
+      "seconds": 236.252434687,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.wav",
+          "bytes": 41851324,
+          "compressed_bytes": 36549932,
+          "crc32": "3b1f469c"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--1.midi",
+          "bytes": 23040,
+          "compressed_bytes": 15952,
+          "crc32": "0d41078c"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 21 in C major, Op. 53, 1st mov.",
+      "seconds": 506.996020781,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.wav",
+          "bytes": 89652192,
+          "compressed_bytes": 72569467,
+          "crc32": "b2d6b5e2"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--2.midi",
+          "bytes": 59125,
+          "compressed_bytes": 42584,
+          "crc32": "3346f894"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Etude Op. 25 No. 1 in A-flat Major",
+      "seconds": 143.456562017,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.wav",
+          "bytes": 28095756,
+          "compressed_bytes": 24224803,
+          "crc32": "43f5c6b9"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--4.midi",
+          "bytes": 15877,
+          "compressed_bytes": 11855,
+          "crc32": "6f5135c9"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Etude Op. 25 No. 1 in A-flat Major",
+      "seconds": 147.718293271,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.wav",
+          "bytes": 28871344,
+          "compressed_bytes": 25061989,
+          "crc32": "4c6462e8"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.midi",
+          "bytes": 14722,
+          "compressed_bytes": 11098,
+          "crc32": "c38c3982"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in C Minor, D958",
+      "seconds": 547.810349767,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.wav",
+          "bytes": 96810380,
+          "compressed_bytes": 83030266,
+          "crc32": "34221553"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_04_Track04_wav.midi",
+          "bytes": 76426,
+          "compressed_bytes": 55925,
+          "crc32": "bacf7a38"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Ballade No. 1 in G Minor, Op. 23",
+      "seconds": 527.426021719,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.wav",
+          "bytes": 93223300,
+          "compressed_bytes": 82474032,
+          "crc32": "4426cd7a"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.midi",
+          "bytes": 60412,
+          "compressed_bytes": 41862,
+          "crc32": "f0d1c84d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 17 in D minor, Op. 31 No. 2, 1st mov.",
+      "seconds": 340.150567969,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.wav",
+          "bytes": 60247512,
+          "compressed_bytes": 44603780,
+          "crc32": "4d4266a8"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.midi",
+          "bytes": 27545,
+          "compressed_bytes": 19611,
+          "crc32": "8014816a"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Impromptu Op. 142 No. 3 in B-flat Major, D935",
+      "seconds": 389.417345625,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.wav",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.wav",
+          "bytes": 69348544,
+          "compressed_bytes": 56191637,
+          "crc32": "36366b1c"
+        },
+        {
+          "kind": "midi",
+          "path": "2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.midi",
+          "member": "maestro-v3.0.0/2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_14_R2_2013_wav--1.midi",
+          "bytes": 47559,
+          "compressed_bytes": 32924,
+          "crc32": "ebc560fa"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude & Fugue",
+      "seconds": 452.432774063,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.wav",
+          "bytes": 80023704,
+          "compressed_bytes": 69307217,
+          "crc32": "bf2dfb09"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_17_R1_2006_01-06_ORIG_MID--AUDIO_17_R1_2006_01_Track01_wav.midi",
+          "bytes": 57525,
+          "compressed_bytes": 40243,
+          "crc32": "4f37211f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Liszt",
+      "title": "Concert Etude No. 3 in D-flat Major, \"Un Sospiro\", S. 144/3",
+      "seconds": 351.182875313,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.wav",
+          "bytes": 62491580,
+          "compressed_bytes": 55380694,
+          "crc32": "5ae4b381"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_03_Track03_wav.midi",
+          "bytes": 26123,
+          "compressed_bytes": 19128,
+          "crc32": "4d0adfeb"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Domenico Scarlatti",
+      "title": "Sonata in D Major, K. 145",
+      "seconds": 205.845146719,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.wav",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.wav",
+          "bytes": 36592548,
+          "compressed_bytes": 31477818,
+          "crc32": "5461000a"
+        },
+        {
+          "kind": "midi",
+          "path": "2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.midi",
+          "member": "maestro-v3.0.0/2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--2.midi",
+          "bytes": 20144,
+          "compressed_bytes": 14340,
+          "crc32": "0e3c3adf"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Jean-Philippe Rameau",
+      "title": "RameauSelections",
+      "seconds": 334.854098906,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.wav",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.wav",
+          "bytes": 59244660,
+          "compressed_bytes": 52787181,
+          "crc32": "26aa212a"
+        },
+        {
+          "kind": "midi",
+          "path": "2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.midi",
+          "member": "maestro-v3.0.0/2006/MIDI-Unprocessed_11_R1_2006_01-06_ORIG_MID--AUDIO_11_R1_2006_01_Track01_wav.midi",
+          "bytes": 37396,
+          "compressed_bytes": 23948,
+          "crc32": "009100af"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Robert Schumann",
+      "title": "ABEGG Variations Op. 1",
+      "seconds": 456.623475,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.wav",
+          "bytes": 80989328,
+          "compressed_bytes": 73872439,
+          "crc32": "50eb8553"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_04_R1_2011_MID--AUDIO_R1-D2_06_Track06_wav.midi",
+          "bytes": 66291,
+          "compressed_bytes": 45599,
+          "crc32": "dca4c551"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Etude Op. 10 No. 4 in C-sharp Minor",
+      "seconds": 115.376571404,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.wav",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.wav",
+          "bytes": 22395056,
+          "compressed_bytes": 20345724,
+          "crc32": "4ffaad4b"
+        },
+        {
+          "kind": "midi",
+          "path": "2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.midi",
+          "member": "maestro-v3.0.0/2017/MIDI-Unprocessed_049_PIANO049_MID--AUDIO-split_07-06-17_Piano-e_2-06_wav--3.midi",
+          "bytes": 18085,
+          "compressed_bytes": 13518,
+          "crc32": "0afd6b47"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 23 in F Minor, Op. 57, First Movement",
+      "seconds": 523.841623594,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.wav",
+          "bytes": 92731180,
+          "compressed_bytes": 82747792,
+          "crc32": "2e260888"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_12_R2_2011_MID--AUDIO_R2-D4_03_Track03_wav.midi",
+          "bytes": 66272,
+          "compressed_bytes": 45789,
+          "crc32": "166962d2"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Schubert",
+      "title": "Sonata in C  Minor, D. 959",
+      "seconds": 488.363560781,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.wav",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.wav",
+          "bytes": 86147396,
+          "compressed_bytes": 69361020,
+          "crc32": "b60f2052"
+        },
+        {
+          "kind": "midi",
+          "path": "2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.midi",
+          "member": "maestro-v3.0.0/2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_02_WAV.midi",
+          "bytes": 74133,
+          "compressed_bytes": 46417,
+          "crc32": "4b261186"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Sergei Rachmaninoff",
+      "title": "Moments Musicaux, Op. 16",
+      "seconds": 276.942832031,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.wav",
+          "bytes": 49063252,
+          "compressed_bytes": 46215831,
+          "crc32": "5c8d237c"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_08_Track08_wav.midi",
+          "bytes": 36883,
+          "compressed_bytes": 27270,
+          "crc32": "24cf31ca"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in G Major, WTC I",
+      "seconds": 214.034241094,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.wav",
+          "bytes": 37932036,
+          "compressed_bytes": 33665798,
+          "crc32": "8be7de2e"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_15_R1_2008_01-04_ORIG_MID--AUDIO_15_R1_2008_wav--1.midi",
+          "bytes": 24079,
+          "compressed_bytes": 17158,
+          "crc32": "ad8ecc4b"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Ludwig van Beethoven",
+      "title": "Sonata No. 26 in 3-flat Major, Op. 81a (2nd & 3rd Movements)",
+      "seconds": 453.392893256,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.wav",
+          "bytes": 80188276,
+          "compressed_bytes": 66903288,
+          "crc32": "a344113e"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_XP_09_R1_2004_01-02_ORIG_MID--AUDIO_09_R1_2004_03_Track03_wav.midi",
+          "bytes": 53028,
+          "compressed_bytes": 38720,
+          "crc32": "007ed01f"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Fr\u00e9d\u00e9ric Chopin",
+      "title": "Etude Op. 10 No. 4 in C-Sharp Minor",
+      "seconds": 123.152921719,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.wav",
+          "bytes": 21900572,
+          "compressed_bytes": 20296266,
+          "crc32": "22ba30af"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_09_Track09_wav.midi",
+          "bytes": 20300,
+          "compressed_bytes": 14530,
+          "crc32": "cc55a337"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Claude Debussy",
+      "title": "Preludes No. 2, 6, 12",
+      "seconds": 338.261822638,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.wav",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.wav",
+          "bytes": 59845948,
+          "compressed_bytes": 46085638,
+          "crc32": "08261025"
+        },
+        {
+          "kind": "midi",
+          "path": "2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.midi",
+          "member": "maestro-v3.0.0/2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_08_Track08_wav.midi",
+          "bytes": 18142,
+          "compressed_bytes": 13891,
+          "crc32": "6a46a50d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Felix Mendelssohn / Sergei Rachmaninoff",
+      "title": "Scherzo from A Midsummer Night's Dream",
+      "seconds": 253.743068906,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.wav",
+          "bytes": 44936672,
+          "compressed_bytes": 40919706,
+          "crc32": "6ff62316"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_03_R3_2011_MID--AUDIO_R3-D1_05_Track05_wav.midi",
+          "bytes": 37882,
+          "compressed_bytes": 27412,
+          "crc32": "205b246d"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Domenico Scarlatti",
+      "title": "Sonata K. 466",
+      "seconds": 121.187111719,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.wav",
+          "bytes": 21553804,
+          "compressed_bytes": 18605229,
+          "crc32": "6bf95038"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--3.midi",
+          "bytes": 17532,
+          "compressed_bytes": 11320,
+          "crc32": "9ed382a5"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Franz Liszt",
+      "title": "Transcendental Etude No. 4 \"Mazeppa\"",
+      "seconds": 494.709708281,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.wav",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.wav",
+          "bytes": 87489836,
+          "compressed_bytes": 77174622,
+          "crc32": "651b6d1e"
+        },
+        {
+          "kind": "midi",
+          "path": "2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.midi",
+          "member": "maestro-v3.0.0/2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--4.midi",
+          "bytes": 81338,
+          "compressed_bytes": 55801,
+          "crc32": "b41e731b"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Prelude and Fugue in D Major, WTC II, BWV 874",
+      "seconds": 153.460049531,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.wav",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.wav",
+          "bytes": 27246752,
+          "compressed_bytes": 25551303,
+          "crc32": "2e4aeb0a"
+        },
+        {
+          "kind": "midi",
+          "path": "2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.midi",
+          "member": "maestro-v3.0.0/2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.midi",
+          "bytes": 13337,
+          "compressed_bytes": 9911,
+          "crc32": "b0099549"
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "composer": "Johann Sebastian Bach",
+      "title": "Toccata in E Minor, BWV 914",
+      "seconds": 365.110416667,
+      "files": [
+        {
+          "kind": "audio",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.wav",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.wav",
+          "bytes": 64581920,
+          "compressed_bytes": 51749529,
+          "crc32": "005970a6"
+        },
+        {
+          "kind": "midi",
+          "path": "2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.midi",
+          "member": "maestro-v3.0.0/2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_01_R1_2015_wav--1.midi",
+          "bytes": 24206,
+          "compressed_bytes": 18211,
+          "crc32": "77b44070"
+        }
+      ]
+    }
+  ],
+  "status": "complete",
+  "downloaded_additional_bytes": 6996802620
+}

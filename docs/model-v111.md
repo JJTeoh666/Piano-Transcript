@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Training command table](../README.md#training-commands) · [V11 reference](model-v11.md)
 
-V11.1 is `onsets-dual-stft-sustain-recurrent`, with **9,929,470 trainable parameters** at default settings. Use its explicit architecture flag for a fresh V11.1 run; fresh auto training now selects V12.1. It replaces V11's raw FAN branch with an independent long STFT/CNN branch. The four-layer recurrent stack, residual CNN, seven output heads and sustain semantics remain the same. Model version is `11.1`; checkpoint format version is `14`.
+V11.1 is `onsets-dual-stft-sustain-recurrent`, with **9,929,470 trainable parameters** at default settings. Use its explicit architecture flag for a fresh V11.1 run; fresh auto training now selects V12.4. It replaces V11's raw FAN branch with an independent long STFT/CNN branch. The four-layer recurrent stack, residual CNN, seven output heads and sustain semantics remain the same. Model version is `11.1`; checkpoint format version is `14`.
 
 ## Structure
 

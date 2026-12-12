@@ -1,0 +1,119 @@
+{
+  "date": "2026-10-29",
+  "model_version": "13.4",
+  "architecture": "onsets-dual-stft-four-gru-no-bypass-sustain",
+  "checkpoint_format_version": 29,
+  "total_parameters": 19955270,
+  "fixed_threshold_trainable_parameters": 19955267,
+  "configuration": {
+    "short_fft": 2048,
+    "long_fft": 8192,
+    "feature_width": 512,
+    "hidden_size": 192,
+    "head_width": 288,
+    "gru_layers": 2,
+    "residual_blocks": 1,
+    "dropout": 0.2,
+    "sample_rate": 16000,
+    "hop_length": 320,
+    "four_second_frames": 201,
+    "residual_stacks": 3,
+    "independent_grus": 4,
+    "gru_output_and_head_cnn_input_width": 384
+  },
+  "parameter_budget": {
+    "fft_encoders_and_fusion": 3151360,
+    "three_residual_paths": 9451008,
+    "four_grus_and_norms": 5919744,
+    "four_output_cnns": 1330560,
+    "seven_linear_heads": 102595,
+    "thresholds": 3
+  },
+  "routing": {
+    "frame": [
+      "frame",
+      "velocity"
+    ],
+    "pedal": [
+      "pedal",
+      "pedal_onset",
+      "pedal_offset"
+    ],
+    "offset": [
+      "offset"
+    ],
+    "onset": [
+      "onset"
+    ],
+    "middle_cnn": "Computed once per forward; its identical output tensor feeds independent pedal and offset GRUs.",
+    "output_cnn_input": "Only each designated normalized BiGRU output; no raw-CNN bypass concatenations.",
+    "internal_cnn_residual_additions_preserved": true
+  },
+  "training": {
+    "documented_fixed_thresholds": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "physical_batch": 12,
+    "accumulation_steps": 1,
+    "recognizer_lr": 0.0003,
+    "selection_metric": "avgf_loss",
+    "avgf_betas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lr_patience": 15,
+    "early_stopping": false
+  },
+  "verification": {
+    "cpu": {
+      "run": 432,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 251.581,
+      "new_version_checks": 38,
+      "older_shared_checks": 394,
+      "report": "diagnostics/v134-cpu-checks.json",
+      "command": "python -m diagnostics.run_v134_checks"
+    },
+    "gpu": {
+      "run": true,
+      "status": "passed",
+      "physical_batch": 12,
+      "accumulation_steps": 1,
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "dtype": "float32",
+      "uses_cudnn_gru": false,
+      "samples": 12,
+      "seconds_per_window": 4,
+      "optimizer_updates": 1,
+      "elapsed_seconds": 3.469,
+      "peak_allocated_mib": 777.2,
+      "peak_reserved_mib": 806,
+      "fixed_threshold_loss": 0,
+      "report": "diagnostics/v134-gpu-smoke.json",
+      "command": "python -m diagnostics.v134_gpu_smoke",
+      "limits": "Synthetic bounded update including gradient checks. PyTorch allocator measurements exclude CUDA/context and other-process overhead; not a full-epoch runtime."
+    },
+    "reviews": "Two independent read-only reviews found no production correctness issues. A stale supported-version UI label was corrected to V13.4 and checked in source.",
+    "documentation": {
+      "older_version_command_rows_preserved": 52,
+      "all_preexisting_python_command_table_rows_preserved": 94,
+      "new_commands_parsed_without_execution": 4,
+      "local_links_checked": true
+    }
+  },
+  "dataset_changed_by_this_task": false,
+  "long_training_launched_by_this_task": false,
+  "real_recording_threshold_tuning_launched_by_this_task": false,
+  "existing_user_checkpoints_modified_by_this_task": false,
+  "limits": [
+    "Full training and recognition-quality comparison remain separate.",
+    "The browser-only Site exporter retains its existing supported architectures."
+  ]
+}

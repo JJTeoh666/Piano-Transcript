@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-30",
+  "model_version": "13.6",
+  "run": false,
+  "physical_batch_size": 12,
+  "accumulation_steps": 1,
+  "seconds_per_window": 4,
+  "frames": 201,
+  "dtype": "float32",
+  "rnn_backend": "auto",
+  "fixed_thresholds": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "utilization_before_percent": 30,
+  "memory_used_before_mib": 1593,
+  "total_memory_mib": 6141,
+  "reason": "GPU was active; bounded check was not launched."
+}

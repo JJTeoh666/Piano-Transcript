@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Training command table](../README.md#training-commands) · [V10.1 reference](model-v101.md)
 
-V11 is `onsets-stft-fan-sustain-recurrent`, with **10,256,830 trainable parameters** at default settings. Select its explicit architecture flag for a fresh V11 run; V12.1 is now the fresh auto default. Model version is `11`; checkpoint format version is `13`. Existing checkpoints restore their saved architectures, and previous start/resume commands remain in the README table.
+V11 is `onsets-stft-fan-sustain-recurrent`, with **10,256,830 trainable parameters** at default settings. Select its explicit architecture flag for a fresh V11 run; V12.2 is now the fresh auto default. Model version is `11`; checkpoint format version is `13`. Existing checkpoints restore their saved architectures, and previous start/resume commands remain in the README table.
 
 ## Structure
 
